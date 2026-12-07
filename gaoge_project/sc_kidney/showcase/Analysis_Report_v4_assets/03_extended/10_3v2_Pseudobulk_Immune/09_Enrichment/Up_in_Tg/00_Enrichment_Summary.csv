@@ -1,0 +1,146 @@
+"method","pathway","fdr","count"
+"GO_BP","endocytosis","4.995e-11",77
+"GO_BP","positive regulation of response to external stimulus","6.102e-12",76
+"GO_BP","cytokine production","6.638e-10",73
+"GO_BP","inflammatory response","8.888e-10",72
+"GO_BP","regulation of cytokine production","8.888e-10",72
+"GO_BP","response to bacterium","6.314e-11",69
+"GO_BP","positive regulation of defense response","4.588e-11",65
+"GO_BP","regulation of response to biotic stimulus","1.186e-08",62
+"GO_BP","activation of immune response","1.186e-08",62
+"GO_BP","immune effector process","9.282e-10",61
+"GO_BP","regulation of innate immune response","1.854e-09",58
+"GO_BP","positive regulation of cytokine production","6.638e-10",56
+"GO_BP","positive regulation of response to biotic stimulus","4.899e-08",51
+"GO_BP","leukocyte mediated immunity","5.241e-09",45
+"GO_BP","regulation of immune effector process","3.613e-08",43
+"GO_BP","leukocyte migration","4.899e-08",42
+"GO_BP","antigen processing and presentation","6.638e-10",26
+"GO_BP","antigen processing and presentation of peptide antigen","6.209e-09",19
+"GO_BP","antigen processing and presentation of exogenous antigen","4.820e-09",16
+"GO_BP","antigen processing and presentation of exogenous peptide antigen","4.938e-09",15
+"GO_CC","cell surface","2.299e-18",86
+"GO_CC","extracellular space","1.066e-07",64
+"GO_CC","side of membrane","4.929e-07",55
+"GO_CC","vacuole","1.505e-04",53
+"GO_CC","lysosome","4.040e-05",48
+"GO_CC","lytic vacuole","4.040e-05",48
+"GO_CC","external side of plasma membrane","2.072e-10",44
+"GO_CC","late endosome","1.154e-05",35
+"GO_CC","endocytic vesicle","4.040e-05",30
+"GO_CC","ruffle","4.040e-05",28
+"GO_CC","ribosomal subunit","2.095e-04",27
+"GO_CC","cytosolic ribosome","9.134e-08",27
+"GO_CC","phagocytic vesicle","1.272e-05",23
+"GO_CC","late endosome membrane","1.333e-04",22
+"GO_CC","actin filament","1.002e-04",19
+"GO_CC","actin filament bundle","2.388e-05",18
+"GO_CC","cytosolic large ribosomal subunit","8.139e-07",17
+"GO_CC","smooth endoplasmic reticulum","1.613e-04",10
+"GO_CC","MHC protein complex","2.388e-05",9
+"GO_CC","MHC class II protein complex","1.002e-04",6
+"GO_MF","molecular transducer activity","4.850e-12",63
+"GO_MF","signaling receptor activity","4.850e-12",63
+"GO_MF","structural molecule activity","7.196e-06",52
+"GO_MF","transmembrane signaling receptor activity","5.373e-08",42
+"GO_MF","actin binding","3.365e-03",34
+"GO_MF","structural constituent of ribosome","4.424e-05",28
+"GO_MF","peptide binding","4.762e-04",23
+"GO_MF","carbohydrate binding","6.739e-03",19
+"GO_MF","immune receptor activity","2.422e-05",17
+"GO_MF","G protein-coupled receptor activity","5.481e-03",14
+"GO_MF","pattern recognition receptor activity","1.171e-05",13
+"GO_MF","monosaccharide binding","5.633e-03",11
+"GO_MF","antigen binding","6.739e-03",10
+"GO_MF","peptide antigen binding","2.430e-03",8
+"GO_MF","immunoglobulin binding","2.861e-04",8
+"GO_MF","MHC protein complex binding","3.037e-04",7
+"GO_MF","IgG binding","7.082e-05",7
+"GO_MF","complement binding","1.151e-03",6
+"GO_MF","MHC class II protein complex binding","2.475e-04",6
+"GO_MF","opsonin binding","7.161e-03",5
+"Hallmark","Hallmark Interferon Gamma Response","5.079e-08",40
+"Hallmark","Hallmark Complement","9.368e-06",30
+"Hallmark","Hallmark Interferon Alpha Response","9.994e-08",26
+"Hallmark","Hallmark Allograft Rejection","9.625e-04",25
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","2.129e-04",24
+"Hallmark","Hallmark Tnfa Signaling via Nfkb","1.711e-01",22
+"Hallmark","Hallmark Inflammatory Response","3.526e-03",22
+"Hallmark","Hallmark Apoptosis","6.890e-02",20
+"Hallmark","Hallmark Coagulation","1.160e-01",11
+"Hallmark","Hallmark Hedgehog Signaling","1.711e-01",5
+"KEGG","Coronavirus disease - Mus musculus (house mouse)","2.356e-11",43
+"KEGG","Phagocytosis - Mus musculus (house mouse)","5.803e-05",32
+"KEGG","IgSF CAM signaling - Mus musculus (house mouse)","5.032e-03",28
+"KEGG","Ribosome - Mus musculus (house mouse)","2.904e-03",27
+"KEGG","Human cytomegalovirus infection - Mus musculus (house mouse)","6.622e-03",25
+"KEGG","Regulation of actin cytoskeleton - Mus musculus (house mouse)","5.296e-03",25
+"KEGG","Tuberculosis - Mus musculus (house mouse)","5.600e-04",23
+"KEGG","Herpes simplex virus 1 infection - Mus musculus (house mouse)","1.223e-02",20
+"KEGG","Influenza A - Mus musculus (house mouse)","2.904e-03",20
+"KEGG","Efferocytosis - Mus musculus (house mouse)","5.296e-03",19
+"KEGG","Antigen processing and presentation - Mus musculus (house mouse)","2.596e-06",17
+"KEGG","Fc gamma R-mediated phagosome formation - Mus musculus (house mouse)","2.904e-03",16
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","6.622e-03",15
+"KEGG","Leishmaniasis - Mus musculus (house mouse)","5.791e-04",14
+"KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)","1.322e-08",14
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","2.269e-03",9
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","1.221e-03",9
+"KEGG","Allograft rejection - Mus musculus (house mouse)","3.481e-03",8
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","2.269e-03",8
+"KEGG","Asthma - Mus musculus (house mouse)","5.296e-03",5
+"MSigDB_C2_Curated","Rodwell Aging Kidney UP","1.610e-21",75
+"MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4","1.979e-15",71
+"MSigDB_C2_Curated","Fulcher Inflammatory Response Lectin VS LPS DN","4.079e-15",65
+"MSigDB_C2_Curated","Reactome Nervous System Development","8.249e-12",64
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","7.508e-16",55
+"MSigDB_C2_Curated","Lindgren Bladder Cancer Cluster 2B","4.344e-12",53
+"MSigDB_C2_Curated","Wallace Prostate Cancer Race UP","2.353e-15",49
+"MSigDB_C2_Curated","Jiang Melanoma Trm4","2.353e-15",48
+"MSigDB_C2_Curated","Markey RB1 Acute LOF DN","5.918e-15",47
+"MSigDB_C2_Curated","Mclachlan Dental Caries UP","3.905e-15",45
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","1.709e-15",42
+"MSigDB_C2_Curated","Heller Silenced by Methylation UP","1.760e-12",40
+"MSigDB_C2_Curated","Blanco Melo Respiratory Syncytial Virus Infection A594 Cells UP","3.393e-12",39
+"MSigDB_C2_Curated","Jison Sickle Cell Disease UP","4.433e-13",37
+"MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP","3.640e-13",37
+"MSigDB_C2_Curated","XIE ST HSC S1pr3 OE UP","1.709e-15",36
+"MSigDB_C2_Curated","Ichiba Graft Versus Host Disease 35D UP","1.280e-13",35
+"MSigDB_C2_Curated","Iglesias E2F Targets UP","5.040e-12",33
+"MSigDB_C2_Curated","MA RAT Aging DN","3.393e-12",33
+"MSigDB_C2_Curated","Nadler Obesity UP","3.773e-12",23
+"Reactome","Reactome Neutrophil Degranulation","1.918e-06",51
+"Reactome","Reactome Signaling by Gpcr","2.110e-04",35
+"Reactome","Reactome Platelet Activation Signaling and Aggregation","1.271e-03",27
+"Reactome","Reactome Nervous System Development","3.450e-03",26
+"Reactome","Reactome Major Pathway of Rrna Processing in THE Nucleolus and Cytosol","1.238e-03",26
+"Reactome","Reactome Eukaryotic Translation Initiation","2.829e-06",26
+"Reactome","Reactome Nonsense Mediated Decay NMD","1.918e-06",26
+"Reactome","Reactome Ribosome Associated Quality Control","2.477e-04",25
+"Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna","2.480e-07",25
+"Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC","2.480e-07",25
+"Reactome","Reactome Signaling by Vegf","2.180e-03",17
+"Reactome","Reactome Gpcr Ligand Binding","8.970e-04",17
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","2.380e-03",16
+"Reactome","Reactome Fcgamma Receptor Fcgr Dependent Phagocytosis","2.091e-03",15
+"Reactome","Reactome Muscle Contraction","8.858e-03",13
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","1.978e-03",13
+"Reactome","Reactome Smooth Muscle Contraction","4.708e-06",12
+"Reactome","Reactome RHO Gtpases Activate Paks","1.686e-03",8
+"Reactome","Reactome Binding and Uptake of Ligands by Scavenger Receptors","1.559e-03",7
+"Reactome","Reactome Complement Cascade","7.198e-03",6
+"WikiPathways","WP Cytoplasmic Ribosomal Proteins","2.630e-06",23
+"WikiPathways","WP Focal Adhesion","2.430e-02",22
+"WikiPathways","WP Chemokine Signaling Pathway","6.917e-02",19
+"WikiPathways","WP IL3 Signaling Pathway","1.588e-01",13
+"WikiPathways","WP Microglia Pathogen Phagocytosis Pathway","7.117e-05",13
+"WikiPathways","WP Tyrobp Causal Network in Microglia","2.900e-02",11
+"WikiPathways","WP Gpcrs Nonodorant","1.158e-01",9
+"WikiPathways","WP Gpcrs Class A Rhodopsinlike","2.430e-02",8
+"WikiPathways","WP Lung Fibrosis","1.728e-01",7
+"WikiPathways","WP Type II Interferon Signaling Ifng","1.158e-01",7
+"WikiPathways","WP Complement and Coagulation Cascades","5.435e-02",6
+"WikiPathways","WP Striated Muscle Contraction","5.812e-03",6
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.952e-01",5
+"WikiPathways","WP Gpcrs Peptide","7.321e-02",4
+"WikiPathways","WP Macrophage Markers","5.435e-02",4

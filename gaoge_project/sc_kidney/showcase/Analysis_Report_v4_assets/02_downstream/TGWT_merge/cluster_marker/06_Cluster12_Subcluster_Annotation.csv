@@ -1,0 +1,8 @@
+"stage","subcluster","n_cells","assigned_label","score_Podocyte","score_PEC"
+"final_Podocyte_PEC","0",175,"PEC",-0.6411,0.5296
+"final_Podocyte_PEC","1",160,"PEC",-0.6043,0.5365
+"final_Podocyte_PEC","2",118,"Podocyte",0.1826,-0.0948
+"final_Podocyte_PEC","3",117,"PEC",-0.3011,0.6412
+"final_Podocyte_PEC","4",63,"Podocyte",2.0899,-1.6451
+"final_Podocyte_PEC","5",38,"PEC",-0.2607,-0.2592
+"final_Podocyte_PEC","6",14,"PEC",-0.4653,0.2918

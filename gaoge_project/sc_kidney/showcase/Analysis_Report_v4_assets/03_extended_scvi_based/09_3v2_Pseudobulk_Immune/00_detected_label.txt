@@ -1,0 +1,6 @@
+Requested cell type: Immune
+Detected label in object: Immune
+DE method: pseudobulk by sample (biological replicates retained)
+Model: limma-voom with design ~ group, coefficient Tg vs WT
+Significance threshold: raw p-value <= 0.0500 with |logFC| >= 0.250
+qvalue is retained in the output table for reference only.

@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<base href="Analysis_Report_v4_assets/">
+<title>scRNA-seq 综合报告 — 成年肾 Tg/WT（正式流程）</title>
+<style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0 0 60px 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; background: #f5f7fa; color: #1f2937; line-height: 1.6; }
+    .header { background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 60%, #2b6cb0 100%); color: #fff; padding: 34px 40px 28px 40px; }
+    .header h1 { margin: 0 0 10px 0; font-size: 26px; font-weight: 650; letter-spacing: .3px; }
+    .header p { margin: 0; opacity: .92; font-size: 14px; max-width: 1180px; }
+    .sticky-nav { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 40px; box-shadow: 0 2px 10px rgba(15,23,42,.04); }
+    .control-row { display: flex; align-items: center; gap: 14px; margin: 6px 0; flex-wrap: wrap; }
+    .control-row h3 { margin: 0; font-size: 13px; font-weight: 600; color: #475569; min-width: 92px; }
+    .tab-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn { padding: 6px 13px; font-size: 13px; border-radius: 7px; cursor: pointer; border: 1px solid #cbd5e1; background: #fff; color: #334155; transition: all .15s; }
+    .tab-btn:hover { border-color: #2b6cb0; color: #1e3a5f; }
+    .tab-btn.active { background: #2b6cb0; border-color: #2b6cb0; color: #fff; font-weight: 600; }
+    .badge-tg { background: #fed7d7; color: #9b2c2c; border-radius: 4px; padding: 0 5px; font-size: 11px; }
+    .badge-wt { background: #c6f6d5; color: #22543d; border-radius: 4px; padding: 0 5px; font-size: 11px; }
+    .tab-btn.active .badge-tg, .tab-btn.active .badge-wt { background: rgba(255,255,255,.25); color: #fff; }
+    .section { padding: 26px 40px 4px 40px; }
+    .section h2 { font-size: 20px; font-weight: 650; color: #1e3a5f; margin: 0 0 14px 0; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+    .explanation { background: #fff; border-left: 4px solid #2b6cb0; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 13.5px; color: #374151; }
+    .explanation p { margin: 4px 0; }
+    .warn { background: #fffbeb; border: 1px solid #fbd38d; border-left: 4px solid #d69e2e; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 13.5px; color: #744210; }
+    .ok { background: #f0fff4; border: 1px solid #9ae6b4; border-left: 4px solid #38a169; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 13.5px; color: #22543d; }
+    .grid-1, .grid-2, .grid-3 { display: grid; gap: 16px; margin-bottom: 16px; }
+    .grid-1 { grid-template-columns: 1fr; }
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+    .plot-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; box-shadow: 0 1px 3px rgba(15,23,42,.05); }
+    .plot-card h4 { margin: 0 0 10px 0; font-size: 14px; font-weight: 600; color: #2d3748; }
+    .pdf-container { width: 100%; height: 480px; border: 1px solid #e5e7eb; border-radius: 6px; background: #fbfdff; }
+    .pdf-large { height: 620px; }
+    .download-link { display: inline-block; margin-top: 8px; font-size: 12.5px; color: #2b6cb0; text-decoration: none; }
+    .download-link:hover { text-decoration: underline; }
+    .link-list { list-style: none; padding: 0; margin: 8px 0 0 0; }
+    .link-list li { margin: 3px 0; font-size: 12.5px; }
+    .link-list a { color: #2b6cb0; text-decoration: none; }
+    .link-list a:hover { text-decoration: underline; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.8px; }
+    th, td { border: 1px solid #e2e8f0; padding: 6px 9px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 600; color: #334155; }
+    tr:nth-child(even) td { background: #fafbfc; }
+    .mini-note { font-size: 12px; color: #64748b; margin: 8px 0 0 0; }
+    .selector-panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; margin-bottom: 16px; }
+    .selector-panel p { margin: 0 0 8px 0; font-size: 13.5px; }
+    .inline-tag { display: inline-block; padding: 1px 8px; border-radius: 4px; font-size: 11.5px; margin-right: 6px; }
+    .tag-sample { background: #e6efff; color: #1e3a5f; }
+    .tag-merge { background: #e9f7ef; color: #22543d; }
+    .tag-version { background: #fff5e6; color: #7b341e; }
+    .tag-main { background: #ebf8ff; color: #2a4365; }
+    code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; font-size: 12px; color: #2d3748; }
+    .flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; }
+    .flow span.step { background: #edf2f7; border: 1px solid #cbd5e1; border-radius: 6px; padding: 3px 9px; }
+    .flow span.arrow { color: #94a3b8; }
+    @media (max-width: 1100px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body onload="initReport()">
+
+<div class="header">
+    <h1>单细胞转录组分析 (scRNA-seq) 综合报告 — 成年肾 Tg/WT（正式流程 · 5 样本 · 50mt）</h1>
+    <p>正式结果 = <code>03_extended</code>（基于 02c 的 <strong>cluster-marker 注释</strong>）；<code>03_extended_scvi_based</code> 仅作 scVI 归档对照。目录布局：<code>01_seurat</code> → <code>02_downstream</code> → <code>03_extended</code>，与 <code>full_pipeline_bundle</code> 的 02c / 03a–03f 阶段一一对应。</p>
+</div>
+
+<div class="sticky-nav">
+    <div class="control-row">
+        <h3>结果版本</h3>
+        <div class="tab-buttons" id="version-buttons"></div>
+    </div>
+    <div class="control-row">
+        <h3>Merge 视角</h3>
+        <div class="tab-buttons">
+            <button class="tab-btn merge-btn active" data-merge="Merge" onclick="updateMerge('Merge')">Merge</button>
+            <button class="tab-btn merge-btn" data-merge="Tg" onclick="updateMerge('Tg')">Tg <span class="badge-tg">Tg</span></button>
+            <button class="tab-btn merge-btn" data-merge="WT" onclick="updateMerge('WT')">WT <span class="badge-wt">WT</span></button>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>1. 分析方案与流程对应</h2>
+    <div class="explanation">
+        <p>正式流程（<code>full_pipeline_bundle</code>）分阶段产出本目录：<strong>02</strong> 注释与合并 → <strong>02c</strong> cluster-marker 主注释 → <strong>03a</strong> 扩展分析（01–12、90–92、WT vs Tg）→ <strong>03d/03e</strong> 趋势聚类（96）→ <strong>03f</strong> Podo/PEC 重建 → <strong>03g</strong> 路径映射。</p>
+        <p>主注释列为 <code>celltype_cluster_marker</code>（02c 写入），03a–03f 全部基于该列；scVI 结果已归档到 <code>02_downstream/_scvi_annotation_archive/</code> 与 <code>03_extended_scvi_based/</code>，本报告仅在“结果版本”切到归档时才展示后者。</p>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card">
+            <h4>阶段与目录对应</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>阶段</th><th>脚本</th><th>本目录产物</th></tr></thead>
+                    <tbody>
+                        <tr><td>Stage 1</td><td>01b_seurat_analysis.R</td><td>01_seurat/&lt;SAMPLE&gt;_seurat_results/</td></tr>
+                        <tr><td>02</td><td>02_annotation_merge.R</td><td>02_downstream/&lt;SAMPLE&gt;、Tg_merge、WT_merge、TGWT_merge</td></tr>
+                        <tr><td>02c</td><td>02c_cluster_marker_annotation.R</td><td>02_downstream/TGWT_merge/cluster_marker/（主注释）</td></tr>
+                        <tr><td>03a</td><td>03a_extended_full.R</td><td>03_extended/{01–12, 90–92, WT_merge_vs_Tg_merge}</td></tr>
+                        <tr><td>03d/03e</td><td>03d_trend_96.R / 03e_template_trend_enrichment.R</td><td>03_extended/96_Trend_GeneClusters_ManualRes</td></tr>
+                        <tr><td>03f</td><td>03f_rebuild_podopec_rds.R</td><td>90 的 Podo/PEC 重建文件</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mini-note"><code>notuse/</code> 与 <code>03_extended_new_annotation_20261205_200657</code> 为弃用中间结果，本报告不引用。</p>
+        </div>
+        <div class="plot-card">
+            <h4>当前选择</h4>
+            <p style="font-size:13.5px;margin:6px 0;">结果版本：<strong id="version-name-overview">正式流程（03_extended）</strong></p>
+            <p style="font-size:13.5px;margin:6px 0;">Merge 视角：<strong id="merge-name-overview">Merge</strong></p>
+            <p style="font-size:13.5px;margin:6px 0;">细胞总数（QC 后）：<strong>28,280</strong>（5 样本，50% mt）</p>
+            <ul class="link-list">
+                <li><a href="00_manifest/README.txt" target="_blank">查看：新旧路径映射说明</a></li>
+                <li><a href="03_extended/00_Run_Parameters.txt" target="_blank">查看：03_extended 运行参数</a></li>
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/08_Subcluster_Workflow.txt" target="_blank">查看：cluster12 亚聚类工作流说明</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>2. 单样本 Cell Ranger 指标</h2>
+    <div class="explanation">
+        <p>本结果目录未保留 <code>cellranger/&lt;sample&gt;/web_summary.html</code>，改为对齐上游 <code>cellranger_metrics_combined.csv</code> 的核心指标；QC 过滤在 Seurat 侧完成（50% mt）。</p>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card">
+            <h4>Cell Ranger 核心指标（dataset = scRNA_pipeline_output）</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Sample</th><th>Group</th><th>Estimated Cells</th><th>Fraction Reads in Cells</th><th>Mean Reads/Cell</th><th>Median Genes</th><th>Median UMI</th><th>Saturation</th><th>Valid Barcodes</th><th>Alarm</th></tr></thead>
+                    <tbody id="cr-body"></tbody>
+                </table>
+            </div>
+            <ul class="link-list"><li><a href="cellranger_metrics_combined.csv" target="_blank">下载：上游 Cell Ranger 指标汇总（上级目录）</a></li></ul>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>3. 数据质量控制 (QC) 与过滤</h2>
+    <div class="explanation">
+        <p>单样本视角：过滤前后 QC 分布、测序深度与基因数相关性，以及 QC 后每样本细胞数与核心统计（阈值 <code>percent.mt &lt; 50%</code>）。</p>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card">
+            <h4>QC 后每样本细胞数与核心统计</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Sample</th><th>Group</th><th>QC 后细胞数</th><th>检测基因总数</th><th>中位 nFeature_RNA</th><th>中位 nCount_RNA</th><th>中位 percent.mt</th><th>平均 percent.mt</th></tr></thead>
+                    <tbody id="qc-body"></tbody>
+                </table>
+            </div>
+            <ul class="link-list">
+                <li><a href="01_seurat/00_PostQC_CellSummary.csv" target="_blank">下载：QC 后每样本细胞数汇总</a></li>
+                <li><a href="01_seurat/mt_cutoff_scan_summary.csv" target="_blank">下载：mt 阈值扫描汇总</a></li>
+                <li><a href="01_seurat/mt_cutoff_scan_counts.csv" target="_blank">下载：mt 阈值扫描计数明细</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="selector-panel">
+        <p><span class="inline-tag tag-sample">单样本视角</span> 当前样本：<strong id="current-sample-label">TgB1B12</strong></p>
+        <div class="tab-buttons" id="sample-buttons"></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>过滤前质控分布 (Violin Plot)</h4>
+            <iframe id="iframe-qc-before" class="pdf-container" src=""></iframe>
+            <a id="dl-qc-before" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>测序深度与基因数相关性</h4>
+            <iframe id="iframe-qc-scatter" class="pdf-container" src=""></iframe>
+            <a id="dl-qc-scatter" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card"><h4>过滤后总体 QC 分布</h4>
+            <iframe id="iframe-qc-after" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-qc-after" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>4. 单样本降维与聚类</h2>
+    <div class="explanation"><p>高变基因、PCA、Elbow、UMAP 与 Top marker 热图，用于判断单样本聚类结构是否合理。</p></div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>高变基因 (Variable Features)</h4>
+            <iframe id="iframe-varfeatures" class="pdf-container" src=""></iframe>
+            <a id="dl-varfeatures" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>PCA 散点</h4>
+            <iframe id="iframe-pca" class="pdf-container" src=""></iframe>
+            <a id="dl-pca" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>PCA Elbow</h4>
+            <iframe id="iframe-elbow" class="pdf-container" src=""></iframe>
+            <a id="dl-elbow" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>UMAP（Seurat cluster）</h4>
+            <iframe id="iframe-umap-single" class="pdf-container" src=""></iframe>
+            <a id="dl-umap-single" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card"><h4>Cluster Top Markers 热图</h4>
+            <iframe id="iframe-topmarkers" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-topmarkers" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-single-cluster-markers" href="" target="_blank">下载：cluster marker（08_Cluster_Markers.csv）</a></li>
+                <li><a id="dl-single-run-params" href="" target="_blank">查看：单样本运行参数</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>5. 单样本注释参考（scVI 归档）</h2>
+    <div class="explanation">
+        <p>标准流程的主注释在 merge 层由 02c 的 cluster-marker 完成（见第 7 节），单样本层面不再做独立注释分析。此处仅保留<strong>一张 scVI mapped 注释 UMAP</strong> 作为对照参考；scVI 已归档到 <code>02_downstream/_scvi_annotation_archive/</code>，不属于结果主线。</p>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card">
+            <h4>scVI mapped 注释 UMAP（<span id="current-scvi-sample">TgB1B12</span>，仅参考）</h4>
+            <iframe id="iframe-scvi-mapped" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-scvi-mapped" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-single-metadata" href="" target="_blank">下载：单样本细胞 metadata</a></li>
+                <li><a id="dl-single-seurat-markers" href="" target="_blank">下载：Seurat cluster Top20 marker</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>6. Merge 整合结果</h2>
+    <div class="explanation">
+        <p>Merge 对应 <code>02_downstream/TGWT_merge/</code>，Tg 对应 <code>Tg_merge/</code>，WT 对应 <code>WT_merge/</code>。展示整合后 UMAP、分组 UMAP、校正前后对比与批次效应指标。</p>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>整合后 UMAP by Batch</h4>
+            <iframe id="iframe-after-batch" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-after-batch" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>整合后 UMAP by Cluster</h4>
+            <iframe id="iframe-after-cluster" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-after-cluster" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-after-tg"><h4>Tg-only UMAP by Sample</h4>
+            <iframe id="iframe-after-tg" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-after-tg" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-after-wt"><h4>WT-only UMAP by Sample</h4>
+            <iframe id="iframe-after-wt" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-after-wt" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2" id="before-wrap">
+        <div class="plot-card"><h4>校正前 UMAP by Batch</h4>
+            <iframe id="iframe-before-batch" class="pdf-container" src=""></iframe>
+            <a id="dl-before-batch" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>校正前 UMAP by Cluster</h4>
+            <iframe id="iframe-before-cluster" class="pdf-container" src=""></iframe>
+            <a id="dl-before-cluster" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card"><h4>批次效应与 merge 信息</h4>
+            <ul class="link-list">
+                <li><a id="dl-batch-metrics" href="" target="_blank">下载：批次效应指标</a></li>
+                <li><a id="dl-merge-info" href="" target="_blank">查看：merge 运行信息</a></li>
+                <li><a id="dl-merge-metadata" href="" target="_blank">下载：merge 细胞 metadata</a></li>
+                <li><a id="dl-merge-seurat-markers" href="" target="_blank">下载：merge Seurat cluster Top20 marker</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>7. Merge 主注释：cluster-marker（02c）</h2>
+    <div class="explanation">
+        <p><span class="inline-tag tag-main">主注释</span> <code>celltype_cluster_marker</code> 由 <code>02c_cluster_marker_annotation.R</code> 在 <code>TGWT_merge</code> 上按严格 marker 面板逐 cluster 判定；<strong>主注释不含 Podo-like</strong>，混合 cluster 12（685 细胞）单独二次聚类为 Podocyte / PEC / PT / PT-Inj。</p>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card">
+            <h4>必选细胞类型 marker 面板</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Cell type</th><th>Marker</th></tr></thead>
+                    <tbody>
+                        <tr><td>Podocyte</td><td>Wt1, Nphs1, Nphs2</td></tr>
+                        <tr><td>Mesangial cell</td><td>Pdgfrb, Meis1, Itga8</td></tr>
+                        <tr><td>Endothelial cell</td><td>Pecam1, Emcn</td></tr>
+                        <tr><td>PEC</td><td>Cldn1, Pax2, Pax8, Cd44</td></tr>
+                        <tr><td>其他（PT / PT-Inj / TAL / LOH / DCT / CNT-CD / Immune / Stromal / Pericyte-VSMC）</td><td>按各自经典 marker 判定，不额外加 marker</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mini-note"><code>Ism1</code>、<code>Casp3</code>、<code>Casp7</code>、<code>Mki67</code> 不进入任何注释面板。</p>
+        </div>
+        <div class="plot-card">
+            <h4>cluster12 亚聚类工作流</h4>
+            <p style="font-size:13px;margin:4px 0;">混合 cluster 细胞：685；拆出 PT-like：227；Podocyte/PEC 重新聚类：458；最终分辨率 0.60；子聚类 5 个（157 / 115 / 72 / 58 / 56）。</p>
+            <ul class="link-list">
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/06_Cluster12_Subcluster_Annotation.csv" target="_blank">下载：cluster12 亚聚类注释表</a></li>
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/04_ClusterMarker_vs_scVI_Confusion.csv" target="_blank">下载：cluster-marker vs scVI 混淆矩阵</a></li>
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/08_Subcluster_Workflow.txt" target="_blank">查看：工作流说明</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>主注释 UMAP</h4>
+            <iframe id="iframe-cmk-umap" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-cmk-umap" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>Marker DotPlot（cluster-marker 面板）</h4>
+            <iframe id="iframe-cmk-dot" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-cmk-dot" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card">
+            <h4>cluster 级注释表（22 个 cluster）</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>cluster</th><th>n_cells</th><th>assigned_label</th><th>top_score_label</th><th>score_max</th><th>score_margin</th></tr></thead>
+                    <tbody id="cmk-ann-body"></tbody>
+                </table>
+            </div>
+            <ul class="link-list">
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/00_ClusterMarker_Annotation.csv" target="_blank">下载：cluster 注释表</a></li>
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/01_ClusterMarker_ScoreMatrix.csv" target="_blank">下载：cluster × celltype 评分矩阵</a></li>
+            </ul>
+        </div>
+        <div class="plot-card">
+            <h4>主注释细胞类型计数（12 类）</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Cell type</th><th>n_cells</th></tr></thead>
+                    <tbody id="cmk-counts-body"></tbody>
+                </table>
+            </div>
+            <ul class="link-list">
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/TGWT_merge_ClusterMarker_Counts.csv" target="_blank">下载：细胞类型计数表</a></li>
+                <li><a href="02_downstream/TGWT_merge/cluster_marker/05_RequiredCellType_Counts.csv" target="_blank">下载：必选类型 × 样本计数（长表）</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="grid-1">
+        <div class="plot-card">
+            <h4>必选类型 × 样本细胞数矩阵</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Cell type</th><th>TgB1B12</th><th>TgS854</th><th>TgS855</th><th>WT6856</th><th>WTB3</th></tr></thead>
+                    <tbody id="cmk-matrix-body"></tbody>
+                </table>
+            </div>
+            <p class="mini-note">本轮结果已不再单独输出 PT-Inj 的扩展 Pseudobulk 模块；Podocyte 与 PEC 每样本细胞数较少，均已进入下游 Podo/PEC 分支分析。</p>
+        </div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>cluster12 亚聚类 UMAP</h4>
+            <iframe id="iframe-cmk-sub12" class="pdf-container" src=""></iframe>
+            <a id="dl-cmk-sub12" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>主注释 GOI DotPlot</h4>
+            <iframe id="iframe-cmk-goi" class="pdf-container" src=""></iframe>
+            <a id="dl-cmk-goi" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>8. Merge 细胞类型比例（3v2 生物学重复）</h2>
+    <div class="explanation">
+        <p>来源：<code>&lt;结果版本&gt;/02_CellType_Proportion_3v2_BiologicalReplicates/</code>，按 Tg/WT × 3 重复统计细胞类型比例。</p>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-prop-grouped"><h4>细胞类型比例（Grouped Barplot）</h4>
+            <iframe id="iframe-prop-grouped" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-prop-grouped" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-prop-box"><h4>细胞类型比例（Boxplot）</h4>
+            <iframe id="iframe-prop-box" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-prop-box" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-prop-stats" href="" target="_blank">下载：比例统计表</a></li>
+                <li><a id="dl-prop-summary" href="" target="_blank">下载：分组汇总表</a></li>
+                <li><a id="dl-prop-persample" href="" target="_blank">下载：每样本比例表</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>9. Merged Marker DotPlots</h2>
+    <div class="explanation">
+        <p>来源：<code>&lt;结果版本&gt;/01_Merged_Marker_DotPlots/&lt;view&gt;/</code>，按 Merge / Tg / WT 三个视图提供全部细胞与 Podo/PEC 的 by cell type / by cluster marker DotPlot。</p>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-mdot-01"><h4>All Cells by Cell Type（<span class="merge-view-label">Merge</span>）</h4>
+            <iframe id="iframe-mdot-01" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-mdot-01" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-mdot-02"><h4>All Cells by Cluster（<span class="merge-view-label">Merge</span>）</h4>
+            <iframe id="iframe-mdot-02" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-mdot-02" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-mdot-07"><h4>Podo/PEC by Cell Type（<span class="merge-view-label">Merge</span>）</h4>
+            <iframe id="iframe-mdot-07" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-mdot-07" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-mdot-08"><h4>Podo/PEC by Cluster（<span class="merge-view-label">Merge</span>）</h4>
+            <iframe id="iframe-mdot-08" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-mdot-08" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>10. Podo/PEC Trajectory（90）</h2>
+    <div class="explanation">
+        <p><code>90_Trajectory_TGWT_merge_PodoPEC</code> 含 Merge / Tg / WT / Tg 独立 / WT 独立 五个视图；另有三分类（Podo / Podo-like / PEC）DotPlot（01b）与 selected markers DotPlot（01b_2），后者仅在 Merge / Tg / WT 视图生成。</p>
+    </div>
+    <div class="selector-panel">
+        <p><span class="inline-tag tag-merge">轨迹视图</span> 当前：<strong id="traj-view-label">Merge</strong></p>
+        <div class="tab-buttons" id="traj-view-buttons"></div>
+    </div>
+    <div class="warn" id="traj-mode-missing" style="display:none;"><p>当前版本没有可展示的轨迹 PDF。</p></div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-traj-dot"><h4>Trajectory Input DotPlot by Subcluster</h4>
+            <iframe id="iframe-traj-dot" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-dot" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-traj-feature"><h4>FeaturePlot UMAP</h4>
+            <iframe id="iframe-traj-feature" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-feature" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-traj-dot3"><h4>DotPlot：三分类（Podo / Podo-like / PEC）</h4>
+            <iframe id="iframe-traj-dot3" class="pdf-container" src=""></iframe>
+            <a id="dl-traj-dot3" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-traj-dot2"><h4>DotPlot：selected markers by subcluster（res=0.60）</h4>
+            <iframe id="iframe-traj-dot2" class="pdf-container" src=""></iframe>
+            <a id="dl-traj-dot2" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-traj-input"><h4>Input UMAP: Subcluster + CellType</h4>
+            <iframe id="iframe-traj-input" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-input" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-traj-subcluster"><h4>Monocle3 Trajectory by Subcluster</h4>
+            <iframe id="iframe-traj-subcluster" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-subcluster" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-traj-celltype"><h4>Monocle3 Trajectory by Cell Type</h4>
+            <iframe id="iframe-traj-celltype" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-celltype" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-traj-pseudotime"><h4>Monocle3 Trajectory by Pseudotime</h4>
+            <iframe id="iframe-traj-pseudotime" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-traj-pseudotime" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li id="li-traj-selection"><a id="dl-traj-selection" href="" target="_blank">查看：亚聚类分辨率选择说明</a></li>
+                <li id="li-traj-scan"><a id="dl-traj-scan" href="" target="_blank">下载：分辨率扫描表</a></li>
+                <li id="li-traj-markers-top20"><a id="dl-traj-markers-top20" href="" target="_blank">下载：亚聚类 Top20 marker</a></li>
+                <li id="li-traj-markers-top100"><a id="dl-traj-markers-top100" href="" target="_blank">下载：亚聚类 Top100 marker</a></li>
+                <li id="li-traj-guidance"><a id="dl-traj-guidance" href="" target="_blank">下载：marker guidance（按 cluster）</a></li>
+                <li id="li-traj-threeclass"><a id="dl-traj-threeclass" href="" target="_blank">下载：三分类 cluster 表（01b）</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>11. 子聚类细胞比例（91）</h2>
+    <div class="explanation"><p>Podo/PEC 亚聚类的 3v2 生物学重复比例，来源 <code>91_Subcluster_Proportion_3v2_BiologicalReplicates</code>。</p></div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>亚聚类比例（Grouped Barplot）</h4>
+            <iframe id="iframe-subprop-grouped" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-subprop-grouped" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>亚聚类比例（Boxplot）</h4>
+            <iframe id="iframe-subprop-box" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-subprop-box" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-subprop-stats" href="" target="_blank">下载：统计表</a></li>
+                <li><a id="dl-subprop-summary" href="" target="_blank">下载：分组汇总表</a></li>
+                <li><a id="dl-subprop-persample" href="" target="_blank">下载：每样本比例表</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>12. 子聚类 Pseudobulk（92）</h2>
+    <div class="explanation"><p><code>92_Subcluster_3v2_Pseudobulk</code>：按自动化 Podo/PEC 亚聚类逐个做 WT vs Tg 的 pseudobulk 差异分析。</p></div>
+    <div class="selector-panel">
+        <p><span class="inline-tag tag-merge">Pseudobulk</span> 当前亚聚类：<strong id="subpb-label">Subcluster_0</strong></p>
+        <div class="tab-buttons" id="subpb-buttons"></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>Pseudobulk Volcano</h4>
+            <iframe id="iframe-subpb-volcano" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-subpb-volcano" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>Top DEG Heatmap</h4>
+            <iframe id="iframe-subpb-heatmap" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-subpb-heatmap" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-subpb-counts" href="" target="_blank">下载：每样本细胞数</a></li>
+                <li><a id="dl-subpb-deg-all" href="" target="_blank">下载：全量 DEG</a></li>
+                <li><a id="dl-subpb-deg-sig" href="" target="_blank">下载：显著 DEG</a></li>
+                <li><a id="dl-subpb-up-tg" href="" target="_blank">下载：Up in Tg</a></li>
+                <li><a id="dl-subpb-up-wt" href="" target="_blank">下载：Up in WT</a></li>
+                <li><a id="dl-subpb-detected" href="" target="_blank">查看：标签命中说明</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>13. 扩展 Pseudobulk DEG 与富集（按 cell type）</h2>
+    <div class="explanation">
+        <p>按当前版本的 cell type 列表（正式版 12 类，归档 scVI 版 10 类）做 WT_merge vs Tg_merge（各 3 个生物学重复）的 pseudobulk 差异分析与 8 套富集（KEGG / Reactome / WikiPathways / GO BP·CC·MF / Hallmark / MSigDB C2）。缺失条目会标注“无显著条目”。</p>
+    </div>
+    <div class="selector-panel">
+        <p><span class="inline-tag tag-merge">Cell type</span> 当前：<strong id="ct-label">TAL</strong> ｜ 版本：<strong id="ct-version-label">正式流程</strong></p>
+        <div class="tab-buttons" id="ct-buttons"></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card" id="card-ext-volcano"><h4>Pseudobulk Volcano（<span id="ct-volcano-label">TAL</span>）</h4>
+            <iframe id="iframe-ext-volcano" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-ext-volcano" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card" id="card-ext-heatmap"><h4>Top DEG Heatmap（<span id="ct-heatmap-label">TAL</span>）</h4>
+            <iframe id="iframe-ext-heatmap" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-ext-heatmap" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-ext-counts" href="" target="_blank">下载：每样本细胞数</a></li>
+                <li><a id="dl-ext-deg-all" href="" target="_blank">下载：全量 DEG</a></li>
+                <li><a id="dl-ext-deg-sig" href="" target="_blank">下载：显著 DEG</a></li>
+                <li><a id="dl-ext-up-tg" href="" target="_blank">下载：Up in Tg</a></li>
+                <li><a id="dl-ext-up-wt" href="" target="_blank">下载：Up in WT</a></li>
+                <li><a id="dl-ext-detected" href="" target="_blank">查看：标签命中说明</a></li>
+            </ul></div>
+    </div>
+    <h4 style="font-size:15px;color:#1e3a5f;margin:18px 0 10px 0;">富集结果：Up in Tg</h4>
+    <div class="grid-3" id="enrich-tg-grid"></div>
+    <h4 style="font-size:15px;color:#1e3a5f;margin:18px 0 10px 0;">富集结果：Up in WT</h4>
+    <div class="grid-3" id="enrich-wt-grid"></div>
+</div>
+
+<div class="section">
+    <h2>14. WT vs Tg 跨样本比较</h2>
+    <div class="explanation">
+        <p>来源：<code>&lt;结果版本&gt;/WT_merge_vs_Tg_merge/</code>，两个独立 merge 对象的 3v2 比例比较、pseudobulk 差异与富集。</p>
+    </div>
+    <div class="selector-panel">
+        <p><span class="inline-tag tag-merge">跨样本比较</span> 当前 cell type：<strong id="wtct-label">TAL</strong></p>
+        <div class="tab-buttons" id="wtct-buttons"></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>3v2 Biological Replicates: Grouped Barplot</h4>
+            <iframe id="iframe-wt-prop-bar" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-wt-prop-bar" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>3v2 Biological Replicates: Boxplot</h4>
+            <iframe id="iframe-wt-prop-box" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-wt-prop-box" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-wt-prop-stats" href="" target="_blank">下载：比例统计表</a></li>
+                <li><a id="dl-wt-prop-summary" href="" target="_blank">下载：比例分组汇总</a></li>
+            </ul></div>
+    </div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>Pseudobulk Volcano（<span id="wtct-volcano-label">TAL</span>）</h4>
+            <iframe id="iframe-wt-volcano" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-wt-volcano" class="download-link" href="" target="_blank">全屏查看/下载</a></div>
+        <div class="plot-card"><h4>Top DEG Heatmap（<span id="wtct-heatmap-label">TAL</span>）</h4>
+            <iframe id="iframe-wt-heatmap" class="pdf-container pdf-large" src=""></iframe>
+            <a id="dl-wt-heatmap" class="download-link" href="" target="_blank">全屏查看/下载</a>
+            <ul class="link-list">
+                <li><a id="dl-wt-deg-sig" href="" target="_blank">下载：显著 DEG</a></li>
+                <li><a id="dl-wt-deg-up-tg" href="" target="_blank">下载：Up in Tg</a></li>
+                <li><a id="dl-wt-deg-up-wt" href="" target="_blank">下载：Up in WT</a></li>
+                <li><a id="dl-wt-counts" href="" target="_blank">下载：每样本细胞数</a></li>
+                <li><a id="dl-wt-mapping" href="" target="_blank">查看：注释映射报告</a></li>
+            </ul></div>
+    </div>
+    <h4 style="font-size:15px;color:#1e3a5f;margin:18px 0 10px 0;">跨样本富集：Up in Tg</h4>
+    <div class="grid-3" id="wtenrich-tg-grid"></div>
+    <h4 style="font-size:15px;color:#1e3a5f;margin:18px 0 10px 0;">跨样本富集：Up in WT</h4>
+    <div class="grid-3" id="wtenrich-wt-grid"></div>
+</div>
+
+<div class="section">
+    <h2>15. 趋势基因聚类（96）</h2>
+    <div class="explanation">
+        <p><code>96_Trend_GeneClusters_ManualRes</code>：基于手动分辨率亚聚类，对 TGWT_merge / Tg / WT 分别做基因趋势聚类，并提供 WT 基线对齐 Tg 的跨分组比较（03_Profile_WT_vs_Tg_ByCelltype）。</p>
+    </div>
+    <div class="warn" id="trend-missing" style="display:none;"><p>当前版本没有 96 趋势模块。</p></div>
+    <div id="trend-wrap">
+        <div class="selector-panel">
+            <p><span class="inline-tag tag-merge">趋势剖面</span> 当前：<strong id="trend-label">TGWT_merge</strong></p>
+            <div class="tab-buttons" id="trend-buttons"></div>
+        </div>
+        <div class="grid-2" id="trend-grid"></div>
+        <div class="grid-1">
+            <div class="plot-card"><h4>趋势汇总与参数</h4>
+                <ul class="link-list" id="trend-links"></ul></div>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>16. 汇总下载</h2>
+    <div class="explanation"><p>合并级汇总表，路径随顶部结果版本切换。</p></div>
+    <div class="grid-2">
+        <div class="plot-card"><h4>DEG 与富集汇总</h4>
+            <ul class="link-list">
+                <li><a id="dl-sum-deg" href="" target="_blank">下载：显著 Pseudobulk DEG 合并表</a></li>
+                <li><a id="dl-sum-enrich" href="" target="_blank">下载：富集结果汇总表</a></li>
+                <li><a id="dl-sum-params" href="" target="_blank">查看：扩展分析运行参数</a></li>
+                <li><a id="dl-sum-proportion" href="" target="_blank">下载：cell type 比例统计表</a></li>
+            </ul></div>
+        <div class="plot-card"><h4>跨样本比较汇总</h4>
+            <ul class="link-list">
+                <li><a id="dl-wt-sum-deg" href="" target="_blank">下载：跨样本显著 DEG 合并表</a></li>
+                <li><a id="dl-wt-sum-enrich" href="" target="_blank">下载：跨样本富集汇总表</a></li>
+                <li><a id="dl-wt-sum-params" href="" target="_blank">查看：跨样本运行参数</a></li>
+                <li><a id="dl-wt-dots" href="" target="_blank">打开：跨样本 Merged Marker DotPlots</a></li>
+            </ul></div>
+    </div>
+</div>
+
+<script>
+const CFG = {"versions": {"official": {"root": "03_extended", "label": "正式流程（03_extended · cluster-marker 注释）", "cellTypes": [{"dir": "03_3v2_Pseudobulk_TAL", "label": "TAL", "volcano": true, "heatmap": true}, {"dir": "04_3v2_Pseudobulk_Endothelial_cell", "label": "Endothelial_cell", "volcano": true, "heatmap": true}, {"dir": "05_3v2_Pseudobulk_CNT_CD", "label": "CNT_CD", "volcano": true, "heatmap": true}, {"dir": "06_3v2_Pseudobulk_DCT", "label": "DCT", "volcano": true, "heatmap": true}, {"dir": "07_3v2_Pseudobulk_PT", "label": "PT", "volcano": true, "heatmap": true}, {"dir": "08_3v2_Pseudobulk_Pericyte_VSMC", "label": "Pericyte_VSMC", "volcano": true, "heatmap": true}, {"dir": "09_3v2_Pseudobulk_LOH", "label": "LOH", "volcano": true, "heatmap": true}, {"dir": "10_3v2_Pseudobulk_Immune", "label": "Immune", "volcano": true, "heatmap": true}, {"dir": "11_3v2_Pseudobulk_Mesangial_cell", "label": "Mesangial_cell", "volcano": true, "heatmap": true}, {"dir": "12_3v2_Pseudobulk_Fibroblast_Myofibroblast", "label": "Fibroblast_Myofibroblast", "volcano": true, "heatmap": true}, {"dir": "13_3v2_Pseudobulk_PEC", "label": "PEC", "volcano": true, "heatmap": true}, {"dir": "14_3v2_Pseudobulk_Podocyte", "label": "Podocyte", "volcano": true, "heatmap": true}], "enrich": {"03_3v2_Pseudobulk_TAL|Up_in_Tg": "11111111", "03_3v2_Pseudobulk_TAL|Up_in_WT": "00110111", "04_3v2_Pseudobulk_Endothelial_cell|Up_in_Tg": "11111111", "04_3v2_Pseudobulk_Endothelial_cell|Up_in_WT": "10111111", "05_3v2_Pseudobulk_CNT_CD|Up_in_Tg": "11111111", "05_3v2_Pseudobulk_CNT_CD|Up_in_WT": "11000001", "06_3v2_Pseudobulk_DCT|Up_in_Tg": "11111111", "06_3v2_Pseudobulk_DCT|Up_in_WT": "00000000", "07_3v2_Pseudobulk_PT|Up_in_Tg": "11111111", "07_3v2_Pseudobulk_PT|Up_in_WT": "11111111", "08_3v2_Pseudobulk_Pericyte_VSMC|Up_in_Tg": "10111111", "08_3v2_Pseudobulk_Pericyte_VSMC|Up_in_WT": "11111101", "09_3v2_Pseudobulk_LOH|Up_in_Tg": "11111111", "09_3v2_Pseudobulk_LOH|Up_in_WT": "01000111", "10_3v2_Pseudobulk_Immune|Up_in_Tg": "11111111", "10_3v2_Pseudobulk_Immune|Up_in_WT": "11111111", "11_3v2_Pseudobulk_Mesangial_cell|Up_in_Tg": "11111111", "11_3v2_Pseudobulk_Mesangial_cell|Up_in_WT": "11000100", "12_3v2_Pseudobulk_Fibroblast_Myofibroblast|Up_in_Tg": "11111111", "12_3v2_Pseudobulk_Fibroblast_Myofibroblast|Up_in_WT": "00010011", "13_3v2_Pseudobulk_PEC|Up_in_Tg": "11111111", "13_3v2_Pseudobulk_PEC|Up_in_WT": "11011111", "14_3v2_Pseudobulk_Podocyte|Up_in_Tg": "11111111", "14_3v2_Pseudobulk_Podocyte|Up_in_WT": "00010001"}, "wtenrich": {"03_3v2_Pseudobulk_TAL|Up_in_Tg": "11111111", "03_3v2_Pseudobulk_TAL|Up_in_WT": "00110111", "04_3v2_Pseudobulk_Endothelial_cell|Up_in_Tg": "11111111", "04_3v2_Pseudobulk_Endothelial_cell|Up_in_WT": "10111111", "05_3v2_Pseudobulk_CNT_CD|Up_in_Tg": "11111111", "05_3v2_Pseudobulk_CNT_CD|Up_in_WT": "11000001", "06_3v2_Pseudobulk_DCT|Up_in_Tg": "11111111", "06_3v2_Pseudobulk_DCT|Up_in_WT": "00000000", "07_3v2_Pseudobulk_PT|Up_in_Tg": "11111111", "07_3v2_Pseudobulk_PT|Up_in_WT": "11111111", "08_3v2_Pseudobulk_Pericyte_VSMC|Up_in_Tg": "10111111", "08_3v2_Pseudobulk_Pericyte_VSMC|Up_in_WT": "11111101", "09_3v2_Pseudobulk_LOH|Up_in_Tg": "11111111", "09_3v2_Pseudobulk_LOH|Up_in_WT": "01000111", "10_3v2_Pseudobulk_Immune|Up_in_Tg": "11111111", "10_3v2_Pseudobulk_Immune|Up_in_WT": "11111111", "11_3v2_Pseudobulk_Mesangial_cell|Up_in_Tg": "11111111", "11_3v2_Pseudobulk_Mesangial_cell|Up_in_WT": "11000100", "12_3v2_Pseudobulk_Fibroblast_Myofibroblast|Up_in_Tg": "11111111", "12_3v2_Pseudobulk_Fibroblast_Myofibroblast|Up_in_WT": "00010011", "13_3v2_Pseudobulk_PEC|Up_in_Tg": "11111111", "13_3v2_Pseudobulk_PEC|Up_in_WT": "11011111", "14_3v2_Pseudobulk_Podocyte|Up_in_Tg": "11111111", "14_3v2_Pseudobulk_Podocyte|Up_in_WT": "00010001"}, "sub92": ["01_Subcluster_0", "02_Subcluster_1", "03_Subcluster_2", "04_Subcluster_3", "05_Subcluster_4", "06_Subcluster_5", "07_Subcluster_6"], "profiles": [{"dir": "03_Profile_TGWT_merge", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_Tg", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_WT", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_WT_vs_Tg_ByCelltype", "pdfs": ["03_WT_Tg_CombinedHeatmap_WithShiftTrend.pdf", "04_WT_Tg_CombinedHeatmap_WithShiftEnrichment.pdf", "20_WT_MainCluster_Line.pdf", "21_Tg_Secondary_Line.pdf", "22_WT_Tg_GroupHeatmap_ByTgSubcluster.pdf", "23_WT_Tg_GroupHeatmap_ShiftOnly.pdf"]}], "traj": {"std": {"exists": true, "views": {"00_Merge_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}, "01_Tg_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": false}, "02_WT_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": false}, "04_Tg_Independent_Trajectory": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}, "05_WT_Independent_Trajectory": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}}, "selection": true, "scan": true, "top20": true, "top100": true, "threeclass_table": true}}, "mergedDots": {"00_Merge_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"], "01_Tg_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"], "02_WT_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"]}, "prop": {"grouped": true, "box": true}, "wtdots": true}, "archive": {"root": "03_extended_scvi_based", "label": "归档：scVI 版（仅供对照）", "cellTypes": [{"dir": "03_3v2_Pseudobulk_DCT_CNT_CD", "label": "DCT_CNT_CD", "volcano": true, "heatmap": true}, {"dir": "04_3v2_Pseudobulk_Endothelial", "label": "Endothelial", "volcano": true, "heatmap": true}, {"dir": "05_3v2_Pseudobulk_TAL", "label": "TAL", "volcano": true, "heatmap": true}, {"dir": "06_3v2_Pseudobulk_Stromal", "label": "Stromal", "volcano": true, "heatmap": true}, {"dir": "07_3v2_Pseudobulk_PT", "label": "PT", "volcano": true, "heatmap": true}, {"dir": "08_3v2_Pseudobulk_LOH", "label": "LOH", "volcano": true, "heatmap": true}, {"dir": "09_3v2_Pseudobulk_Immune", "label": "Immune", "volcano": true, "heatmap": true}, {"dir": "10_3v2_Pseudobulk_Injury", "label": "Injury", "volcano": true, "heatmap": true}, {"dir": "11_3v2_Pseudobulk_PEC", "label": "PEC", "volcano": true, "heatmap": true}, {"dir": "12_3v2_Pseudobulk_Podo", "label": "Podo", "volcano": true, "heatmap": true}], "enrich": {"03_3v2_Pseudobulk_DCT_CNT_CD|Up_in_Tg": "11111111", "03_3v2_Pseudobulk_DCT_CNT_CD|Up_in_WT": "11110111", "04_3v2_Pseudobulk_Endothelial|Up_in_Tg": "11111111", "04_3v2_Pseudobulk_Endothelial|Up_in_WT": "11111111", "05_3v2_Pseudobulk_TAL|Up_in_Tg": "11111111", "05_3v2_Pseudobulk_TAL|Up_in_WT": "01110111", "06_3v2_Pseudobulk_Stromal|Up_in_Tg": "11111111", "06_3v2_Pseudobulk_Stromal|Up_in_WT": "00010001", "07_3v2_Pseudobulk_PT|Up_in_Tg": "11111111", "07_3v2_Pseudobulk_PT|Up_in_WT": "11111111", "08_3v2_Pseudobulk_LOH|Up_in_Tg": "11111111", "08_3v2_Pseudobulk_LOH|Up_in_WT": "00100110", "09_3v2_Pseudobulk_Immune|Up_in_Tg": "11111111", "09_3v2_Pseudobulk_Immune|Up_in_WT": "01111111", "10_3v2_Pseudobulk_Injury|Up_in_Tg": "11110101", "10_3v2_Pseudobulk_Injury|Up_in_WT": "00010101", "11_3v2_Pseudobulk_PEC|Up_in_Tg": "10111111", "11_3v2_Pseudobulk_PEC|Up_in_WT": "11111111", "12_3v2_Pseudobulk_Podo|Up_in_Tg": "00100111", "12_3v2_Pseudobulk_Podo|Up_in_WT": "00000001"}, "wtenrich": {"03_3v2_Pseudobulk_DCT_CNT_CD|Up_in_Tg": "11111111", "03_3v2_Pseudobulk_DCT_CNT_CD|Up_in_WT": "11110111", "04_3v2_Pseudobulk_Endothelial|Up_in_Tg": "11111111", "04_3v2_Pseudobulk_Endothelial|Up_in_WT": "11111111", "05_3v2_Pseudobulk_TAL|Up_in_Tg": "11111111", "05_3v2_Pseudobulk_TAL|Up_in_WT": "01110111", "06_3v2_Pseudobulk_Stromal|Up_in_Tg": "11111111", "06_3v2_Pseudobulk_Stromal|Up_in_WT": "00010001", "07_3v2_Pseudobulk_PT|Up_in_Tg": "11111111", "07_3v2_Pseudobulk_PT|Up_in_WT": "11111111", "08_3v2_Pseudobulk_LOH|Up_in_Tg": "11111111", "08_3v2_Pseudobulk_LOH|Up_in_WT": "00100110", "09_3v2_Pseudobulk_Immune|Up_in_Tg": "11111111", "09_3v2_Pseudobulk_Immune|Up_in_WT": "01111111", "10_3v2_Pseudobulk_Injury|Up_in_Tg": "11110101", "10_3v2_Pseudobulk_Injury|Up_in_WT": "00010101", "11_3v2_Pseudobulk_PEC|Up_in_Tg": "10111111", "11_3v2_Pseudobulk_PEC|Up_in_WT": "11111111", "12_3v2_Pseudobulk_Podo|Up_in_Tg": "00100111", "12_3v2_Pseudobulk_Podo|Up_in_WT": "00000001"}, "sub92": ["01_Subcluster_0", "02_Subcluster_1", "03_Subcluster_2", "04_Subcluster_3"], "profiles": [{"dir": "03_Profile_TGWT_merge", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_Tg", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_WT", "pdfs": ["01_GeneClusterTrend_Overview.pdf", "02_GeneClusterTrend_Line.pdf", "03_GeneClusterTrend_Heatmap.pdf", "06_GeneClusterTrend_Both_WithEnrichment.pdf", "07_GeneClusterTrend_Line_WithEnrichment.pdf"]}, {"dir": "03_Profile_WT_vs_Tg_ByCelltype", "pdfs": ["03_WT_Tg_CombinedHeatmap_WithShiftTrend.pdf", "04_WT_Tg_CombinedHeatmap_WithShiftEnrichment.pdf", "20_WT_MainCluster_Line.pdf", "21_Tg_Secondary_Line.pdf", "22_WT_Tg_GroupHeatmap_ByTgSubcluster.pdf", "23_WT_Tg_GroupHeatmap_ShiftOnly.pdf"]}], "traj": {"std": {"exists": true, "views": {"00_Merge_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}, "01_Tg_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": false}, "02_WT_View": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": false}, "04_Tg_Independent_Trajectory": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}, "05_WT_Independent_Trajectory": {"pdfs": ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "04_Monocle3_Trajectory_BySubcluster.pdf", "05_Monocle3_Trajectory_ByCellType.pdf", "06_Monocle3_Trajectory_ByPseudotime.pdf"], "guidance": true}}, "selection": true, "scan": true, "top20": true, "top100": true, "threeclass_table": false}}, "mergedDots": {"00_Merge_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"], "01_Tg_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"], "02_WT_View": ["01_MergedMarkerDotPlot_AllCells_ByCellType.pdf", "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf", "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf", "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf"]}, "prop": {"grouped": true, "box": true}, "wtdots": true}}, "samples": ["TgB1B12", "TgS854", "TgS855", "WT6856", "WTB3"], "group": {"TgB1B12": "Tg", "TgS854": "Tg", "TgS855": "Tg", "WT6856": "WT", "WTB3": "WT"}, "qc": [["TgB1B12", "Tg", 5944, 22930, 2039, 5296.5, 22.28, 22.38], ["TgS854", "Tg", 7131, 22893, 2058, 5438, 24.13, 23.91], ["TgS855", "Tg", 4251, 22036, 1960, 5288, 27.03, 26.02], ["WT6856", "WT", 5386, 22378, 2225, 6140, 26.43, 25.5], ["WTB3", "WT", 5568, 22187, 1917, 5011, 26.22, 25.35]], "cr": [["TgB1B12", "Tg", "8,139", "78.8%", "62,630", "1,726", "5,200", "58.5%", "79.6%", "无"], ["TgS854", "Tg", "9,403", "79.0%", "52,907", "1,904", "6,000", "45.5%", "79.6%", "无"], ["TgS855", "Tg", "6,962", "68.3%", "67,835", "1,448", "4,912", "50.1%", "80.0%", "Low Fraction Reads in Cells (WARN)"], ["WT6856", "WT", "7,343", "73.9%", "68,706", "1,825", "5,486", "50.7%", "78.7%", "无"], ["WTB3", "WT", "8,088", "78.4%", "59,885", "1,621", "5,121", "55.9%", "78.2%", "无"]], "dbs": [{"key": "01", "label": "KEGG", "file": "01_KEGG"}, {"key": "02", "label": "Reactome", "file": "02_Reactome"}, {"key": "03", "label": "WikiPathways", "file": "03_WikiPathways"}, {"key": "04", "label": "GO BP", "file": "04_GO_BP"}, {"key": "05", "label": "GO CC", "file": "05_GO_CC"}, {"key": "06", "label": "GO MF", "file": "06_GO_MF"}, {"key": "07", "label": "Hallmark", "file": "07_Hallmark"}, {"key": "08", "label": "MSigDB C2", "file": "08_MSigDB_C2_Curated"}], "sampleAvail": {"TgB1B12": {"pec": true}, "TgS854": {"pec": false}, "TgS855": {"pec": true}, "WT6856": {"pec": true}, "WTB3": {"pec": true}}, "cmkAnn": [["0", "3719", "TAL", "TAL", "1.9364", "2.0625"], ["1", "3332", "DCT", "DCT", "2.617", "1.7752"], ["2", "2723", "TAL", "TAL", "2.2496", "2.123"], ["3", "2195", "PT", "PT", "3.5105", "3.7053"], ["4", "2167", "Endothelial cell", "Endothelial cell", "2.5224", "2.7459"], ["5", "1779", "Pericyte/VSMC", "Pericyte/VSMC", "4.0739", "1.9019"], ["6", "1760", "Endothelial cell", "Endothelial cell", "2.2473", "2.4498"], ["7", "1617", "Endothelial cell", "Endothelial cell", "1.7204", "0.3307"], ["8", "1420", "CNT/CD", "DCT", "1.5687", "0.366"], ["9", "1199", "CNT/CD", "CNT/CD", "1.6921", "1.3737"], ["10", "1195", "CNT/CD", "CNT/CD", "0.4835", "0.1096"], ["11", "699", "LOH", "PEC", "1.075", "1.0162"], ["12", "685", "__SUBCLUSTER__", "Podocyte", "4.4222", "2.8748"], ["13", "620", "CNT/CD", "CNT/CD", "1.3423", "0.6035"], ["14", "613", "Immune", "Immune", "4.4603", "3.8416"], ["15", "550", "Mesangial cell", "Mesangial cell", "3.2048", "2.1824"], ["16", "510", "PT", "PT", "2.4806", "2.7489"], ["17", "421", "LOH", "PEC", "1.1806", "0.1869"], ["18", "310", "Fibroblast/Myofibroblast", "Fibroblast/Myofibroblast", "3.582", "2.353"], ["19", "271", "Endothelial cell", "Endothelial cell", "1.2616", "0.2196"], ["20", "249", "Immune", "Endothelial cell", "0.5346", "0.5152"], ["21", "246", "CNT/CD", "TAL", "1.4797", "0.8427"]], "cmkCounts": [["CNT/CD", "4680"], ["DCT", "3332"], ["Endothelial cell", "5815"], ["Fibroblast/Myofibroblast", "310"], ["Immune", "862"], ["LOH", "1120"], ["Mesangial cell", "550"], ["PEC", "284"], ["Pericyte/VSMC", "1779"], ["Podocyte", "211"], ["PT", "2895"], ["TAL", "6442"]], "cmkMatrix": {"types": ["CNT/CD", "DCT", "Endothelial cell", "Fibroblast/Myofibroblast", "Immune", "LOH", "Mesangial cell", "PEC", "Pericyte/VSMC", "Podocyte", "PT", "TAL"], "samples": ["TgB1B12", "TgS854", "TgS855", "WT6856", "WTB3"], "rows": [["CNT/CD", "955", "1268", "671", "834", "952"], ["DCT", "577", "499", "441", "917", "898"], ["Endothelial cell", "1396", "1207", "913", "1093", "1206"], ["Fibroblast/Myofibroblast", "150", "58", "79", "7", "16"], ["Immune", "144", "355", "125", "141", "97"], ["LOH", "253", "314", "168", "195", "190"], ["Mesangial cell", "146", "128", "101", "104", "71"], ["PEC", "60", "48", "50", "80", "46"], ["Pericyte/VSMC", "367", "493", "275", "277", "367"], ["Podocyte", "47", "92", "28", "27", "17"], ["PT", "727", "1150", "358", "116", "544"], ["TAL", "1122", "1519", "1042", "1595", "1164"]]}};
+const VIEWS = {
+    "Merge": { key: "00_Merge_View", dir: "TGWT_merge", label: "Merge" },
+    "Tg": { key: "01_Tg_View", dir: "Tg_merge", label: "Tg" },
+    "WT": { key: "02_WT_View", dir: "WT_merge", label: "WT" }
+};
+const TRAJ_VIEWS = [
+    { key: "00_Merge_View", label: "Merge" },
+    { key: "01_Tg_View", label: "Tg" },
+    { key: "02_WT_View", label: "WT" },
+    { key: "04_Tg_Independent_Trajectory", label: "Tg 独立" },
+    { key: "05_WT_Independent_Trajectory", label: "WT 独立" }
+];
+const state = {
+    version: "official", sample: CFG.samples[0], merge: "Merge",
+    trajView: "00_Merge_View", subPbIndex: 0,
+    ctIndex: 0, wtctIndex: 0, trendIndex: 0
+};
+const $ = (id) => document.getElementById(id);
+function setFrame(base, path) {
+    const f = $("iframe-" + base), d = $("dl-" + base);
+    if (f) f.src = path ? path : "about:blank";
+    if (d) d.href = path ? path : "#";
+}
+function setLink(id, p) { const e = $(id); if (e) e.href = p; }
+function setText(id, t) { const e = $(id); if (e) e.textContent = t; }
+function show(id, v) { const e = $(id); if (e) e.style.display = v ? "" : "none"; }
+function fillTable(id, rows) {
+    const b = $(id); if (!b) return;
+    b.innerHTML = rows.map(r => "<tr>" + r.map(c => "<td>" + c + "</td>").join("") + "</tr>").join("");
+}
+
+function initReport() {
+    fillTable("cr-body", CFG.cr);
+    fillTable("qc-body", CFG.qc);
+    fillTable("cmk-ann-body", CFG.cmkAnn);
+    fillTable("cmk-counts-body", CFG.cmkCounts);
+    fillTable("cmk-matrix-body", CFG.cmkMatrix.rows);
+    renderVersionButtons();
+    renderSampleButtons();
+    renderSampleSection();
+    renderMergeSection();
+    renderClusterMarker();
+    renderVersionedSections();
+}
+
+function renderVersionButtons() {
+    $("version-buttons").innerHTML = Object.keys(CFG.versions).map(k =>
+        `<button class="tab-btn version-btn${k === state.version ? " active" : ""}" onclick="updateVersion('${k}')">${CFG.versions[k].label}</button>`
+    ).join("");
+}
+function updateVersion(k) {
+    state.version = k;
+    state.ctIndex = 0; state.wtctIndex = 0; state.trendIndex = 0;
+    state.subPbIndex = 0;
+    renderVersionButtons();
+    setText("version-name-overview", CFG.versions[k].label);
+    renderVersionedSections();
+}
+function renderVersionedSections() {
+    renderProportion();
+    renderMergedDots();
+    renderTrajectory();
+    renderSubProp();
+    renderSubPb();
+    renderExtended();
+    renderWTvsTG();
+    renderTrend();
+    renderSummary();
+    setText("ct-version-label", CFG.versions[state.version].label);
+}
+function updateMerge(m) {
+    state.merge = m;
+    document.querySelectorAll(".merge-btn").forEach(b => b.classList.toggle("active", b.dataset.merge === m));
+    document.querySelectorAll(".merge-view-label").forEach(e => e.textContent = VIEWS[m].label);
+    setText("merge-name-overview", VIEWS[m].label);
+    renderMergeSection();
+    renderMergedDots();
+}
+function updateSample(s) { state.sample = s; renderSampleButtons(); renderSampleSection(); }
+function updateTrajView(k) { state.trajView = k; renderTrajectory(); }
+function updateSubPb(i) { state.subPbIndex = i; renderSubPb(); }
+function updateCt(i) { state.ctIndex = i; renderExtended(); }
+function updateWtCt(i) { state.wtctIndex = i; renderWTvsTG(); }
+function updateTrend(i) { state.trendIndex = i; renderTrend(); }
+
+/* ---------- 3/4/5 ---------- */
+function renderSampleButtons() {
+    $("sample-buttons").innerHTML = CFG.samples.map(s =>
+        `<button class="tab-btn sample-btn${s === state.sample ? " active" : ""}" onclick="updateSample('${s}')">${s} <span class="badge-${CFG.group[s].toLowerCase()}">${CFG.group[s]}</span></button>`
+    ).join("");
+}
+function renderSampleSection() {
+    setText("current-sample-label", state.sample);
+    setText("current-scvi-sample", state.sample);
+    const up = "01_seurat/" + state.sample + "_seurat_results/";
+    setFrame("qc-before", up + "01_QC_ViolinPlot_BeforeFilter.pdf");
+    setFrame("qc-scatter", up + "02_QC_ScatterPlot_BeforeFilter.pdf");
+    setFrame("qc-after", up + "03_QC_ViolinPlot_AfterFilter.pdf");
+    setFrame("varfeatures", up + "04_VariableFeatures.pdf");
+    setFrame("pca", up + "05_PCA_Plot.pdf");
+    setFrame("elbow", up + "06_PCA_ElbowPlot.pdf");
+    setFrame("umap-single", up + "07_UMAP_Plot.pdf");
+    setFrame("topmarkers", up + "09_TopMarkers_Heatmap.pdf");
+    setLink("dl-single-cluster-markers", up + "08_Cluster_Markers.csv");
+    setLink("dl-single-run-params", up + "run_parameters_summary.txt");
+
+    const ds = "02_downstream/" + state.sample + "/";
+    setLink("dl-single-metadata", ds + "05_" + state.sample + "_metadata.csv");
+    setLink("dl-single-seurat-markers", ds + "02_" + state.sample + "_SeuratCluster_Top20_Markers.csv");
+
+    const arch = "02_downstream/_scvi_annotation_archive/" + state.sample + "/";
+    setFrame("scvi-mapped", arch + "predicted_Predicted_Celltype_mapped/00_UMAP_Annotation.pdf");
+}
+
+/* ---------- 6 ---------- */
+function renderMergeSection() {
+    const v = VIEWS[state.merge];
+    const base = "02_downstream/" + v.dir + "/";
+    setFrame("after-batch", base + "00_AfterBatchCorrection_UMAP_byBatch.pdf");
+    setFrame("after-cluster", base + "00_AfterBatchCorrection_UMAP_byCluster.pdf");
+    const isMerge = state.merge === "Merge";
+    show("card-after-tg", isMerge);
+    show("card-after-wt", isMerge);
+    if (isMerge) {
+        setFrame("after-tg", base + "00_AfterBatchCorrection_UMAP_TgOnly_bySample.pdf");
+        setFrame("after-wt", base + "00_AfterBatchCorrection_UMAP_WTOnly_bySample.pdf");
+    }
+    show("before-wrap", !isMerge);
+    if (!isMerge) {
+        setFrame("before-batch", base + "00_BeforeBatchCorrection_UMAP_byBatch.pdf");
+        setFrame("before-cluster", base + "00_BeforeBatchCorrection_UMAP_byCluster.pdf");
+    }
+    setLink("dl-batch-metrics", base + "00_BatchEffect_Metrics.csv");
+    setLink("dl-merge-info", base + "00_Merge_Info.txt");
+    setLink("dl-merge-metadata", base + "05_" + v.dir + "_metadata.csv");
+    setLink("dl-merge-seurat-markers", base + "02_" + v.dir + "_SeuratCluster_Top20_Markers.csv");
+}
+
+/* ---------- 7 / 10 ---------- */
+function renderClusterMarker() {
+    const cmk = "02_downstream/TGWT_merge/cluster_marker/";
+    setFrame("cmk-umap", cmk + "03_ClusterMarker_UMAP.pdf");
+    setFrame("cmk-dot", cmk + "02_ClusterMarker_DotPlot.pdf");
+    setFrame("cmk-sub12", cmk + "07_Cluster12_Subcluster_UMAP.pdf");
+    setFrame("cmk-goi", cmk + "10_GenesOfInterest_DotPlot.pdf");
+}
+
+/* ---------- 8 ---------- */
+function renderProportion() {
+    const v = CFG.versions[state.version];
+    const base = v.root + "/02_CellType_Proportion_3v2_BiologicalReplicates/";
+    show("card-prop-grouped", v.prop.grouped);
+    show("card-prop-box", v.prop.box);
+    if (v.prop.grouped) setFrame("prop-grouped", base + "04_CellType_Proportion_GroupedBarplot.pdf");
+    if (v.prop.box) setFrame("prop-box", base + "05_CellType_Proportion_Boxplot.pdf");
+    setLink("dl-prop-stats", base + "03_CellType_Proportion_Stats.csv");
+    setLink("dl-prop-summary", base + "02_CellType_Proportion_GroupSummary.csv");
+    setLink("dl-prop-persample", base + "01_CellType_Proportion_PerSample.csv");
+}
+
+/* ---------- 9 ---------- */
+function renderMergedDots() {
+    const v = CFG.versions[state.version];
+    const key = VIEWS[state.merge].key;
+    const list = v.mergedDots[key] || [];
+    const map = {
+        "01_MergedMarkerDotPlot_AllCells_ByCellType.pdf": "mdot-01",
+        "02_MergedMarkerDotPlot_AllCells_ByCluster.pdf": "mdot-02",
+        "07_MergedMarkerDotPlot_PodoPEC_ByCellType.pdf": "mdot-07",
+        "08_MergedMarkerDotPlot_PodoPEC_ByCluster.pdf": "mdot-08"
+    };
+    ["mdot-01", "mdot-02", "mdot-07", "mdot-08"].forEach(id => show("card-" + id, false));
+    list.forEach(f => {
+        const id = map[f]; if (!id) return;
+        show("card-" + id, true);
+        setFrame(id, v.root + "/01_Merged_Marker_DotPlots/" + key + "/" + f);
+    });
+}
+
+/* ---------- 11 ---------- */
+const TRAJ_PDF_CARDS = [
+    ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster.pdf", "traj-dot"],
+    ["02_TrajectoryInput_PodoPEC_FeaturePlot_UMAP.pdf", "traj-feature"],
+    ["03_TrajectoryInput_PodoPEC_UMAP_Subcluster_CellType.pdf", "traj-input"],
+    ["04_Monocle3_Trajectory_BySubcluster.pdf", "traj-subcluster"],
+    ["05_Monocle3_Trajectory_ByCellType.pdf", "traj-celltype"],
+    ["06_Monocle3_Trajectory_ByPseudotime.pdf", "traj-pseudotime"],
+    ["01b_TrajectoryInput_PodoPEC_DotPlot_ThreeClass.pdf", "traj-dot3"],
+    ["01_TrajectoryInput_PodoPEC_DotPlot_BySubcluster_2.pdf", "traj-dot2"]
+];
+function renderTrajectory() {
+    const v = CFG.versions[state.version];
+    const mode = (v.traj || {}).std || { exists: false, views: {} };
+    const base = v.root + "/90_Trajectory_TGWT_merge_PodoPEC/";
+    const viewCfg = (mode.views && mode.views[state.trajView]) || { pdfs: [], guidance: false };
+    const d = base + state.trajView + "/";
+    const tv = TRAJ_VIEWS.filter(x => x.key === state.trajView)[0];
+    setText("traj-view-label", tv ? tv.label : state.trajView);
+    $("traj-view-buttons").innerHTML = TRAJ_VIEWS.map(x =>
+        `<button class="tab-btn trajview-btn${x.key === state.trajView ? " active" : ""}" onclick="updateTrajView('${x.key}')">${x.label}</button>`
+    ).join("");
+    show("traj-mode-missing", !mode.exists);
+    TRAJ_PDF_CARDS.forEach(([f, b]) => {
+        const ok = mode.exists && viewCfg.pdfs.indexOf(f) >= 0;
+        show("card-" + b, ok);
+        setFrame(b, ok ? d + f : "");
+    });
+    show("li-traj-selection", !!mode.selection);
+    show("li-traj-scan", !!mode.scan);
+    show("li-traj-markers-top20", !!mode.top20);
+    show("li-traj-markers-top100", !!mode.top100);
+    show("li-traj-guidance", !!viewCfg.guidance);
+    if (mode.selection) setLink("dl-traj-selection", base + "00_Trajectory_SubclusterSelection.txt");
+    if (mode.scan) setLink("dl-traj-scan", base + "00_Trajectory_SubclusterResolutionScan.csv");
+    if (mode.top20) setLink("dl-traj-markers-top20", base + "02_TGWT_merge_PodoPEC_Subcluster_Top20_Markers.csv");
+    if (mode.top100) setLink("dl-traj-markers-top100", base + "03_TGWT_merge_PodoPEC_Subcluster_Top100_Markers.csv");
+    if (viewCfg.guidance) setLink("dl-traj-guidance", d + "07_Trajectory_MarkerGuidance_ByCluster.csv");
+    show("li-traj-threeclass", !!mode.threeclass_table);
+    if (mode.threeclass_table) setLink("dl-traj-threeclass", base + "01b_TrajectoryInput_PodoPEC_ThreeClass_ClusterTable.csv");
+}
+
+/* ---------- 12 ---------- */
+function renderSubProp() {
+    const v = CFG.versions[state.version];
+    const base = v.root + "/91_Subcluster_Proportion_3v2_BiologicalReplicates/";
+    setFrame("subprop-grouped", base + "04_CellType_Proportion_GroupedBarplot.pdf");
+    setFrame("subprop-box", base + "05_CellType_Proportion_Boxplot.pdf");
+    setLink("dl-subprop-stats", base + "03_CellType_Proportion_Stats.csv");
+    setLink("dl-subprop-summary", base + "02_CellType_Proportion_GroupSummary.csv");
+    setLink("dl-subprop-persample", base + "01_CellType_Proportion_PerSample.csv");
+}
+
+/* ---------- 13 ---------- */
+function renderSubPb() {
+    const v = CFG.versions[state.version];
+    const list = v.sub92 || [];
+    $("subpb-buttons").innerHTML = list.map((d, i) =>
+        `<button class="tab-btn subpb-btn${i === state.subPbIndex ? " active" : ""}" onclick="updateSubPb(${i})">${d.replace(/^\d\d_/, "")}</button>`
+    ).join("");
+    if (list.length === 0) {
+        setFrame("subpb-volcano", ""); setFrame("subpb-heatmap", "");
+        setText("subpb-label", "—"); return;
+    }
+    const idx = Math.min(state.subPbIndex, list.length - 1);
+    const base = v.root + "/92_Subcluster_3v2_Pseudobulk/" + list[idx] + "/";
+    setText("subpb-label", list[idx].replace(/^\d\d_/, ""));
+    setFrame("subpb-volcano", base + "07_Pseudobulk_DEG_Volcano.pdf");
+    setFrame("subpb-heatmap", base + "08_Pseudobulk_TopDEG_Heatmap.pdf");
+    setLink("dl-subpb-counts", base + "01_CellCounts_PerSample.csv");
+    setLink("dl-subpb-deg-all", base + "02_Pseudobulk_DEG_All.csv");
+    setLink("dl-subpb-deg-sig", base + "03_Pseudobulk_DEG_Significant.csv");
+    setLink("dl-subpb-up-tg", base + "04_Pseudobulk_DEG_UpInTg.csv");
+    setLink("dl-subpb-up-wt", base + "05_Pseudobulk_DEG_UpInWT.csv");
+    setLink("dl-subpb-detected", base + "00_detected_label.txt");
+}
+
+/* ---------- 14 / 15 ---------- */
+function enrichGrid(gridId, prefix, bits, side) {
+    const grid = $(gridId);
+    grid.innerHTML = CFG.dbs.map((db, i) => {
+        const ok = bits[i] === "1";
+        const file = prefix + side + "/" + db.file + "_Dotplot.pdf";
+        const body = ok
+            ? `<iframe class="pdf-container" src="${file}"></iframe>
+               <a class="download-link" href="${file}" target="_blank">全屏查看/下载</a>`
+            : `<div class="warn" style="margin:0;"><p>无显著条目（仅结果表/说明）。</p>
+               <a class="download-link" href="${prefix + side + "/00_Enrichment_Summary.csv"}" target="_blank">下载：${db.label} 富集汇总</a></div>`;
+        return `<div class="plot-card"><h4>${db.label}</h4>${body}</div>`;
+    }).join("");
+}
+function bindCtButtons(wrapId, cts, activeIdx, fn) {
+    $(wrapId).innerHTML = cts.map((c, i) =>
+        `<button class="tab-btn ct-btn${i === activeIdx ? " active" : ""}" onclick="${fn}(${i})">${c.label}</button>`
+    ).join("");
+}
+function renderExtended() {
+    const v = CFG.versions[state.version];
+    const cts = v.cellTypes;
+    if (cts.length === 0) return;
+    const idx = Math.min(state.ctIndex, cts.length - 1);
+    bindCtButtons("ct-buttons", cts, idx, "updateCt");
+    const ct = cts[idx];
+    setText("ct-label", ct.label);
+    setText("ct-volcano-label", ct.label);
+    setText("ct-heatmap-label", ct.label);
+    setText("ct-version-label", CFG.versions[state.version].label);
+    const base = v.root + "/" + ct.dir + "/";
+    show("card-ext-volcano", ct.volcano);
+    show("card-ext-heatmap", ct.heatmap);
+    setFrame("ext-volcano", ct.volcano ? base + "07_Pseudobulk_DEG_Volcano.pdf" : "");
+    setFrame("ext-heatmap", ct.heatmap ? base + "08_Pseudobulk_TopDEG_Heatmap.pdf" : "");
+    setLink("dl-ext-counts", base + "01_CellCounts_PerSample.csv");
+    setLink("dl-ext-deg-all", base + "02_Pseudobulk_DEG_All.csv");
+    setLink("dl-ext-deg-sig", base + "03_Pseudobulk_DEG_Significant.csv");
+    setLink("dl-ext-up-tg", base + "04_Pseudobulk_DEG_UpInTg.csv");
+    setLink("dl-ext-up-wt", base + "05_Pseudobulk_DEG_UpInWT.csv");
+    setLink("dl-ext-detected", base + "00_detected_label.txt");
+    enrichGrid("enrich-tg-grid", base + "09_Enrichment/", v.enrich[ct.dir + "|Up_in_Tg"] || "00000000", "Up_in_Tg");
+    enrichGrid("enrich-wt-grid", base + "09_Enrichment/", v.enrich[ct.dir + "|Up_in_WT"] || "00000000", "Up_in_WT");
+}
+function renderWTvsTG() {
+    const v = CFG.versions[state.version];
+    const cts = v.cellTypes;
+    if (cts.length === 0) return;
+    const idx = Math.min(state.wtctIndex, cts.length - 1);
+    bindCtButtons("wtct-buttons", cts, idx, "updateWtCt");
+    const ct = cts[idx];
+    setText("wtct-label", ct.label);
+    setText("wtct-volcano-label", ct.label);
+    setText("wtct-heatmap-label", ct.label);
+    const w = v.root + "/WT_merge_vs_Tg_merge/";
+    setFrame("wt-prop-bar", w + "01_Proportion_3v2_BiologicalReplicates/04_CellType_Proportion_GroupedBarplot.pdf");
+    setFrame("wt-prop-box", w + "01_Proportion_3v2_BiologicalReplicates/05_CellType_Proportion_Boxplot.pdf");
+    setLink("dl-wt-prop-stats", w + "01_Proportion_3v2_BiologicalReplicates/03_CellType_Proportion_Stats.csv");
+    setLink("dl-wt-prop-summary", w + "01_Proportion_3v2_BiologicalReplicates/02_CellType_Proportion_GroupSummary.csv");
+    const base = w + ct.dir + "/";
+    setFrame("wt-volcano", base + "07_Pseudobulk_DEG_Volcano.pdf");
+    setFrame("wt-heatmap", base + "08_Pseudobulk_TopDEG_Heatmap.pdf");
+    setLink("dl-wt-deg-sig", base + "03_Pseudobulk_DEG_Significant.csv");
+    setLink("dl-wt-deg-up-tg", base + "04_Pseudobulk_DEG_UpInTg.csv");
+    setLink("dl-wt-deg-up-wt", base + "05_Pseudobulk_DEG_UpInWT.csv");
+    setLink("dl-wt-counts", base + "01_CellCounts_PerSample.csv");
+    setLink("dl-wt-mapping", w + "00_DEG_Annotation_Mapping_Report.csv");
+    enrichGrid("wtenrich-tg-grid", base + "09_Enrichment/", v.wtenrich[ct.dir + "|Up_in_Tg"] || "00000000", "Up_in_Tg");
+    enrichGrid("wtenrich-wt-grid", base + "09_Enrichment/", v.wtenrich[ct.dir + "|Up_in_WT"] || "00000000", "Up_in_WT");
+}
+
+/* ---------- 16 ---------- */
+function renderTrend() {
+    const v = CFG.versions[state.version];
+    const profs = v.profiles;
+    show("trend-missing", profs.length === 0);
+    show("trend-wrap", profs.length > 0);
+    if (profs.length === 0) return;
+    const idx = Math.min(state.trendIndex, profs.length - 1);
+    $("trend-buttons").innerHTML = profs.map((p, i) =>
+        `<button class="tab-btn trend-btn${i === idx ? " active" : ""}" onclick="updateTrend(${i})">${p.dir.replace(/^03_Profile_/, "")}</button>`
+    ).join("");
+    const p = profs[idx];
+    setText("trend-label", p.dir.replace(/^03_Profile_/, ""));
+    const base = v.root + "/96_Trend_GeneClusters_ManualRes/" + p.dir + "/";
+    $("trend-grid").innerHTML = p.pdfs.map(f => {
+        const title = f.replace(/^\d\d_/, "").replace(/\.pdf$/i, "").replace(/_/g, " ");
+        return `<div class="plot-card"><h4>${title}</h4>
+            <iframe class="pdf-container pdf-large" src="${base + f}"></iframe>
+            <a class="download-link" href="${base + f}" target="_blank">全屏查看/下载</a></div>`;
+    }).join("");
+    const t96 = v.root + "/96_Trend_GeneClusters_ManualRes/";
+    $("trend-links").innerHTML = [
+        [t96 + "00_Trend_Overall_SummaryTable.csv", "下载：趋势总体汇总表"],
+        [t96 + "02_Trend_PatternCounts.csv", "下载：模式计数表"],
+        [t96 + "01_Trend_GeneTable.csv", "下载：基因趋势明细表"],
+        [t96 + "04_Trend_Enrichment_Summary.csv", "下载：趋势富集汇总"],
+        [t96 + "00_Trend_Params.txt", "查看：趋势分析参数"]
+    ].map(([h, t]) => `<li><a href="${h}" target="_blank">${t}</a></li>`).join("");
+}
+
+/* ---------- 17 ---------- */
+function renderSummary() {
+    const v = CFG.versions[state.version];
+    setLink("dl-sum-deg", v.root + "/00_Pseudobulk_DEG_Significant_Combined.csv");
+    setLink("dl-sum-enrich", v.root + "/00_Enrichment_Summary_Combined.csv");
+    setLink("dl-sum-params", v.root + "/00_Run_Parameters.txt");
+    setLink("dl-sum-proportion", v.root + "/02_CellType_Proportion_3v2_BiologicalReplicates/03_CellType_Proportion_Stats.csv");
+    setLink("dl-wt-sum-deg", v.root + "/WT_merge_vs_Tg_merge/00_Pseudobulk_DEG_Significant_Combined.csv");
+    setLink("dl-wt-sum-enrich", v.root + "/WT_merge_vs_Tg_merge/00_Enrichment_Summary_Combined.csv");
+    setLink("dl-wt-sum-params", v.root + "/WT_merge_vs_Tg_merge/00_Run_Parameters.txt");
+    setLink("dl-wt-dots", v.root + "/WT_merge_vs_Tg_merge/90_Merged_Marker_DotPlots/");
+}
+</script>
+</body>
+</html>

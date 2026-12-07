@@ -1,0 +1,6 @@
+mixed cluster cells: 685
+PT cells separated: 0 (disabled; c12 uses only Podocyte/PEC)
+Podocyte/PEC cells re-clustered: 685
+final Podocyte/PEC resolution: 0.60
+final Podocyte/PEC subclusters: 7
+final subcluster sizes: 0=175, 1=160, 2=118, 3=117, 4=63, 5=38, 6=14

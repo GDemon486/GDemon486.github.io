@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"WT6856","WT","LOH",473,473,0,473,TRUE
+"WTB3","WT","LOH",540,540,0,540,TRUE
+"TgB1B12","Tg","LOH",345,345,0,345,TRUE
+"TgS854","Tg","LOH",379,379,0,379,TRUE
+"TgS855","Tg","LOH",366,366,0,366,TRUE

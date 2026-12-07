@@ -1,0 +1,115 @@
+"method","pathway","fdr","count"
+"GO_BP","response to bacterium","2.981e-04",26
+"GO_BP","angiogenesis","3.614e-04",25
+"GO_BP","adaptive immune response","2.694e-04",19
+"GO_BP","adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains","3.614e-04",16
+"GO_BP","positive regulation of immune effector process","3.614e-04",14
+"GO_BP","cell killing","7.405e-05",14
+"GO_BP","antigen processing and presentation","1.120e-05",12
+"GO_BP","response to interferon-beta","9.654e-06",11
+"GO_BP","cellular response to interferon-beta","7.547e-06",11
+"GO_BP","antigen processing and presentation of peptide antigen","8.869e-06",10
+"GO_BP","antigen processing and presentation of peptide antigen via MHC class I","3.080e-04",7
+"GO_BP","antigen processing and presentation of endogenous antigen","3.614e-04",6
+"GO_BP","antigen processing and presentation of exogenous peptide antigen","3.458e-04",6
+"GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I","2.981e-04",6
+"GO_BP","antigen processing and presentation of endogenous peptide antigen","2.981e-04",6
+"GO_BP","antigen processing and presentation via MHC class Ib","2.694e-04",6
+"GO_BP","antigen processing and presentation of peptide antigen via MHC class Ib","5.298e-05",6
+"GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway","3.614e-04",5
+"GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class Ib","3.614e-04",5
+"GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway, TAP-independent","3.080e-04",5
+"GO_CC","side of membrane","4.126e-03",21
+"GO_CC","external side of plasma membrane","1.978e-05",18
+"GO_CC","vacuolar membrane","2.258e-02",16
+"GO_CC","external encapsulating structure","2.932e-03",16
+"GO_CC","extracellular matrix","1.576e-03",16
+"GO_CC","lytic vacuole membrane","2.495e-02",14
+"GO_CC","lysosomal membrane","2.495e-02",14
+"GO_CC","MHC protein complex","4.806e-09",9
+"GO_CC","phagocytic vesicle membrane","2.146e-02",6
+"GO_CC","MHC class I protein complex","8.302e-06",6
+"GO_CC","lumenal side of membrane","6.209e-03",5
+"GO_CC","lumenal side of endoplasmic reticulum membrane","7.900e-04",5
+"GO_CC","MHC class I peptide loading complex","4.886e-04",5
+"GO_CC","MHC class Ib protein complex","2.867e-05",5
+"GO_CC","Golgi medial cisterna","2.749e-02",4
+"GO_CC","cis-Golgi network membrane","1.498e-02",4
+"GO_CC","MHC class II protein complex","6.573e-04",4
+"GO_CC","symbiont cell surface","2.621e-02",3
+"GO_CC","symbiont-containing vacuole membrane","2.244e-02",3
+"GO_CC","symbiont-containing vacuole","2.244e-02",3
+"GO_MF","guanyl ribonucleotide binding","2.190e-03",18
+"GO_MF","guanyl nucleotide binding","2.190e-03",18
+"GO_MF","GTP binding","1.569e-03",18
+"GO_MF","GTPase activity","4.743e-03",15
+"GO_MF","receptor ligand activity","1.103e-02",13
+"GO_MF","antigen binding","1.293e-05",9
+"GO_MF","peptide antigen binding","1.032e-07",9
+"GO_MF","T cell receptor binding","1.014e-04",6
+"GO_MF","MHC protein binding","2.190e-03",5
+"GO_MF","MHC class I protein binding","9.816e-04",5
+"GO_MF","beta-2-microglobulin binding","6.757e-04",5
+"GO_MF","TAP2 binding","2.190e-03",4
+"GO_MF","TAP1 binding","2.190e-03",4
+"GO_MF","TAP binding","2.190e-03",4
+"GO_MF","natural killer cell lectin-like receptor binding","2.190e-03",4
+"GO_MF","MHC protein complex binding","2.190e-03",4
+"GO_MF","TAP complex binding","1.504e-03",4
+"GO_MF","CD8 receptor binding","1.504e-03",4
+"GO_MF","MHC class II protein complex binding","9.816e-04",4
+"GO_MF","aldose reductase (NADPH) activity","9.816e-04",4
+"Hallmark","Hallmark Interferon Gamma Response","2.177e-06",19
+"Hallmark","Hallmark Tnfa Signaling via Nfkb","2.835e-02",12
+"Hallmark","Hallmark Interferon Alpha Response","6.957e-04",11
+"Hallmark","Hallmark Kras Signaling UP","5.208e-02",10
+"Hallmark","Hallmark Complement","5.208e-02",10
+"Hallmark","Hallmark Inflammatory Response","1.246e-01",8
+"KEGG","Epstein-Barr virus infection - Mus musculus (house mouse)","4.808e-04",15
+"KEGG","Human T-cell leukemia virus 1 infection - Mus musculus (house mouse)","3.644e-02",12
+"KEGG","Phagocytosis - Mus musculus (house mouse)","2.670e-02",12
+"KEGG","Herpes simplex virus 1 infection - Mus musculus (house mouse)","3.784e-03",12
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","5.102e-05",12
+"KEGG","Influenza A - Mus musculus (house mouse)","3.039e-03",11
+"KEGG","Kaposi sarcoma-associated herpesvirus infection - Mus musculus (house mouse)","7.964e-02",10
+"KEGG","Antigen processing and presentation - Mus musculus (house mouse)","1.113e-05",10
+"KEGG","Viral myocarditis - Mus musculus (house mouse)","1.273e-04",9
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","1.665e-06",8
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","5.087e-07",8
+"KEGG","Allograft rejection - Mus musculus (house mouse)","4.329e-07",8
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","4.329e-07",8
+"KEGG","Toll-like receptor signaling pathway - Mus musculus (house mouse)","3.305e-02",7
+"KEGG","Th17 cell differentiation - Mus musculus (house mouse)","1.260e-01",6
+"KEGG","Rheumatoid arthritis - Mus musculus (house mouse)","1.209e-01",5
+"KEGG","Inflammatory bowel disease - Mus musculus (house mouse)","1.510e-02",5
+"KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)","1.541e-03",5
+"KEGG","Viral protein interaction with cytokine and cytokine receptor - Mus musculus (house mouse)","1.065e-01",4
+"KEGG","Asthma - Mus musculus (house mouse)","4.808e-04",4
+"MSigDB_C2_Curated","Naba Matrisome","2.584e-07",27
+"MSigDB_C2_Curated","Blanco Melo Covid19 Sars COV 2 Infection Calu3 Cells UP","1.184e-11",26
+"MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP","7.569e-07",24
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","7.086e-06",22
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","1.691e-05",19
+"MSigDB_C2_Curated","Wallace Prostate Cancer Race UP","4.839e-08",19
+"MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP","5.640e-08",18
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","7.563e-10",18
+"MSigDB_C2_Curated","Graessmann Response to MC and Serum Deprivation UP","7.683e-06",17
+"MSigDB_C2_Curated","Ichiba Graft Versus Host Disease D7 UP","1.275e-07",14
+"MSigDB_C2_Curated","Jiang Melanoma Trm2 CD8","1.229e-05",13
+"MSigDB_C2_Curated","Wieland UP by HBV Infection","6.843e-08",13
+"MSigDB_C2_Curated","Sana Response to Ifng UP","1.581e-08",13
+"MSigDB_C2_Curated","LIU Vav3 Prostate Carcinogenesis UP","1.581e-08",13
+"MSigDB_C2_Curated","KIM Glis2 Targets UP","1.275e-07",12
+"MSigDB_C2_Curated","Reactome Interferon Gamma Signaling","1.291e-05",11
+"MSigDB_C2_Curated","Wunder Inflammatory Response and Cholesterol UP","1.869e-07",11
+"MSigDB_C2_Curated","Browne Interferon Responsive Genes","1.040e-05",10
+"MSigDB_C2_Curated","Jiang Melanoma Trm10 Lamina Propria","1.524e-06",10
+"MSigDB_C2_Curated","Moserle Ifna Response","1.030e-06",8
+"Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell","8.110e-02",5
+"Reactome","Reactome Generation of Second Messenger Molecules","1.619e-01",3
+"Reactome","Reactome Dissolution of Fibrin Clot","1.343e-01",3
+"Reactome","Reactome Prednisone Adme","1.091e-01",3
+"Reactome","Reactome Phosphorylation of CD3 and TCR Zeta Chains","1.091e-01",3
+"Reactome","Reactome Translocation of ZAP 70 to Immunological Synapse","5.101e-02",3
+"Reactome","Reactome Endosomal Vacuolar Pathway","5.101e-02",3
+"WikiPathways","WP Type II Interferon Signaling Ifng","2.488e-03",6

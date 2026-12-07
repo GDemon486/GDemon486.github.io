@@ -1,0 +1,135 @@
+"method","pathway","fdr","count"
+"GO_BP","actin cytoskeleton organization","1.552e-10",58
+"GO_BP","blood vessel development","9.869e-07",51
+"GO_BP","actin filament organization","1.816e-10",45
+"GO_BP","blood vessel morphogenesis","4.725e-05",42
+"GO_BP","synapse organization","2.820e-05",42
+"GO_BP","plasma membrane bounded cell projection morphogenesis","1.526e-03",40
+"GO_BP","regulation of anatomical structure size","2.508e-05",39
+"GO_BP","epithelial cell differentiation","1.526e-03",37
+"GO_BP","angiogenesis","1.607e-04",36
+"GO_BP","cell junction assembly","4.111e-04",33
+"GO_BP","regulation of cell activation","9.734e-04",32
+"GO_BP","response to wounding","8.474e-04",32
+"GO_BP","cell-substrate adhesion","3.637e-04",28
+"GO_BP","regulation of synapse structure or activity","1.526e-03",27
+"GO_BP","regulation of synapse organization","1.526e-03",27
+"GO_BP","extracellular structure organization","4.948e-05",24
+"GO_BP","external encapsulating structure organization","4.948e-05",24
+"GO_BP","extracellular matrix organization","4.948e-05",24
+"GO_BP","actin filament bundle organization","2.046e-04",20
+"GO_BP","actin filament bundle assembly","1.734e-04",20
+"GO_CC","cell surface","1.261e-07",45
+"GO_CC","anchoring junction","8.998e-05",43
+"GO_CC","actin cytoskeleton","2.045e-07",41
+"GO_CC","apical part of cell","7.750e-05",36
+"GO_CC","external encapsulating structure","5.018e-10",35
+"GO_CC","extracellular matrix","5.018e-10",34
+"GO_CC","cell-cell junction","4.130e-04",33
+"GO_CC","cell cortex","3.075e-04",27
+"GO_CC","membrane microdomain","5.066e-04",23
+"GO_CC","membrane raft","4.995e-04",23
+"GO_CC","cluster of actin-based cell projections","1.890e-05",21
+"GO_CC","actin-based cell projection","5.066e-04",20
+"GO_CC","brush border","4.650e-04",15
+"GO_CC","actin filament","2.249e-04",15
+"GO_CC","cortical cytoskeleton","4.130e-04",14
+"GO_CC","actin filament bundle","2.249e-04",14
+"GO_CC","interstitial matrix","4.130e-04",9
+"GO_CC","solid phase of interstitial matrix","4.130e-04",8
+"GO_CC","MHC protein complex","5.066e-04",6
+"GO_CC","complex of collagen trimers","4.130e-04",6
+"GO_MF","actin binding","1.182e-08",39
+"GO_MF","structural molecule activity","2.181e-03",34
+"GO_MF","actin filament binding","5.605e-06",23
+"GO_MF","cell adhesion molecule binding","3.521e-03",20
+"GO_MF","transmembrane signaling receptor activity","2.132e-02",19
+"GO_MF","growth factor binding","7.928e-04",15
+"GO_MF","glycosaminoglycan binding","2.181e-03",14
+"GO_MF","extracellular matrix structural constituent","2.826e-05",14
+"GO_MF","integrin binding","4.456e-02",11
+"GO_MF","structural constituent of cytoskeleton","7.928e-04",11
+"GO_MF","heparin binding","3.960e-02",10
+"GO_MF","transmembrane receptor protein tyrosine kinase activity","2.289e-02",7
+"GO_MF","antigen binding","4.456e-02",6
+"GO_MF","peptide antigen binding","5.545e-03",6
+"GO_MF","extracellular matrix structural constituent conferring tensile strength","3.006e-03",6
+"GO_MF","MHC protein binding","3.050e-02",5
+"GO_MF","fibronectin binding","3.050e-02",5
+"GO_MF","platelet-derived growth factor binding","3.050e-02",4
+"GO_MF","natural killer cell lectin-like receptor binding","1.154e-02",4
+"GO_MF","tropomyosin binding","4.456e-02",3
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","4.907e-14",34
+"Hallmark","Hallmark Interferon Gamma Response","5.217e-03",17
+"Hallmark","Hallmark UV Response DN","1.698e-02",16
+"Hallmark","Hallmark Apical Junction","4.150e-02",14
+"Hallmark","Hallmark Myogenesis","3.598e-02",13
+"Hallmark","Hallmark Interferon Alpha Response","1.356e-03",13
+"Hallmark","Hallmark Apoptosis","1.607e-01",12
+"Hallmark","Hallmark Coagulation","5.217e-03",12
+"Hallmark","Hallmark Androgen Response","6.628e-02",10
+"Hallmark","Hallmark Hedgehog Signaling","4.630e-02",5
+"Hallmark","Hallmark Pancreas Beta Cells","1.774e-01",3
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","8.902e-11",28
+"KEGG","IgSF CAM signaling - Mus musculus (house mouse)","3.285e-04",23
+"KEGG","PI3K-Akt signaling pathway - Mus musculus (house mouse)","3.784e-02",21
+"KEGG","Focal adhesion - Mus musculus (house mouse)","2.687e-04",21
+"KEGG","Integrin signaling - Mus musculus (house mouse)","3.192e-06",20
+"KEGG","Cadherin signaling - Mus musculus (house mouse)","1.236e-01",16
+"KEGG","Proteoglycans in cancer - Mus musculus (house mouse)","6.670e-02",15
+"KEGG","Axon guidance - Mus musculus (house mouse)","8.834e-02",13
+"KEGG","Motor proteins - Mus musculus (house mouse)","5.317e-02",12
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","4.096e-04",11
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","1.228e-01",8
+"KEGG","Viral myocarditis - Mus musculus (house mouse)","8.637e-02",7
+"KEGG","Protein digestion and absorption - Mus musculus (house mouse)","6.973e-02",7
+"KEGG","Antigen processing and presentation - Mus musculus (house mouse)","6.670e-02",7
+"KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)","2.006e-02",5
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","9.083e-02",4
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","5.536e-02",4
+"KEGG","Allograft rejection - Mus musculus (house mouse)","5.536e-02",4
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","5.536e-02",4
+"KEGG","Ascorbate and aldarate metabolism - Mus musculus (house mouse)","5.536e-02",4
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","1.751e-17",59
+"MSigDB_C2_Curated","Charafe Breast Cancer Luminal VS Mesenchymal DN","2.614e-17",56
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","4.327e-32",55
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","9.724e-17",52
+"MSigDB_C2_Curated","LIU Prostate Cancer DN","4.822e-14",49
+"MSigDB_C2_Curated","Baelde Diabetic Nephropathy DN","4.056e-10",47
+"MSigDB_C2_Curated","Wang Smarce1 Targets UP","2.695e-20",46
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","2.614e-17",44
+"MSigDB_C2_Curated","Pasini Suz12 Targets DN","1.820e-12",43
+"MSigDB_C2_Curated","Sweet Lung Cancer Kras DN","1.012e-12",43
+"MSigDB_C2_Curated","Naba Matrisome","8.258e-11",42
+"MSigDB_C2_Curated","Lindgren Bladder Cancer Cluster 2B","9.291e-12",38
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP","2.448e-09",30
+"MSigDB_C2_Curated","Foroutan Tgfb EMT UP","3.978e-10",27
+"MSigDB_C2_Curated","Foroutan Prodrank Tgfb EMT UP","1.631e-09",26
+"MSigDB_C2_Curated","MA RAT Aging DN","2.804e-10",26
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Advanced VS Early UP","1.296e-10",25
+"MSigDB_C2_Curated","Foroutan Integrated Tgfb EMT UP","3.128e-10",21
+"MSigDB_C2_Curated","KIM Glis2 Targets UP","9.723e-12",19
+"MSigDB_C2_Curated","Anastassiou Multicancer Invasiveness Signature","7.147e-12",16
+"Reactome","Reactome Signaling by RHO Gtpases Miro Gtpases and Rhobtb3","1.461e-01",31
+"Reactome","Reactome Hemostasis","9.103e-04",31
+"Reactome","Reactome Platelet Activation Signaling and Aggregation","4.113e-03",19
+"Reactome","Reactome Nervous System Development","3.249e-02",18
+"Reactome","Reactome Extracellular Matrix Organization","3.249e-02",14
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","4.142e-03",13
+"Reactome","Reactome Muscle Contraction","4.113e-03",12
+"Reactome","Reactome EPH Ephrin Signaling","7.017e-02",8
+"Reactome","Reactome Integrin Cell Surface Interactions","6.216e-02",7
+"Reactome","Reactome Degradation of THE Extracellular Matrix","1.623e-01",6
+"Reactome","Reactome Smooth Muscle Contraction","6.697e-02",6
+"Reactome","Reactome Platelet Aggregation Plug Formation","1.025e-01",5
+"Reactome","Reactome ER Phagosome Pathway","1.025e-01",5
+"Reactome","Reactome RHO Gtpases Activate Paks","9.133e-02",5
+"Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell","4.411e-02",5
+"Reactome","Reactome Striated Muscle Contraction","2.958e-03",5
+"Reactome","Reactome Ephrin Signaling","1.025e-01",4
+"Reactome","Reactome Prednisone Adme","1.252e-01",3
+"Reactome","Reactome THE Canonical Retinoid Cycle in Rods Twilight Vision","9.484e-02",3
+"Reactome","Reactome Cellular Hexose Transport","9.484e-02",3
+"WikiPathways","WP Focal Adhesion","1.957e-02",16
+"WikiPathways","WP Primary Focal Segmental Glomerulosclerosis Fsgs","1.308e-02",11
+"WikiPathways","WP Striated Muscle Contraction","3.051e-03",6

@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"WT6856","WT","Injury",66,66,0,66,TRUE
+"WTB3","WT","Injury",77,77,0,77,TRUE
+"TgB1B12","Tg","Injury",44,44,0,44,TRUE
+"TgS854","Tg","Injury",139,139,0,139,TRUE
+"TgS855","Tg","Injury",117,117,0,117,TRUE

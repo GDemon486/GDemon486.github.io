@@ -1,0 +1,26 @@
+"method","pathway","fdr","count"
+"GO_BP","regulation of cellular response to growth factor stimulus","1.701e-01",19
+"GO_BP","antibacterial humoral response","1.447e-01",6
+"GO_BP","organ or tissue specific immune response","1.447e-01",6
+"GO_MF","structural constituent of chromatin","1.555e-01",6
+"GO_MF","alpha-actinin binding","1.522e-01",5
+"GO_MF","muscle alpha-actinin binding","1.510e-01",4
+"Hallmark","Hallmark Kras Signaling DN","7.368e-02",8
+"KEGG","Alcoholism - Mus musculus (house mouse)","1.325e-01",10
+"KEGG","Systemic lupus erythematosus - Mus musculus (house mouse)","1.325e-01",7
+"KEGG","Fatty acid metabolism - Mus musculus (house mouse)","1.325e-01",7
+"KEGG","Ferroptosis - Mus musculus (house mouse)","1.708e-01",5
+"MSigDB_C2_Curated","Naba Matrisome Associated","1.894e-01",20
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP","1.894e-01",12
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP Ctnnb1 Dependent","1.894e-01",8
+"MSigDB_C2_Curated","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways","1.894e-01",7
+"MSigDB_C2_Curated","Misiak Anaplastic Thyroid Carcinoma UP","1.894e-01",6
+"Reactome","Reactome Regulation of Endogenous Retroelements","1.040e-01",8
+"Reactome","Reactome Condensation of Prophase Chromosomes","1.210e-02",8
+"Reactome","Reactome Runx1 Regulates Genes Involved in Megakaryocyte Differentiation and Platelet Function","4.081e-02",7
+"Reactome","Reactome Regulation of Cdh1 Gene Transcription","4.081e-02",7
+"Reactome","Reactome Rmts Methylate Histone Arginines","3.607e-02",7
+"Reactome","Reactome Prc2 Methylates Histones and DNA","3.607e-02",7
+"Reactome","Reactome Epigenetic Regulation of Gene Expression by Mll3 and Mll4 Complexes","3.607e-02",7
+"WikiPathways","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways","8.000e-03",7
+"WikiPathways","WP Elongation of Very Long Chain Fatty Acids","1.516e-01",3

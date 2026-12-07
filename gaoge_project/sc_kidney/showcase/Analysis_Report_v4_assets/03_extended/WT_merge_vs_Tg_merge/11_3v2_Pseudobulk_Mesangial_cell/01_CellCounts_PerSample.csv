@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","Mesangial cell",146,146,0,146,TRUE
+"TgS854","Tg","Mesangial cell",128,128,0,128,TRUE
+"TgS855","Tg","Mesangial cell",101,101,0,101,TRUE
+"WT6856","WT","Mesangial cell",104,104,0,104,TRUE
+"WTB3","WT","Mesangial cell",71,71,0,71,TRUE

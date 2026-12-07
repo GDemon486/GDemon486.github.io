@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","Endothelial",1382,1382,0,1382,TRUE
+"TgS854","Tg","Endothelial",1220,1220,0,1220,TRUE
+"TgS855","Tg","Endothelial",898,898,0,898,TRUE
+"WT6856","WT","Endothelial",1029,1029,0,1029,TRUE
+"WTB3","WT","Endothelial",1139,1139,0,1139,TRUE

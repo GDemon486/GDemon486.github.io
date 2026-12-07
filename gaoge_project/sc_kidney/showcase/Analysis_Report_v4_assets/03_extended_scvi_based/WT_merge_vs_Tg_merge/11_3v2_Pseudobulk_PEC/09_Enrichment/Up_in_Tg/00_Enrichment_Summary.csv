@@ -1,0 +1,53 @@
+"method","pathway","fdr","count"
+"GO_BP","neuron projection development","1.347e-02",37
+"GO_BP","enzyme-linked receptor protein signaling pathway","2.556e-02",34
+"GO_BP","cell junction organization","3.538e-02",31
+"GO_BP","actin filament-based process","1.161e-02",30
+"GO_BP","actin cytoskeleton organization","3.102e-02",27
+"GO_BP","synapse organization","1.161e-02",27
+"GO_BP","epithelial cell differentiation","6.911e-02",23
+"GO_BP","regulation of synapse organization","6.911e-02",18
+"GO_BP","regulation of synapse structure or activity","6.911e-02",18
+"GO_BP","regulation of cell junction assembly","6.273e-02",15
+"GO_BP","extracellular matrix organization","7.395e-02",13
+"GO_BP","synapse assembly","6.911e-02",13
+"GO_BP","glomerulus development","1.161e-02",9
+"GO_BP","glomerular epithelium development","1.161e-02",6
+"GO_BP","glomerular epithelial cell differentiation","1.161e-02",6
+"GO_BP","podocyte differentiation","1.161e-02",6
+"GO_BP","renal filtration cell differentiation","1.161e-02",6
+"GO_BP","glomerular epithelial cell development","1.161e-02",5
+"GO_BP","podocyte development","1.161e-02",5
+"GO_BP","glomerular basement membrane development","6.911e-02",4
+"GO_CC","extracellular region","1.417e-01",29
+"GO_CC","glutamatergic synapse","1.836e-01",26
+"GO_CC","apical part of cell","1.417e-01",18
+"GO_CC","synaptic membrane","1.417e-01",15
+"GO_CC","membrane microdomain","1.836e-01",13
+"GO_CC","membrane raft","1.836e-01",13
+"GO_CC","actin-based cell projection","1.176e-01",12
+"GO_CC","postsynaptic membrane","1.836e-01",11
+"GO_MF","actin binding","1.714e-01",18
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","8.38e-02",10
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","5.945e-02",12
+"MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN","3.702e-03",33
+"MSigDB_C2_Curated","Baelde Diabetic Nephropathy DN","9.881e-05",33
+"MSigDB_C2_Curated","Chen Metabolic Syndrom Network","1.014e-02",31
+"MSigDB_C2_Curated","Wong Adult Tissue Stem Module","3.702e-03",31
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","7.848e-03",24
+"MSigDB_C2_Curated","Benporath EED Targets","5.905e-04",24
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","9.962e-04",21
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","8.857e-03",20
+"MSigDB_C2_Curated","Benporath Suz12 Targets","3.702e-03",20
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","3.702e-03",18
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","8.857e-03",17
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP","1.391e-02",15
+"MSigDB_C2_Curated","Benporath Prc2 Targets","4.519e-04",15
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Advanced VS Early UP","2.163e-04",15
+"MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal Hypomethylated and UP","7.109e-04",14
+"MSigDB_C2_Curated","WP Primary Focal Segmental Glomerulosclerosis Fsgs","5.316e-03",10
+"MSigDB_C2_Curated","KIM Glis2 Targets UP","6.786e-03",8
+"MSigDB_C2_Curated","CUI Tcf21 Targets DN","2.163e-04",8
+"MSigDB_C2_Curated","WP Nephrotic Syndrome","1.014e-02",7
+"MSigDB_C2_Curated","Mikkelsen IPS ICP with H3k4me3 and H327me3","8.857e-03",5
+"WikiPathways","WP Primary Focal Segmental Glomerulosclerosis Fsgs","1.837e-03",10

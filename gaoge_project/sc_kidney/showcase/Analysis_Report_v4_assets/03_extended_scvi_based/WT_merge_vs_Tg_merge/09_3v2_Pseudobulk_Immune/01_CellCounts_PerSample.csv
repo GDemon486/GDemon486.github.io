@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","Immune",117,117,0,117,TRUE
+"TgS854","Tg","Immune",274,274,0,274,TRUE
+"TgS855","Tg","Immune",87,87,0,87,TRUE
+"WT6856","WT","Immune",70,70,0,70,TRUE
+"WTB3","WT","Immune",70,70,0,70,TRUE

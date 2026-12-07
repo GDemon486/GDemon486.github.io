@@ -1,0 +1,25 @@
+"method","pathway","fdr","count"
+"GO_MF","structural constituent of cytoskeleton","1.855e-01",6
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","6.143e-04",13
+"MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN","2.676e-04",28
+"MSigDB_C2_Curated","Wong Adult Tissue Stem Module","4.592e-04",27
+"MSigDB_C2_Curated","Charafe Breast Cancer Luminal VS Mesenchymal DN","1.050e-02",19
+"MSigDB_C2_Curated","Pasini Suz12 Targets DN","9.052e-03",19
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","4.723e-05",19
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","2.102e-02",17
+"MSigDB_C2_Curated","LIU Prostate Cancer DN","1.124e-02",17
+"MSigDB_C2_Curated","Naba Matrisome","2.378e-02",14
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","2.378e-02",14
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP","2.872e-03",13
+"MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP","5.677e-03",12
+"MSigDB_C2_Curated","Foroutan Prodrank Tgfb EMT UP","3.902e-02",10
+"MSigDB_C2_Curated","Oishi Cholangioma Stem Cell Like DN","2.279e-02",10
+"MSigDB_C2_Curated","Izadpanah Stem Cell Adipose VS Bone DN","1.172e-02",8
+"MSigDB_C2_Curated","Sasai Resistance to Neoplastic Transfromation","1.267e-02",7
+"MSigDB_C2_Curated","Petretto Cardiac Hypertrophy","2.378e-02",6
+"MSigDB_C2_Curated","Onder Cdh1 Signaling via Ctnnb1","2.378e-02",6
+"MSigDB_C2_Curated","Zwang Class 2 Transiently Induced by EGF","1.562e-02",6
+"MSigDB_C2_Curated","Smirnov Response to IR 2HR DN","2.378e-02",5
+"MSigDB_C2_Curated","Ebauer Myogenic Targets of Pax3 Foxo1 Fusion","2.378e-02",5
+"WikiPathways","WP Myometrial Relaxation and Contraction Pathways","1.761e-01",6
+"WikiPathways","WP Striated Muscle Contraction","1.709e-02",4

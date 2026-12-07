@@ -1,0 +1,95 @@
+"method","pathway","fdr","count"
+"GO_BP","monoatomic cation transmembrane transport","1.642e-02",26
+"GO_BP","circulatory system process","2.704e-03",25
+"GO_BP","blood circulation","1.564e-03",25
+"GO_BP","regulation of system process","2.333e-02",22
+"GO_BP","muscle system process","6.623e-03",22
+"GO_BP","regulation of monoatomic ion transport","7.282e-03",20
+"GO_BP","calcium ion transport","6.623e-03",19
+"GO_BP","organic anion transport","3.622e-02",17
+"GO_BP","regulation of metal ion transport","1.954e-02",17
+"GO_BP","organic acid transport","3.133e-02",15
+"GO_BP","carboxylic acid transport","3.133e-02",15
+"GO_BP","vascular process in circulatory system","9.426e-03",15
+"GO_BP","regulation of muscle system process","2.583e-02",14
+"GO_BP","positive regulation of monoatomic ion transport","2.583e-02",12
+"GO_BP","regulation of GTPase activity","3.218e-02",11
+"GO_BP","adenylate cyclase-modulating G protein-coupled receptor signaling pathway","2.556e-02",11
+"GO_BP","monocarboxylic acid transport","3.218e-02",10
+"GO_BP","actin filament-based movement","1.954e-02",10
+"GO_BP","actin-mediated cell contraction","6.623e-03",10
+"GO_BP","regulation of renin secretion into blood stream","3.578e-02",3
+"GO_CC","apical part of cell","3.876e-02",22
+"GO_CC","neuron to neuron synapse","7.256e-02",19
+"GO_CC","cell leading edge","7.256e-02",19
+"GO_CC","apical plasma membrane","3.506e-02",19
+"GO_CC","postsynaptic specialization","7.256e-02",18
+"GO_CC","asymmetric synapse","7.256e-02",18
+"GO_CC","postsynaptic density","6.952e-02",18
+"GO_CC","synaptic membrane","9.711e-02",16
+"GO_CC","cell projection membrane","4.953e-02",16
+"GO_CC","distal axon","8.127e-02",15
+"GO_CC","cell cortex","1.558e-01",14
+"GO_CC","basal part of cell","7.256e-02",14
+"GO_CC","basal plasma membrane","9.711e-02",13
+"GO_CC","leading edge membrane","1.113e-02",13
+"GO_CC","basolateral plasma membrane","1.011e-01",12
+"GO_CC","site of polarized growth","1.539e-01",11
+"GO_CC","growth cone","1.281e-01",11
+"GO_CC","ruffle membrane","3.506e-02",9
+"GO_MF","monoatomic ion transmembrane transporter activity","2.673e-02",20
+"GO_MF","monoatomic cation transmembrane transporter activity","1.542e-02",19
+"GO_MF","calcium ion binding","9.651e-02",18
+"GO_MF","metal ion transmembrane transporter activity","2.890e-03",17
+"GO_MF","passive transmembrane transporter activity","7.693e-02",12
+"GO_MF","channel activity","7.693e-02",12
+"GO_MF","monoatomic ion channel activity","8.055e-02",11
+"GO_MF","monoatomic cation channel activity","4.067e-02",10
+"GO_MF","gated channel activity","2.673e-02",10
+"GO_MF","transmembrane transporter binding","1.709e-01",9
+"GO_MF","G protein-coupled receptor activity","1.600e-01",8
+"GO_MF","calcium ion transmembrane transporter activity","9.651e-02",7
+"GO_MF","potassium ion transmembrane transporter activity","5.917e-02",7
+"GO_MF","voltage-gated channel activity","1.636e-01",6
+"GO_MF","voltage-gated monoatomic ion channel activity","1.600e-01",6
+"GO_MF","voltage-gated monoatomic cation channel activity","5.711e-02",6
+"GO_MF","potassium channel activity","1.034e-01",5
+"GO_MF","voltage-gated potassium channel activity","1.720e-01",4
+"Hallmark","Hallmark Myogenesis","1.274e-01",8
+"Hallmark","Hallmark Kras Signaling DN","1.274e-01",6
+"KEGG","Rap1 signaling pathway - Mus musculus (house mouse)","8.472e-02",9
+"KEGG","Calcium signaling pathway - Mus musculus (house mouse)","6.973e-02",9
+"KEGG","cGMP-PKG signaling pathway - Mus musculus (house mouse)","3.685e-02",9
+"KEGG","cAMP signaling pathway - Mus musculus (house mouse)","8.472e-02",8
+"KEGG","Adrenergic signaling in cardiomyocytes - Mus musculus (house mouse)","6.126e-02",8
+"KEGG","Chemokine signaling pathway - Mus musculus (house mouse)","1.871e-01",7
+"KEGG","Dilated cardiomyopathy - Mus musculus (house mouse)","3.685e-02",7
+"KEGG","Arrhythmogenic right ventricular cardiomyopathy - Mus musculus (house mouse)","6.973e-02",6
+"KEGG","Pancreatic secretion - Mus musculus (house mouse)","9.791e-02",5
+"KEGG","PPAR signaling pathway - Mus musculus (house mouse)","8.472e-02",5
+"KEGG","GnRH secretion - Mus musculus (house mouse)","1.871e-01",4
+"MSigDB_C2_Curated","Browne Hcmv Infection 48hr DN","1.255e-01",18
+"MSigDB_C2_Curated","Meissner NPC HCP with H3 Unmethylated","1.417e-02",18
+"MSigDB_C2_Curated","Riggi Ewing Sarcoma Progenitor UP","1.785e-01",16
+"MSigDB_C2_Curated","Reactome Signaling by Gpcr","1.628e-01",16
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Early DN","3.235e-02",15
+"MSigDB_C2_Curated","Moreaux Multiple Myeloma by Taci UP","3.235e-02",15
+"MSigDB_C2_Curated","Mikkelsen NPC HCP with H3k4me3 and H3k27me3","3.031e-03",12
+"MSigDB_C2_Curated","Sabates Colorectal Adenoma DN","8.977e-02",11
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","2.193e-02",11
+"MSigDB_C2_Curated","Doane Response to Androgen UP","1.628e-01",10
+"MSigDB_C2_Curated","Martoriati Mdm4 Targets Neuroepithelium DN","1.689e-01",8
+"MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 10D DN","8.952e-02",8
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me3 and H3k27me3","6.945e-02",8
+"MSigDB_C2_Curated","Reactome Cardiac Conduction","1.628e-01",7
+"MSigDB_C2_Curated","Nakayama Soft Tissue Tumors Pca2 DN","3.235e-02",7
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets UP","6.945e-02",6
+"Reactome","Reactome Signaling by Gpcr","3.446e-02",16
+"Reactome","Reactome Gpcr Ligand Binding","1.665e-01",8
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","1.665e-01",7
+"Reactome","Reactome Cardiac Conduction","3.446e-02",7
+"Reactome","Reactome ION Transport by P Type Atpases","1.838e-01",5
+"WikiPathways","WP Gpcrs Nonodorant","1.001e-02",8
+"WikiPathways","WP Calcium Regulation in Cardiac Cells","1.973e-01",7
+"WikiPathways","WP Ppar Signaling Pathway","1.599e-01",5
+"WikiPathways","WP Gpcrs Class A Rhodopsinlike","6.564e-02",5

@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","Stromal",769,769,0,769,TRUE
+"TgS854","Tg","Stromal",933,933,0,933,TRUE
+"TgS855","Tg","Stromal",589,589,0,589,TRUE
+"WT6856","WT","Stromal",641,641,0,641,TRUE
+"WTB3","WT","Stromal",576,576,0,576,TRUE

@@ -1,0 +1,20 @@
+downstream_dir = D:/PhD_work/GaoGe_project/scRNA_pipeline_output/02_downstream
+out_subdir = WT_merge_vs_Tg_merge
+resume_stage = manual_trend
+annotation_col = predicted_Predicted_Celltype_mapped
+deg_modes = tgwt_merge
+deg_effective_annotation_col = deg_mode_tgwt_merge_predicted_Predicted_Celltype_mapped
+focus_celltypes = ALL
+resolved_target_celltypes_n = 10
+resolved_target_celltypes = DCT_CNT_CD, Endothelial, TAL, Stromal, PT, LOH, Immune, Injury, PEC, Podo
+exclude_celltypes = (none)
+min_cells_per_sample = 0
+min_samples_per_group = 2
+deg_logfc = 0.250
+deg_pvalue_cutoff = 0.050
+enrich_min_genes = 2
+enrich_min_gs_size = 5
+enrich_p_cutoff = 0.200
+enrich_q_cutoff = 0.200
+samples = TgB1B12, TgS854, TgS855, WT6856, WTB3
+Design note (A): WT and Tg samples are treated as biological replicates via pseudobulk (3v2).

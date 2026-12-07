@@ -1,0 +1,7 @@
+"mt_cutoff","min_cells","all_samples_pass"
+10,932,FALSE
+20,1612,FALSE
+30,2365,FALSE
+40,3305,FALSE
+50,4251,TRUE
+60,5071,TRUE

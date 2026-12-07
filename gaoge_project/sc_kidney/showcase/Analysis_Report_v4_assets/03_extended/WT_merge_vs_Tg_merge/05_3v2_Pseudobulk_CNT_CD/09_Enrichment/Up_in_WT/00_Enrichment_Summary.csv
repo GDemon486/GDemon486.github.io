@@ -1,0 +1,44 @@
+"method","pathway","fdr","count"
+"KEGG","Alcoholism - Mus musculus (house mouse)","2.595e-03",13
+"KEGG","Neutrophil extracellular trap formation - Mus musculus (house mouse)","5.340e-02",10
+"KEGG","Systemic lupus erythematosus - Mus musculus (house mouse)","5.639e-04",10
+"MSigDB_C2_Curated","Blanco Melo Covid19 Sars COV 2 Infection A594 Ace2 Expressing Cells Ruxolitinib UP","2.143e-03",24
+"MSigDB_C2_Curated","Reactome Hats Acetylate Histones","2.917e-03",13
+"MSigDB_C2_Curated","Reactome Epigenetic Regulation of Gene Expression by Mll3 and Mll4 Complexes","3.919e-03",12
+"MSigDB_C2_Curated","Reactome Hdacs Deacetylate Histones","2.132e-03",10
+"MSigDB_C2_Curated","Reactome Formation of THE Beta Catenin TCF Transactivating Complex","2.132e-03",10
+"MSigDB_C2_Curated","Kegg Systemic Lupus Erythematosus","1.224e-03",10
+"MSigDB_C2_Curated","Reactome Transcriptional Regulation of Granulopoiesis","1.074e-03",10
+"MSigDB_C2_Curated","Reactome Meiotic Recombination","3.221e-03",9
+"MSigDB_C2_Curated","Reactome Transcriptional Regulation by Small Rnas","1.825e-03",9
+"MSigDB_C2_Curated","Reactome Chromatin Modifications During THE Maternal to Zygotic Transition MZT","6.887e-04",9
+"MSigDB_C2_Curated","Reactome Sirt1 Negatively Regulates Rrna Expression","6.887e-04",9
+"MSigDB_C2_Curated","Reactome Ercc6 CSB and Ehmt2 G9A Positively Regulate Rrna Expression","4.398e-03",8
+"MSigDB_C2_Curated","Reactome Prc2 Methylates Histones and DNA","2.917e-03",8
+"MSigDB_C2_Curated","Reactome Defective Pyroptosis","2.917e-03",8
+"MSigDB_C2_Curated","Reactome Activated Pkn1 Stimulates Transcription of AR Androgen Receptor Regulated Genes Klk2 and Klk3","2.917e-03",8
+"MSigDB_C2_Curated","Reactome Regulation of Endogenous Retroelements by THE Human Silencing HUB Hush Complex","2.454e-03",8
+"MSigDB_C2_Curated","Reactome Condensation of Prophase Chromosomes","2.143e-03",8
+"MSigDB_C2_Curated","Reactome Assembly of THE ORC Complex at THE Origin of Replication","2.132e-03",8
+"MSigDB_C2_Curated","Reactome DNA Methylation","1.074e-03",8
+"MSigDB_C2_Curated","Reactome Recognition and Association of DNA Glycosylase with Site Containing AN Affected Purine","4.080e-03",7
+"Reactome","Reactome Transcriptional Regulation by Runx1","6.279e-02",11
+"Reactome","Reactome Cellular Senescence","6.279e-02",10
+"Reactome","Reactome Epigenetic Regulation by Wdr5 Containing Histone Modifying Complexes","2.930e-03",10
+"Reactome","Reactome Epigenetic Regulation of Gene Expression by Mll3 and Mll4 Complexes","1.610e-04",10
+"Reactome","Reactome Chromosome Maintenance","5.859e-02",9
+"Reactome","Reactome Mitotic Prophase","4.897e-02",9
+"Reactome","Reactome Regulation of Endogenous Retroelements","1.465e-02",9
+"Reactome","Reactome DNA Damage Telomere Stress Induced Senescence","1.258e-03",9
+"Reactome","Reactome Runx1 Regulates Genes Involved in Megakaryocyte Differentiation and Platelet Function","5.713e-04",9
+"Reactome","Reactome Deposition of NEW Cenpa Containing Nucleosomes at THE Centromere","5.713e-04",9
+"Reactome","Reactome Regulation of Cdh1 Gene Transcription","5.713e-04",9
+"Reactome","Reactome Prc2 Methylates Histones and DNA","5.713e-04",9
+"Reactome","Reactome Condensation of Prophase Chromosomes","2.947e-04",9
+"Reactome","Reactome Telomere Maintenance","4.738e-02",8
+"Reactome","Reactome Base Excision Repair","3.087e-02",8
+"Reactome","Reactome Estrogen Dependent Gene Expression","2.514e-02",8
+"Reactome","Reactome Base Excision Repair AP Site Formation","1.258e-03",8
+"Reactome","Reactome Inhibition of DNA Recombination at Telomere","5.713e-04",8
+"Reactome","Reactome Hats Acetylate Histones","2.514e-02",7
+"Reactome","Reactome Rmts Methylate Histone Arginines","1.465e-02",7

@@ -1,0 +1,24 @@
+"method","pathway","fdr","count"
+"GO_BP","cell-cell adhesion","1.647e-01",24
+"GO_BP","renal system development","7.655e-02",18
+"GO_BP","kidney development","1.347e-01",17
+"GO_BP","nephron development","7.557e-03",14
+"GO_BP","kidney epithelium development","7.557e-03",13
+"GO_BP","nephron epithelium development","1.287e-02",11
+"GO_BP","glomerulus development","1.287e-02",10
+"GO_BP","cell differentiation involved in kidney development","1.287e-02",8
+"GO_BP","epithelial cell differentiation involved in kidney development","4.124e-02",7
+"GO_BP","glomerular epithelial cell differentiation","1.647e-01",5
+"GO_BP","podocyte differentiation","1.647e-01",5
+"GO_BP","renal filtration cell differentiation","1.647e-01",5
+"GO_BP","regulation of brown fat cell differentiation","8.555e-02",4
+"MSigDB_C2_Curated","Baelde Diabetic Nephropathy DN","5.827e-02",30
+"MSigDB_C2_Curated","LEE Bmp2 Targets UP","9.712e-02",25
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","9.712e-02",23
+"MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP","1.752e-01",18
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","9.712e-02",18
+"MSigDB_C2_Curated","Pulver Forey Cellcycle Peaking EG1","9.712e-02",13
+"MSigDB_C2_Curated","Boquest Stem Cell DN","9.712e-02",10
+"MSigDB_C2_Curated","WP Genes Controlling Nephrogenesis","6.102e-03",9
+"MSigDB_C2_Curated","WP Nephrotic Syndrome","9.712e-02",7
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","1.840e-01",6

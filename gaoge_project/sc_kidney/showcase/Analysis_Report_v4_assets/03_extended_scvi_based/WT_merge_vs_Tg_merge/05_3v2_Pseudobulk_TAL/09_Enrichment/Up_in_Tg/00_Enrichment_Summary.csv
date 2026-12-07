@@ -1,0 +1,123 @@
+"method","pathway","fdr","count"
+"GO_BP","monocarboxylic acid metabolic process","1.408e-04",45
+"GO_BP","response to bacterium","4.396e-05",44
+"GO_BP","organic anion transport","1.305e-03",30
+"GO_BP","response to toxic substance","8.596e-06",27
+"GO_BP","organic acid transport","2.644e-03",25
+"GO_BP","carboxylic acid transport","2.644e-03",25
+"GO_BP","cell killing","4.396e-05",20
+"GO_BP","detoxification","6.202e-05",19
+"GO_BP","cellular response to toxic substance","5.434e-04",17
+"GO_BP","cellular detoxification","5.434e-04",16
+"GO_BP","olefinic compound metabolic process","1.274e-03",15
+"GO_BP","humoral immune response","2.245e-03",13
+"GO_BP","antimicrobial humoral response","5.135e-04",11
+"GO_BP","modified amino acid transport","1.408e-04",11
+"GO_BP","secondary metabolic process","1.222e-03",10
+"GO_BP","disruption of anatomical structure in another organism","1.022e-03",10
+"GO_BP","disruption of cell in another organism","5.434e-04",10
+"GO_BP","killing of cells of another organism","5.434e-04",10
+"GO_BP","xenobiotic transport","2.464e-04",10
+"GO_BP","icosanoid transport","2.644e-03",9
+"GO_CC","apical part of cell","7.867e-10",53
+"GO_CC","apical plasma membrane","7.867e-10",45
+"GO_CC","side of membrane","5.589e-05",40
+"GO_CC","plasma membrane protein complex","2.869e-03",29
+"GO_CC","external encapsulating structure","1.837e-04",28
+"GO_CC","extracellular matrix","6.846e-05",28
+"GO_CC","cell projection membrane","1.079e-02",25
+"GO_CC","external side of plasma membrane","1.086e-04",24
+"GO_CC","basal part of cell","1.721e-02",23
+"GO_CC","basal plasma membrane","1.026e-02",23
+"GO_CC","transmembrane transporter complex","5.740e-02",22
+"GO_CC","basolateral plasma membrane","3.821e-02",20
+"GO_CC","cluster of actin-based cell projections","5.775e-04",20
+"GO_CC","brush border","2.058e-05",19
+"GO_CC","myelin sheath","5.740e-02",16
+"GO_CC","brush border membrane","3.568e-06",15
+"GO_CC","MHC protein complex","1.079e-02",5
+"GO_CC","MHC class I peptide loading complex","5.674e-02",4
+"GO_CC","MHC class II protein complex","5.740e-02",3
+"GO_CC","sperm fibrous sheath","5.740e-02",3
+"GO_MF","calcium ion binding","7.251e-04",35
+"GO_MF","secondary active transmembrane transporter activity","9.872e-03",20
+"GO_MF","carboxylic acid transmembrane transporter activity","3.673e-03",16
+"GO_MF","peptidase regulator activity","1.036e-02",14
+"GO_MF","oxidoreductase activity, acting on CH-OH group of donors","1.036e-02",13
+"GO_MF","oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor","9.351e-03",13
+"GO_MF","endopeptidase regulator activity","9.872e-03",12
+"GO_MF","peptidase inhibitor activity","9.872e-03",11
+"GO_MF","endopeptidase inhibitor activity","5.835e-03",11
+"GO_MF","monooxygenase activity","1.036e-02",10
+"GO_MF","antioxidant activity","6.858e-03",10
+"GO_MF","calcium-dependent protein binding","1.100e-02",9
+"GO_MF","xenobiotic transmembrane transporter activity","1.052e-04",9
+"GO_MF","lipid transmembrane transporter activity","4.738e-03",8
+"GO_MF","antigen binding","1.100e-02",7
+"GO_MF","peptide antigen binding","1.638e-03",7
+"GO_MF","quaternary ammonium group transmembrane transporter activity","1.036e-02",5
+"GO_MF","icosanoid transmembrane transporter activity","5.363e-03",5
+"GO_MF","prostaglandin transmembrane transporter activity","1.196e-02",4
+"GO_MF","toxin transmembrane transporter activity","9.872e-03",4
+"Hallmark","Hallmark Interferon Gamma Response","1.345e-03",21
+"Hallmark","Hallmark Xenobiotic Metabolism","4.338e-02",16
+"Hallmark","Hallmark Apoptosis","4.338e-02",15
+"Hallmark","Hallmark Complement","1.347e-01",14
+"Hallmark","Hallmark Coagulation","2.369e-02",12
+"Hallmark","Hallmark Interferon Alpha Response","4.338e-02",11
+"KEGG","Phagocytosis - Mus musculus (house mouse)","1.163e-01",17
+"KEGG","Cornified envelope formation - Mus musculus (house mouse)","8.397e-03",14
+"KEGG","Bile secretion - Mus musculus (house mouse)","2.574e-03",11
+"KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)","1.063e-01",8
+"KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)","2.542e-04",8
+"KEGG","GABAergic synapse - Mus musculus (house mouse)","1.163e-01",7
+"KEGG","Glycolysis / Gluconeogenesis - Mus musculus (house mouse)","1.163e-01",7
+"KEGG","Metabolism of xenobiotics by cytochrome P450 - Mus musculus (house mouse)","3.534e-02",7
+"KEGG","Drug metabolism - cytochrome P450 - Mus musculus (house mouse)","1.900e-02",7
+"KEGG","Folate transport and metabolism - Mus musculus (house mouse)","6.834e-03",7
+"KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)","6.834e-03",7
+"KEGG","Chemical carcinogenesis - DNA adducts - Mus musculus (house mouse)","6.634e-02",6
+"KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)","3.289e-02",6
+"KEGG","Retinol metabolism - Mus musculus (house mouse)","1.063e-01",5
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","1.163e-01",4
+"KEGG","Ascorbate and aldarate metabolism - Mus musculus (house mouse)","1.163e-01",4
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","1.074e-01",4
+"KEGG","Allograft rejection - Mus musculus (house mouse)","1.074e-01",4
+"KEGG","Nicotine addiction - Mus musculus (house mouse)","1.074e-01",3
+"KEGG","Maturity onset diabetes of the young - Mus musculus (house mouse)","8.495e-02",3
+"MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8","2.036e-17",58
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","6.277e-06",42
+"MSigDB_C2_Curated","Hsiao Housekeeping Genes","3.430e-07",42
+"MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4","8.923e-08",42
+"MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN","9.190e-06",38
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","8.811e-06",33
+"MSigDB_C2_Curated","LEI MYB Targets","4.039e-06",32
+"MSigDB_C2_Curated","LI Induced T to Natural Killer UP","6.565e-06",30
+"MSigDB_C2_Curated","WU Cell Migration","3.465e-09",28
+"MSigDB_C2_Curated","Jaeger Metastasis DN","2.695e-06",24
+"MSigDB_C2_Curated","Iglesias E2F Targets UP","1.437e-08",24
+"MSigDB_C2_Curated","Servitja Islet Hnf1a Targets UP","1.206e-08",24
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets DN","7.289e-09",21
+"MSigDB_C2_Curated","Huang Gata2 Targets UP","8.238e-06",20
+"MSigDB_C2_Curated","Reactome Biological Oxidations","6.243e-06",20
+"MSigDB_C2_Curated","Reactome Developmental Cell Lineages","2.528e-06",17
+"MSigDB_C2_Curated","WP Proximal Tubule Transport","1.207e-06",14
+"MSigDB_C2_Curated","Huper Breast Basal VS Luminal DN","4.912e-06",13
+"MSigDB_C2_Curated","Suzuki Response to TSA and Decitabine 1A","5.404e-08",10
+"MSigDB_C2_Curated","Reactome Aspirin Adme","5.980e-06",8
+"Reactome","Reactome Transport of Small Molecules","8.683e-02",38
+"Reactome","Reactome SLC Mediated Transmembrane Transport","7.454e-04",22
+"Reactome","Reactome Biological Oxidations","7.643e-06",22
+"Reactome","Reactome Drug Adme","7.265e-04",13
+"Reactome","Reactome Phase II Conjugation of Compounds","4.553e-03",12
+"Reactome","Reactome Aspirin Adme","7.643e-06",9
+"Reactome","Reactome Detoxification of Reactive Oxygen Species","1.671e-01",6
+"Reactome","Reactome SLC Mediated Transport of Organic Anions","6.590e-02",6
+"Reactome","Reactome Gluconeogenesis","1.555e-02",6
+"Reactome","Reactome Metabolism of Steroid Hormones","1.671e-01",5
+"Reactome","Reactome SLC Mediated Transport of Organic Cations","1.027e-01",4
+"WikiPathways","WP Metapathway Biotransformation","7.216e-02",11
+"WikiPathways","WP Oxidative Stress and Redox Pathway","4.502e-02",11
+"WikiPathways","WP Glycolysis and Gluconeogenesis","4.502e-02",8
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.226e-01",5
+"WikiPathways","WP Glutathione Metabolism","7.304e-02",5

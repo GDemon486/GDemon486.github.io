@@ -1,0 +1,71 @@
+"method","pathway","fdr","count"
+"GO_BP","leukocyte activation","9.623e-05",56
+"GO_BP","lymphocyte activation","6.142e-05",51
+"GO_BP","leukocyte differentiation","5.358e-05",47
+"GO_BP","mononuclear cell differentiation","5.358e-05",42
+"GO_BP","T cell activation","2.421e-03",37
+"GO_BP","lymphocyte differentiation","5.358e-05",37
+"GO_BP","immune effector process","2.530e-03",35
+"GO_BP","adaptive immune response","1.507e-04",32
+"GO_BP","leukocyte cell-cell adhesion","2.233e-03",29
+"GO_BP","T cell differentiation","8.868e-04",28
+"GO_BP","regulation of leukocyte differentiation","2.767e-03",26
+"GO_BP","leukocyte proliferation","3.396e-03",24
+"GO_BP","mononuclear cell proliferation","2.233e-03",24
+"GO_BP","lymphocyte proliferation","2.041e-03",24
+"GO_BP","alpha-beta T cell activation","5.358e-05",24
+"GO_BP","adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains","2.530e-03",23
+"GO_BP","antigen receptor-mediated signaling pathway","3.396e-03",19
+"GO_BP","alpha-beta T cell differentiation","3.163e-03",16
+"GO_BP","CD4-positive, alpha-beta T cell activation","2.041e-03",16
+"GO_BP","gamma-delta T cell activation","2.530e-03",7
+"GO_CC","side of membrane","1.359e-01",28
+"GO_CC","external side of plasma membrane","2.111e-02",21
+"GO_CC","immunoglobulin complex","3.687e-08",9
+"GO_CC","B cell receptor complex","1.216e-03",5
+"GO_MF","double-stranded DNA binding","4.270e-02",42
+"GO_MF","sequence-specific DNA binding","6.523e-02",40
+"GO_MF","sequence-specific double-stranded DNA binding","5.925e-02",37
+"GO_MF","transcription regulatory region nucleic acid binding","4.270e-02",37
+"GO_MF","transcription cis-regulatory region binding","5.925e-02",36
+"GO_MF","RNA polymerase II transcription regulatory region sequence-specific DNA binding","2.468e-02",34
+"GO_MF","cis-regulatory region sequence-specific DNA binding","1.079e-02",33
+"GO_MF","RNA polymerase II cis-regulatory region sequence-specific DNA binding","8.387e-03",33
+"GO_MF","DNA-binding transcription factor activity","4.270e-02",31
+"GO_MF","DNA-binding transcription factor activity, RNA polymerase II-specific","4.270e-02",29
+"GO_MF","DNA-binding transcription activator activity","8.357e-02",18
+"GO_MF","DNA-binding transcription activator activity, RNA polymerase II-specific","8.357e-02",18
+"GO_MF","antigen binding","8.357e-02",7
+"Hallmark","Hallmark Tnfa Signaling via Nfkb","3.366e-06",26
+"Hallmark","Hallmark Inflammatory Response","4.537e-04",17
+"Hallmark","Hallmark Allograft Rejection","5.106e-02",14
+"Hallmark","Hallmark IL2 Stat5 Signaling","6.958e-02",13
+"Hallmark","Hallmark Complement","1.160e-01",12
+"Hallmark","Hallmark Kras Signaling UP","7.919e-02",11
+"Hallmark","Hallmark MYC Targets V2","6.958e-02",5
+"MSigDB_C2_Curated","Zheng Bound by Foxp3","1.454e-04",42
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","8.293e-12",41
+"MSigDB_C2_Curated","Smid Breast Cancer Normal Like UP","1.113e-08",38
+"MSigDB_C2_Curated","Kumar Targets of MLL AF9 Fusion","1.454e-04",29
+"MSigDB_C2_Curated","Lindgren Bladder Cancer Cluster 2B","4.316e-04",28
+"MSigDB_C2_Curated","Zwang Transiently UP by 2ND EGF Pulse Only","4.316e-04",27
+"MSigDB_C2_Curated","Jiang Melanoma Trm5 CD8","1.253e-04",27
+"MSigDB_C2_Curated","Mclachlan Dental Caries UP","9.313e-06",27
+"MSigDB_C2_Curated","Pasqualucci Lymphoma by GC Stage DN","5.253e-07",26
+"MSigDB_C2_Curated","Zhou Inflammatory Response Live UP","2.682e-03",24
+"MSigDB_C2_Curated","Haddad B Lymphocyte Progenitor","2.097e-03",23
+"MSigDB_C2_Curated","Zhang Response to IKK Inhibitor and TNF UP","3.156e-04",22
+"MSigDB_C2_Curated","Poola Invasive Breast Cancer UP","2.993e-04",22
+"MSigDB_C2_Curated","Casorelli Acute Promyelocytic Leukemia UP","3.477e-03",18
+"MSigDB_C2_Curated","Sengupta Nasopharyngeal Carcinoma DN","2.097e-03",12
+"MSigDB_C2_Curated","WP Extrafollicular and Follicular B Cell Activation by Sarscov2","2.255e-04",12
+"MSigDB_C2_Curated","Marson Foxp3 Targets DN","1.454e-04",12
+"MSigDB_C2_Curated","Vilimas Notch1 Targets UP","7.038e-04",10
+"MSigDB_C2_Curated","Biocarta IL2 Pathway","2.127e-03",7
+"MSigDB_C2_Curated","Reactome Interleukin 2 Signaling","3.436e-04",6
+"Reactome","Reactome Interleukin 2 Signaling","7.945e-03",5
+"WikiPathways","WP T Cell Receptor Signaling Pathway","2.114e-02",15
+"WikiPathways","WP IL2 Signaling Pathway","5.888e-02",10
+"WikiPathways","WP IL5 Signaling Pathway","7.445e-02",9
+"WikiPathways","WP IL7 Signaling Pathway","2.114e-02",8
+"WikiPathways","WP White FAT Cell Differentiation","9.124e-02",5

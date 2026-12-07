@@ -1,0 +1,5 @@
+source_merge = D:/PhD_work/GaoGe_project/scRNA_pipeline_output/02_downstream/TGWT_merge/TGWT_merge_annotated.rds
+annotation_col = celltype_cluster_marker
+Design note (A): TGWT_merge keeps the raw joint merge without batch correction.
+Design note (B): Cell-type DEG is performed by splitting TGWT_merge back into per-sample subsets.
+Design note (C): Trajectory outputs are provided for merge, Tg-only, and WT-only views.

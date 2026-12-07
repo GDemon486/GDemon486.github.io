@@ -1,0 +1,12 @@
+Trend analysis mode: template trend matching on TGWT_merge trajectory Seurat subset across ordered manual-res subclusters.
+x_order = Podo -> Podo-like -> PEC
+profiles = WT, Tg, TGWT_merge, WT_vs_Tg_ByCelltype
+annotation_col = celltype_cluster_marker
+traj_manual_res = 1.3
+trend_seurat_path = D:/PhD_work/GaoGe_project/scRNA_pipeline_output/03_extended/96_Trend_GeneClusters_ManualRes/00_TGWT_merge_Trajectory_PEC_Podo-like_Podo_Subset.rds
+display_and_trend_values = rowwise z-score
+deg_fdr = 0.05
+flat_tol = 0.2
+slope_eps = 0.25
+cor_min = 0.2
+overwrite = TRUE

@@ -1,0 +1,6 @@
+"sample_id","mapping_method","target_cells","source_rows","assigned_non_missing","unique_labels"
+"TgB1B12","position_fallback_same_length",5944,5944,5944,12
+"TgS854","position_fallback_same_length",7131,7131,7131,12
+"TgS855","position_fallback_same_length",4251,4251,4251,12
+"WT6856","position_fallback_same_length",5386,5386,5386,12
+"WTB3","position_fallback_same_length",5568,5568,5568,12

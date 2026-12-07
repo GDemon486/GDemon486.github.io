@@ -1,0 +1,4 @@
+Merged sample: TGWT_merge
+Source samples: WT6856, WTB3, TgB1B12, TgS854, TgS855
+Final method: raw_merge_forced
+Batch effect threshold: 0.1500

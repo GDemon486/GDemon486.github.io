@@ -1,0 +1,99 @@
+"method","pathway","fdr","count"
+"GO_BP","monocarboxylic acid metabolic process","3.200e-04",27
+"GO_BP","response to bacterium","7.122e-03",22
+"GO_BP","small molecule catabolic process","6.191e-03",17
+"GO_BP","response to toxic substance","3.018e-04",16
+"GO_BP","ATP metabolic process","2.390e-02",13
+"GO_BP","response to nutrient","8.385e-03",11
+"GO_BP","cell killing","5.765e-03",11
+"GO_BP","monocarboxylic acid transport","1.005e-02",10
+"GO_BP","xenobiotic transport","1.313e-05",9
+"GO_BP","humoral immune response","1.925e-02",8
+"GO_BP","disruption of anatomical structure in another organism","5.527e-03",7
+"GO_BP","disruption of cell in another organism","3.699e-03",7
+"GO_BP","killing of cells of another organism","3.699e-03",7
+"GO_BP","modified amino acid transport","1.688e-02",6
+"GO_BP","vitamin transport","1.688e-02",6
+"GO_BP","icosanoid transport","1.138e-02",6
+"GO_BP","non-proteinogenic amino acid catabolic process","1.760e-02",5
+"GO_BP","prostaglandin transport","7.122e-03",5
+"GO_BP","epinephrine transport","2.246e-02",3
+"GO_BP","putrescine transport","2.246e-02",3
+"GO_CC","apical part of cell","1.404e-02",21
+"GO_CC","apical plasma membrane","5.550e-03",19
+"GO_CC","side of membrane","1.591e-01",17
+"GO_CC","external side of plasma membrane","1.979e-01",10
+"GO_CC","brush border","1.526e-01",8
+"GO_CC","brush border membrane","5.550e-03",8
+"GO_CC","MHC protein complex","1.608e-01",3
+"GO_CC","MHC class II protein complex","1.404e-02",3
+"GO_MF","active transmembrane transporter activity","2.011e-02",15
+"GO_MF","secondary active transmembrane transporter activity","1.588e-02",12
+"GO_MF","carboxylic acid transmembrane transporter activity","5.785e-02",8
+"GO_MF","symporter activity","1.588e-02",8
+"GO_MF","xenobiotic transmembrane transporter activity","1.478e-06",8
+"GO_MF","lipid transmembrane transporter activity","1.621e-02",5
+"GO_MF","dynein intermediate chain binding","4.755e-02",4
+"GO_MF","vitamin transmembrane transporter activity","3.619e-02",4
+"GO_MF","quaternary ammonium group transmembrane transporter activity","1.430e-02",4
+"GO_MF","icosanoid transmembrane transporter activity","4.662e-03",4
+"GO_MF","prostaglandin transmembrane transporter activity","3.502e-03",4
+"GO_MF","toxin transmembrane transporter activity","2.664e-03",4
+"GO_MF","azole transmembrane transporter activity","3.918e-02",3
+"GO_MF","MHC protein complex binding","2.977e-02",3
+"GO_MF","CXCR chemokine receptor binding","2.011e-02",3
+"GO_MF","polyamine transmembrane transporter activity","2.011e-02",3
+"GO_MF","thiamine transmembrane transporter activity","1.588e-02",3
+"GO_MF","neurotransmitter transmembrane transporter activity","1.588e-02",3
+"GO_MF","MHC class II protein complex binding","1.430e-02",3
+"GO_MF","putrescine transmembrane transporter activity","1.430e-02",3
+"Hallmark","Hallmark Glycolysis","9.665e-02",10
+"Hallmark","Hallmark Xenobiotic Metabolism","9.665e-02",9
+"Hallmark","Hallmark Coagulation","1.262e-01",6
+"Hallmark","Hallmark Reactive Oxygen Species Pathway","1.968e-01",4
+"KEGG","Chemical carcinogenesis - reactive oxygen species - Mus musculus (house mouse)","1.280e-01",11
+"KEGG","Phagocytosis - Mus musculus (house mouse)","1.620e-01",10
+"KEGG","Bile secretion - Mus musculus (house mouse)","6.354e-03",7
+"KEGG","Metabolism of xenobiotics by cytochrome P450 - Mus musculus (house mouse)","6.354e-03",6
+"KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)","1.620e-01",5
+"KEGG","Glutathione metabolism - Mus musculus (house mouse)","1.431e-01",5
+"KEGG","Glycolysis / Gluconeogenesis - Mus musculus (house mouse)","1.280e-01",5
+"KEGG","Chemical carcinogenesis - DNA adducts - Mus musculus (house mouse)","1.486e-02",5
+"KEGG","Folate transport and metabolism - Mus musculus (house mouse)","9.751e-03",5
+"KEGG","Fructose and mannose metabolism - Mus musculus (house mouse)","1.620e-01",4
+"KEGG","Drug metabolism - cytochrome P450 - Mus musculus (house mouse)","1.141e-01",4
+"KEGG","Intestinal immune network for IgA production - Mus musculus (house mouse)","3.393e-02",4
+"KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)","1.486e-02",4
+"MSigDB_C2_Curated","Flechner Biopsy Kidney Transplant Rejected VS OK DN","3.713e-07",33
+"MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN","2.033e-04",18
+"MSigDB_C2_Curated","Sansom APC Targets DN","4.371e-05",18
+"MSigDB_C2_Curated","Hsiao Liver Specific Genes","1.031e-06",16
+"MSigDB_C2_Curated","Sabates Colorectal Adenoma DN","1.445e-05",15
+"MSigDB_C2_Curated","Hoshida Liver Cancer Subclass S3","6.327e-03",13
+"MSigDB_C2_Curated","Servitja Islet Hnf1a Targets UP","4.371e-05",13
+"MSigDB_C2_Curated","Desert Periportal Hepatocellular Carcinoma Subclass UP","8.869e-06",13
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets DN","8.869e-06",12
+"MSigDB_C2_Curated","LEE Liver Cancer Survival UP","3.519e-03",11
+"MSigDB_C2_Curated","Reactome Biological Oxidations","1.108e-03",11
+"MSigDB_C2_Curated","Lenaour Dendritic Cell Maturation UP","6.123e-04",10
+"MSigDB_C2_Curated","WP Metabolic Epileptic Disorders","4.299e-04",10
+"MSigDB_C2_Curated","Reactome Drug Adme","1.038e-04",9
+"MSigDB_C2_Curated","WP Proximal Tubule Transport","6.747e-05",9
+"MSigDB_C2_Curated","Foroutan Integrated Tgfb EMT DN","3.667e-03",8
+"MSigDB_C2_Curated","WP Glycolysis and Gluconeogenesis","1.244e-04",8
+"MSigDB_C2_Curated","WP Glycerol Metabolism Including Linked Imds","6.747e-05",7
+"MSigDB_C2_Curated","Reactome Gluconeogenesis","1.574e-05",7
+"MSigDB_C2_Curated","Reactome Abacavir Adme","6.123e-04",4
+"Reactome","Reactome Biological Oxidations","7.954e-04",12
+"Reactome","Reactome SLC Mediated Transmembrane Transport","3.755e-02",11
+"Reactome","Reactome Drug Adme","7.954e-04",9
+"Reactome","Reactome Phase II Conjugation of Compounds","4.197e-03",8
+"Reactome","Reactome Glucose Metabolism","1.499e-01",6
+"Reactome","Reactome Gluconeogenesis","7.954e-04",6
+"Reactome","Reactome Peptide Ligand Binding Receptors","1.805e-01",5
+"Reactome","Reactome Aspirin Adme","1.244e-03",5
+"Reactome","Reactome SLC Mediated Transport of Organic Cations","4.197e-03",4
+"Reactome","Reactome SLC Mediated Transport of Neurotransmitters","2.878e-02",3
+"WikiPathways","WP Oxidative Stress and Redox Pathway","3.868e-02",7
+"WikiPathways","WP Glycolysis and Gluconeogenesis","2.752e-03",7
+"WikiPathways","WP Alanine and Aspartate Metabolism","7.034e-02",3

@@ -1,0 +1,87 @@
+"method","pathway","fdr","count"
+"GO_BP","lipid metabolic process","1.607e-07",42
+"GO_BP","organic acid metabolic process","4.545e-11",42
+"GO_BP","oxoacid metabolic process","4.020e-11",42
+"GO_BP","carboxylic acid metabolic process","3.975e-11",42
+"GO_BP","organophosphate metabolic process","4.583e-07",40
+"GO_BP","monocarboxylic acid metabolic process","8.716e-12",37
+"GO_BP","nucleobase-containing small molecule metabolic process","1.108e-02",24
+"GO_BP","purine-containing compound metabolic process","4.487e-03",24
+"GO_BP","nucleoside phosphate metabolic process","1.615e-02",23
+"GO_BP","lipid biosynthetic process","6.785e-04",23
+"GO_BP","small molecule biosynthetic process","2.337e-03",21
+"GO_BP","fatty acid metabolic process","3.300e-05",21
+"GO_BP","small molecule catabolic process","6.301e-03",16
+"GO_BP","organic anion transport","5.696e-03",16
+"GO_BP","organic acid biosynthetic process","1.597e-02",13
+"GO_BP","carboxylic acid biosynthetic process","1.387e-02",13
+"GO_BP","carboxylic acid catabolic process","1.201e-02",13
+"GO_BP","organic acid catabolic process","1.201e-02",13
+"GO_BP","steroid metabolic process","1.108e-02",13
+"GO_BP","bile acid metabolic process","1.749e-05",8
+"GO_MF","transporter activity","6.871e-03",26
+"GO_MF","transmembrane transporter activity","6.871e-03",23
+"GO_MF","oxidoreductase activity","6.871e-03",20
+"GO_MF","active transmembrane transporter activity","1.690e-02",16
+"GO_MF","carboxylic acid transmembrane transporter activity","1.101e-04",12
+"GO_MF","secondary active transmembrane transporter activity","2.734e-02",11
+"GO_MF","deacylase activity","6.871e-03",7
+"GO_MF","monocarboxylic acid binding","2.275e-02",6
+"GO_MF","monocarboxylic acid transmembrane transporter activity","6.871e-03",6
+"GO_MF","carbon-carbon lyase activity","4.293e-02",5
+"GO_MF","oxidoreductase activity, acting on NAD(P)H","3.816e-02",5
+"GO_MF","thiolester hydrolase activity","3.065e-02",5
+"GO_MF","lipid transmembrane transporter activity","2.275e-02",5
+"GO_MF","acyl-CoA hydrolase activity","6.871e-03",5
+"GO_MF","phosphatidylinositol kinase activity","3.816e-02",4
+"GO_MF","alcohol dehydrogenase [NAD(P)+] activity","2.275e-02",4
+"GO_MF","salt transmembrane transporter activity","3.816e-02",3
+"GO_MF","1-phosphatidylinositol-3-kinase activity","3.816e-02",3
+"GO_MF","urate transmembrane transporter activity","3.816e-02",3
+"GO_MF","nickel cation binding","2.859e-02",3
+"KEGG","Peroxisome - Mus musculus (house mouse)","4.046e-02",8
+"KEGG","Bile secretion - Mus musculus (house mouse)","2.109e-02",7
+"KEGG","PPAR signaling pathway - Mus musculus (house mouse)","1.975e-02",7
+"KEGG","Inositol phosphate metabolism - Mus musculus (house mouse)","1.721e-01",6
+"KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)","1.597e-02",5
+"KEGG","Glycine, serine and threonine metabolism - Mus musculus (house mouse)","1.480e-01",4
+"KEGG","Biosynthesis of unsaturated fatty acids - Mus musculus (house mouse)","1.092e-01",4
+"KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)","1.721e-01",3
+"KEGG","Metabolism of xenobiotics by cytochrome P450 - Mus musculus (house mouse)","1.480e-01",3
+"KEGG","Ascorbate and aldarate metabolism - Mus musculus (house mouse)","1.480e-01",3
+"MSigDB_C2_Curated","Flechner Biopsy Kidney Transplant Rejected VS OK DN","3.359e-07",38
+"MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal DN","3.359e-07",33
+"MSigDB_C2_Curated","Reactome Metabolism of Lipids","3.389e-02",21
+"MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN","1.474e-05",19
+"MSigDB_C2_Curated","Hoshida Liver Cancer Subclass S3","2.313e-02",13
+"MSigDB_C2_Curated","Sansom APC Targets DN","2.313e-02",12
+"MSigDB_C2_Curated","Cairo Hepatoblastoma DN","2.313e-02",12
+"MSigDB_C2_Curated","LEE Liver Cancer Survival UP","6.020e-04",12
+"MSigDB_C2_Curated","Cairo Hepatoblastoma Classes DN","3.389e-02",11
+"MSigDB_C2_Curated","Hsiao Liver Specific Genes","2.640e-03",11
+"MSigDB_C2_Curated","Reactome Biological Oxidations","4.602e-02",8
+"MSigDB_C2_Curated","WP Proximal Tubule Transport","2.823e-02",8
+"MSigDB_C2_Curated","WOO Liver Cancer Recurrence DN","2.640e-03",8
+"MSigDB_C2_Curated","Reactome Drug Adme","1.138e-02",7
+"MSigDB_C2_Curated","WP Glycerol Metabolism Including Linked Imds","8.325e-04",7
+"MSigDB_C2_Curated","Kegg Ppar Signaling Pathway","3.389e-02",6
+"MSigDB_C2_Curated","Mootha Gluconeogenesis","4.389e-02",5
+"MSigDB_C2_Curated","WP Glycerophospholipid Biosynthetic Pathway","2.313e-02",5
+"MSigDB_C2_Curated","Reactome Gluconeogenesis","1.351e-02",5
+"MSigDB_C2_Curated","Boyault Liver Cancer Subclass G12 DN","2.669e-02",4
+"Reactome","Reactome Metabolism of Lipids","1.823e-03",22
+"Reactome","Reactome Fatty Acid Metabolism","5.976e-02",9
+"Reactome","Reactome Biological Oxidations","5.976e-02",8
+"Reactome","Reactome Drug Adme","1.991e-02",7
+"Reactome","Reactome PI Metabolism","1.869e-01",6
+"Reactome","Reactome Phase II Conjugation of Compounds","5.976e-02",6
+"Reactome","Reactome Bile Acid and Bile Salt Metabolism","1.636e-01",4
+"Reactome","Reactome Synthesis of Bile Acids and Bile Salts","1.409e-01",4
+"Reactome","Reactome Gluconeogenesis","5.976e-02",4
+"Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 7alpha Hydroxycholesterol","1.869e-01",3
+"WikiPathways","WP Ppar Signaling Pathway","5.274e-03",7
+"WikiPathways","WP Oxidative Stress and Redox Pathway","1.908e-01",5
+"WikiPathways","WP Metapathway Biotransformation","1.556e-01",5
+"WikiPathways","WP Transcriptional Activation by Nfe2l2 in Response to Phytochemicals","1.630e-01",3
+"WikiPathways","WP Nuclear Receptors in Lipid Metabolism and Toxicity","1.630e-01",3
+"WikiPathways","WP Oxidation by Cytochrome P450","7.602e-02",3

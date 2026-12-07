@@ -1,0 +1,40 @@
+"method","pathway","fdr","count"
+"GO_BP","regulation of lipid metabolic process","1.543e-01",18
+"GO_BP","cellular process involved in reproduction in multicellular organism","1.543e-01",17
+"GO_CC","external encapsulating structure","8.669e-03",18
+"GO_CC","extracellular matrix","6.720e-03",18
+"GO_CC","GABA-ergic synapse","1.004e-01",9
+"GO_MF","signaling receptor regulator activity","2.943e-02",16
+"GO_MF","signaling receptor activator activity","2.943e-02",15
+"GO_MF","receptor ligand activity","2.943e-02",15
+"GO_MF","G protein-coupled receptor binding","1.595e-01",11
+"GO_MF","extracellular matrix structural constituent","6.354e-02",8
+"GO_MF","extracellular matrix binding","1.367e-01",6
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","2.77e-02",11
+"KEGG","PI3K-Akt signaling pathway - Mus musculus (house mouse)","2.565e-02",17
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","1.434e-01",10
+"KEGG","Transcriptional misregulation in cancer - Mus musculus (house mouse)","1.434e-01",10
+"KEGG","Renin secretion - Mus musculus (house mouse)","1.434e-01",6
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","5.116e-03",31
+"MSigDB_C2_Curated","Gozgit Esr1 Targets DN","9.395e-02",26
+"MSigDB_C2_Curated","Benporath Suz12 Targets","1.626e-03",26
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","1.626e-03",26
+"MSigDB_C2_Curated","Naba Matrisome","1.460e-03",25
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","4.071e-02",21
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","2.587e-02",19
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","8.141e-02",17
+"MSigDB_C2_Curated","WP Pi3kakt Signaling","4.071e-02",16
+"MSigDB_C2_Curated","Benporath Prc2 Targets","9.494e-03",16
+"MSigDB_C2_Curated","Zhang Response to IKK Inhibitor and TNF UP","8.196e-02",13
+"MSigDB_C2_Curated","Naba Core Matrisome","1.460e-03",13
+"MSigDB_C2_Curated","Naba ECM Glycoproteins","1.626e-03",11
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","3.140e-02",10
+"MSigDB_C2_Curated","Mikkelsen Mcv6 HCP with H3k27me3","8.196e-02",9
+"MSigDB_C2_Curated","Mikkelsen NPC HCP with H3k27me3","6.340e-02",9
+"MSigDB_C2_Curated","Seavey Epithelioid Hemangioendothelioma","3.681e-03",9
+"MSigDB_C2_Curated","Cervera Sdhb Targets 1 UP","9.395e-02",7
+"MSigDB_C2_Curated","Andersen Cholangiocarcinoma Class1","9.395e-02",6
+"MSigDB_C2_Curated","Nakayama Soft Tissue Tumors Pca2 DN","9.110e-02",6
+"Reactome","Reactome Pi3k Events in Erbb2 Signaling","1.484e-01",3
+"Reactome","Reactome Shc1 Events in Erbb4 Signaling","1.063e-01",3
+"Reactome","Reactome Grb2 Events in Erbb2 Signaling","1.063e-01",3

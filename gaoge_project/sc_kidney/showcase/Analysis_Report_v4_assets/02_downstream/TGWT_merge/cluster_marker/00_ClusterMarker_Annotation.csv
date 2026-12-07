@@ -1,0 +1,23 @@
+"cluster","n_cells","assigned_label","top_score_label","score_max","score_margin"
+"0",3719,"TAL","TAL",1.9364,2.0625
+"1",3332,"DCT","DCT",2.617,1.7752
+"10",1195,"CNT/CD","CNT/CD",0.4835,0.1096
+"11",699,"LOH","PEC",1.075,1.0162
+"12",685,"__SUBCLUSTER__","Podocyte",4.4222,2.8748
+"13",620,"CNT/CD","CNT/CD",1.3423,0.6035
+"14",613,"Immune","Immune",4.4603,3.8416
+"15",550,"Mesangial cell","Mesangial cell",3.2048,2.1824
+"16",510,"PT","PT",2.4806,2.7489
+"17",421,"LOH","PEC",1.1806,0.1869
+"18",310,"Fibroblast/Myofibroblast","Fibroblast/Myofibroblast",3.582,2.353
+"19",271,"Endothelial cell","Endothelial cell",1.2616,0.2196
+"2",2723,"TAL","TAL",2.2496,2.123
+"20",249,"Immune","Endothelial cell",0.5346,0.5152
+"21",246,"CNT/CD","TAL",1.4797,0.8427
+"3",2195,"PT","PT",3.5105,3.7053
+"4",2167,"Endothelial cell","Endothelial cell",2.5224,2.7459
+"5",1779,"Pericyte/VSMC","Pericyte/VSMC",4.0739,1.9019
+"6",1760,"Endothelial cell","Endothelial cell",2.2473,2.4498
+"7",1617,"Endothelial cell","Endothelial cell",1.7204,0.3307
+"8",1420,"CNT/CD","DCT",1.5687,0.366
+"9",1199,"CNT/CD","CNT/CD",1.6921,1.3737

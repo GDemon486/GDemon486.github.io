@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"WT6856","WT","CNT/CD",834,834,0,834,TRUE
+"WTB3","WT","CNT/CD",952,952,0,952,TRUE
+"TgB1B12","Tg","CNT/CD",955,955,0,955,TRUE
+"TgS854","Tg","CNT/CD",1268,1268,0,1268,TRUE
+"TgS855","Tg","CNT/CD",671,671,0,671,TRUE

@@ -1,0 +1,122 @@
+"method","pathway","fdr","count"
+"GO_BP","protein biosynthetic process","2.039e-13",81
+"GO_BP","translation","2.039e-13",81
+"GO_BP","cytoplasmic translation","9.487e-31",69
+"GO_BP","muscle system process","1.062e-18",63
+"GO_BP","muscle contraction","2.987e-25",60
+"GO_BP","striated muscle cell differentiation","2.249e-13",50
+"GO_BP","striated muscle contraction","4.810e-21",45
+"GO_BP","myotube differentiation","1.111e-17",39
+"GO_BP","syncytium formation","2.231e-22",37
+"GO_BP","cell-cell fusion","6.892e-23",37
+"GO_BP","syncytium formation by plasma membrane fusion","6.892e-23",37
+"GO_BP","myoblast fusion","2.987e-25",37
+"GO_BP","regulation of syncytium formation by plasma membrane fusion","2.987e-25",36
+"GO_BP","regulation of myoblast fusion","1.757e-27",36
+"GO_BP","translation at postsynapse","1.155e-30",36
+"GO_BP","translation at synapse","1.155e-30",36
+"GO_BP","translation at presynapse","9.487e-31",36
+"GO_BP","negative regulation of syncytium formation by plasma membrane fusion","3.525e-28",35
+"GO_BP","negative regulation of myoblast fusion","4.081e-29",35
+"GO_BP","ribosomal small subunit biogenesis","5.650e-12",28
+"GO_CC","ribosome","8.391e-35",73
+"GO_CC","extracellular space","3.351e-14",70
+"GO_CC","ribosomal subunit","2.299e-38",69
+"GO_CC","presynapse","9.359e-08",66
+"GO_CC","cytosolic ribosome","1.473e-49",66
+"GO_CC","cell surface","1.828e-03",41
+"GO_CC","large ribosomal subunit","2.425e-19",39
+"GO_CC","cytosolic large ribosomal subunit","2.962e-30",36
+"GO_CC","small ribosomal subunit","1.296e-18",31
+"GO_CC","cytosolic small ribosomal subunit","1.675e-28",30
+"GO_CC","contractile muscle fiber","7.013e-07",27
+"GO_CC","myofibril","1.500e-05",24
+"GO_CC","sarcomere","1.013e-05",23
+"GO_CC","endoplasmic reticulum protein-containing complex","1.227e-03",19
+"GO_CC","preribosome","1.500e-05",19
+"GO_CC","small-subunit processome","6.927e-08",19
+"GO_CC","actin filament bundle","1.290e-03",15
+"GO_CC","stress fiber","6.048e-03",13
+"GO_CC","oligosaccharyltransferase complex A","5.059e-03",5
+"GO_CC","myosin II complex","2.505e-03",5
+"GO_MF","structural molecule activity","8.286e-35",94
+"GO_MF","structural constituent of ribosome","8.484e-40",68
+"GO_MF","molecular function inhibitor activity","7.515e-03",36
+"GO_MF","calcium ion binding","1.591e-02",29
+"GO_MF","enzyme inhibitor activity","1.237e-02",27
+"GO_MF","signaling receptor regulator activity","1.277e-03",23
+"GO_MF","rRNA binding","4.545e-08",20
+"GO_MF","signaling receptor activator activity","1.441e-02",19
+"GO_MF","receptor ligand activity","8.881e-03",19
+"GO_MF","transporter regulator activity","8.881e-03",16
+"GO_MF","antioxidant activity","1.277e-03",11
+"GO_MF","structural constituent of cytoskeleton","1.181e-02",10
+"GO_MF","oxidoreductase activity, acting on peroxide as acceptor","8.881e-03",8
+"GO_MF","peroxidase activity","7.515e-03",8
+"GO_MF","mRNA 5'-UTR binding","1.441e-02",7
+"GO_MF","ubiquitin-protein transferase inhibitor activity","2.723e-04",7
+"GO_MF","ubiquitin ligase inhibitor activity","9.771e-06",7
+"GO_MF","large ribosomal subunit rRNA binding","8.881e-03",5
+"GO_MF","structural constituent of muscle","8.881e-03",5
+"GO_MF","5.8S rRNA binding","8.881e-03",4
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","1.482e-05",26
+"Hallmark","Hallmark MYC Targets V1","1.913e-01",22
+"Hallmark","Hallmark Interferon Gamma Response","8.434e-02",19
+"Hallmark","Hallmark Inflammatory Response","1.228e-01",12
+"Hallmark","Hallmark Allograft Rejection","8.434e-02",12
+"Hallmark","Hallmark Reactive Oxygen Species Pathway","8.815e-02",8
+"KEGG","Ribosome - Mus musculus (house mouse)","4.991e-34",70
+"KEGG","Coronavirus disease - Mus musculus (house mouse)","1.551e-36",68
+"KEGG","Phagocytosis - Mus musculus (house mouse)","1.292e-01",20
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","1.833e-01",16
+"KEGG","Motor proteins - Mus musculus (house mouse)","7.118e-02",14
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","1.833e-01",9
+"KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)","6.494e-02",9
+"KEGG","Protein export - Mus musculus (house mouse)","6.494e-02",8
+"KEGG","Complement and coagulation cascades - Mus musculus (house mouse)","7.843e-02",6
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","7.118e-02",5
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","7.992e-02",4
+"KEGG","Allograft rejection - Mus musculus (house mouse)","7.992e-02",4
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","7.992e-02",4
+"MSigDB_C2_Curated","Hsiao Housekeeping Genes","1.129e-35",98
+"MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4","8.142e-39",95
+"MSigDB_C2_Curated","Reactome Metabolism of Amino Acids and Derivatives","3.859e-40",78
+"MSigDB_C2_Curated","Reactome Signaling by Robo Receptors","5.232e-39",72
+"MSigDB_C2_Curated","Reactome SRP Dependent Cotranslational Protein Targeting to Membrane","1.509e-58",72
+"MSigDB_C2_Curated","Reactome Cellular Response to Starvation","2.258e-48",71
+"MSigDB_C2_Curated","Reactome Regulation of Expression of Slits and Robos","5.743e-44",70
+"MSigDB_C2_Curated","Reactome Ribosome Associated Quality Control","2.510e-45",70
+"MSigDB_C2_Curated","Reactome Rrna Processing","3.952e-38",68
+"MSigDB_C2_Curated","Reactome Influenza Infection","9.633e-42",67
+"MSigDB_C2_Curated","Reactome Eukaryotic Translation Initiation","1.947e-49",67
+"MSigDB_C2_Curated","Reactome Response of Eif2ak4 Gcn2 to Amino Acid Deficiency","3.534e-57",67
+"MSigDB_C2_Curated","Reactome Nonsense Mediated Decay NMD","6.912e-50",66
+"MSigDB_C2_Curated","Reactome Selenoamino Acid Metabolism","3.185e-53",66
+"MSigDB_C2_Curated","Reactome Eukaryotic Translation Elongation","6.157e-59",66
+"MSigDB_C2_Curated","Reactome Influenza Viral RNA Transcription and Replication","1.601e-43",65
+"MSigDB_C2_Curated","Kegg Ribosome","2.758e-58",64
+"MSigDB_C2_Curated","WP Cytoplasmic Ribosomal Proteins","1.069e-58",64
+"MSigDB_C2_Curated","Kegg Medicus Reference Translation Initiation","3.035e-60",64
+"MSigDB_C2_Curated","Reactome Sars COV 2 Modulates Host Translation Machinery","2.433e-31",34
+"Reactome","Reactome Translation","1.010e-25",77
+"Reactome","Reactome Ribosome Associated Quality Control","2.556e-41",67
+"Reactome","Reactome Eukaryotic Translation Initiation","1.722e-45",65
+"Reactome","Reactome Major Pathway of Rrna Processing in THE Nucleolus and Cytosol","9.058e-35",64
+"Reactome","Reactome Nonsense Mediated Decay NMD","6.984e-46",64
+"Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna","1.944e-51",63
+"Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC","3.244e-52",63
+"Reactome","Reactome Ribosome Quality Control RQC Complex Extracts and Degrades Nascent Peptide","5.282e-18",37
+"Reactome","Reactome Activation of THE Mrna Upon Binding of THE CAP Binding Complex and Eifs and Subsequent Binding to 43S","1.246e-19",32
+"Reactome","Reactome Extracellular Matrix Organization","6.776e-02",18
+"Reactome","Reactome Muscle Contraction","5.720e-04",16
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","2.207e-02",14
+"Reactome","Reactome Smooth Muscle Contraction","8.404e-05",11
+"Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps","5.991e-02",10
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","4.013e-02",8
+"Reactome","Reactome Regulation of Cdh1 Posttranslational Processing and Trafficking to Plasma Membrane","2.636e-02",8
+"Reactome","Reactome Peptide Ligand Binding Receptors","2.486e-03",8
+"Reactome","Reactome RHO Gtpases Activate Paks","6.776e-02",6
+"Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell","2.759e-02",6
+"Reactome","Reactome Vegf Ligand Receptor Interactions","2.636e-02",4
+"WikiPathways","WP Cytoplasmic Ribosomal Proteins","5.964e-54",61
+"WikiPathways","WP Striated Muscle Contraction","2.409e-03",7

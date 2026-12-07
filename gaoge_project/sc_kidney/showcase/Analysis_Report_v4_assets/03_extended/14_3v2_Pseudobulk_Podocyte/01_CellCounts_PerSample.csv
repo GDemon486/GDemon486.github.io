@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"WT6856","WT","Podocyte",38,38,0,38,TRUE
+"WTB3","WT","Podocyte",19,19,0,19,TRUE
+"TgB1B12","Tg","Podocyte",35,35,0,35,TRUE
+"TgS854","Tg","Podocyte",58,58,0,58,TRUE
+"TgS855","Tg","Podocyte",31,31,0,31,TRUE

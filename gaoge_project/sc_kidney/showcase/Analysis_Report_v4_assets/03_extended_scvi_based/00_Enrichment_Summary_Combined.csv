@@ -1,0 +1,1556 @@
+"celltype","regulation","method","pathway","fdr","count"
+"DCT_CNT_CD","UpInTg","GO_BP","intracellular pH reduction",0.0001588,12
+"DCT_CNT_CD","UpInTg","GO_BP","leukocyte migration",0.001436,26
+"DCT_CNT_CD","UpInTg","GO_BP","membrane raft organization",0.001436,8
+"DCT_CNT_CD","UpInTg","GO_BP","negative regulation of coagulation",0.0004324,10
+"DCT_CNT_CD","UpInTg","GO_BP","neuron cellular homeostasis",0.0004324,12
+"DCT_CNT_CD","UpInTg","GO_BP","positive regulation of cell migration",0.001114,41
+"DCT_CNT_CD","UpInTg","GO_BP","positive regulation of cell motility",0.001436,41
+"DCT_CNT_CD","UpInTg","GO_BP","positive regulation of locomotion",0.001252,42
+"DCT_CNT_CD","UpInTg","GO_BP","proton transmembrane transport",0.0004324,18
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of blood pressure",0.0001588,22
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of cellular pH",0.0002745,15
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of intracellular pH",0.0004324,14
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of pH",0.001252,15
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of systemic arterial blood pressure",5.347e-05,17
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of systemic arterial blood pressure by hormone",0.001461,9
+"DCT_CNT_CD","UpInTg","GO_BP","regulation of systemic arterial blood pressure mediated by a chemical signal",0.001252,10
+"DCT_CNT_CD","UpInTg","GO_BP","renal system process",0.0002474,18
+"DCT_CNT_CD","UpInTg","GO_BP","synaptic vesicle lumen acidification",1.525e-07,11
+"DCT_CNT_CD","UpInTg","GO_BP","synaptic vesicle maturation",1.565e-05,11
+"DCT_CNT_CD","UpInTg","GO_BP","zymogen activation",0.0001181,11
+"DCT_CNT_CD","UpInTg","GO_CC","ATPase dependent transmembrane transport complex",1.673e-07,14
+"DCT_CNT_CD","UpInTg","GO_CC","apical part of cell",2.054e-08,53
+"DCT_CNT_CD","UpInTg","GO_CC","apical plasma membrane",6.802e-05,37
+"DCT_CNT_CD","UpInTg","GO_CC","cation-transporting ATPase complex",6.883e-08,14
+"DCT_CNT_CD","UpInTg","GO_CC","exocytic vesicle membrane",0.0002155,18
+"DCT_CNT_CD","UpInTg","GO_CC","external encapsulating structure",6.802e-05,31
+"DCT_CNT_CD","UpInTg","GO_CC","external side of plasma membrane",0.0001313,25
+"DCT_CNT_CD","UpInTg","GO_CC","extracellular matrix",6.802e-05,30
+"DCT_CNT_CD","UpInTg","GO_CC","plasma membrane protein complex",6.539e-05,36
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting V-type ATPase complex",1.651e-10,14
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting V-type ATPase, V0 domain",9.969e-05,6
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting V-type ATPase, V1 domain",1.285e-05,7
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting two-sector ATPase complex",7.531e-10,14
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting two-sector ATPase complex, catalytic domain",1.285e-05,7
+"DCT_CNT_CD","UpInTg","GO_CC","proton-transporting two-sector ATPase complex, proton-transporting domain",9.969e-05,6
+"DCT_CNT_CD","UpInTg","GO_CC","synaptic vesicle membrane",0.0002155,18
+"DCT_CNT_CD","UpInTg","GO_CC","transmembrane transporter complex",6.802e-05,32
+"DCT_CNT_CD","UpInTg","GO_CC","transporter complex",8.231e-05,33
+"DCT_CNT_CD","UpInTg","GO_CC","vacuolar proton-transporting V-type ATPase complex",7.531e-10,13
+"DCT_CNT_CD","UpInTg","GO_CC","vacuolar proton-transporting V-type ATPase, V1 domain",1.285e-05,7
+"DCT_CNT_CD","UpInTg","GO_MF","ATPase activity, coupled to transmembrane movement of ions, rotational mechanism",5.397e-08,11
+"DCT_CNT_CD","UpInTg","GO_MF","ATPase-coupled ion transmembrane transporter activity",5.397e-08,11
+"DCT_CNT_CD","UpInTg","GO_MF","ATPase-coupled monoatomic cation transmembrane transporter activity",2.385e-05,12
+"DCT_CNT_CD","UpInTg","GO_MF","ATPase-coupled transmembrane transporter activity",0.004228,12
+"DCT_CNT_CD","UpInTg","GO_MF","S100 protein binding",0.006472,5
+"DCT_CNT_CD","UpInTg","GO_MF","active monoatomic ion transmembrane transporter activity",0.001173,13
+"DCT_CNT_CD","UpInTg","GO_MF","calcium-dependent phospholipid binding",0.003159,8
+"DCT_CNT_CD","UpInTg","GO_MF","calcium-dependent protein binding",0.0005879,12
+"DCT_CNT_CD","UpInTg","GO_MF","carbonyl reductase (NADPH) activity",0.01432,4
+"DCT_CNT_CD","UpInTg","GO_MF","endopeptidase inhibitor activity",0.01788,11
+"DCT_CNT_CD","UpInTg","GO_MF","lipase inhibitor activity",0.003159,5
+"DCT_CNT_CD","UpInTg","GO_MF","molecular transducer activity",0.003809,39
+"DCT_CNT_CD","UpInTg","GO_MF","monoatomic cation transmembrane transporter activity",0.002518,33
+"DCT_CNT_CD","UpInTg","GO_MF","monoatomic ion transmembrane transporter activity",0.002518,37
+"DCT_CNT_CD","UpInTg","GO_MF","phosphatidylserine binding",0.003665,9
+"DCT_CNT_CD","UpInTg","GO_MF","phospholipase inhibitor activity",0.0005879,5
+"DCT_CNT_CD","UpInTg","GO_MF","proton transmembrane transporter activity",0.002738,15
+"DCT_CNT_CD","UpInTg","GO_MF","proton-transporting ATPase activity, rotational mechanism",5.397e-08,11
+"DCT_CNT_CD","UpInTg","GO_MF","signaling receptor activity",0.003809,39
+"DCT_CNT_CD","UpInTg","GO_MF","transmembrane signaling receptor activity",0.01422,29
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Apoptosis",0.1627,13
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Cholesterol Homeostasis",0.1627,8
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Coagulation",0.006388,15
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Complement",0.006463,19
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Estrogen Response Late",0.1099,16
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Hedgehog Signaling",0.03899,6
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark IL2 Stat5 Signaling",0.122,15
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Interferon Alpha Response",0.1133,10
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Kras Signaling UP",0.1627,14
+"DCT_CNT_CD","UpInTg","Hallmark","Hallmark Xenobiotic Metabolism",0.03899,17
+"DCT_CNT_CD","UpInTg","KEGG","Axon guidance - Mus musculus (house mouse)",0.1436,16
+"DCT_CNT_CD","UpInTg","KEGG","Chemokine signaling pathway - Mus musculus (house mouse)",0.1063,14
+"DCT_CNT_CD","UpInTg","KEGG","Collecting duct acid secretion - Mus musculus (house mouse)",1.657e-06,11
+"DCT_CNT_CD","UpInTg","KEGG","Endocrine and other factor-regulated calcium reabsorption - Mus musculus (house mouse)",0.1205,8
+"DCT_CNT_CD","UpInTg","KEGG","Fc epsilon RI signaling pathway - Mus musculus (house mouse)",0.1973,7
+"DCT_CNT_CD","UpInTg","KEGG","Hormone signaling - Mus musculus (house mouse)",0.005654,16
+"DCT_CNT_CD","UpInTg","KEGG","Human papillomavirus infection - Mus musculus (house mouse)",0.03571,26
+"DCT_CNT_CD","UpInTg","KEGG","Lysosome biogenesis - Mus musculus (house mouse)",0.1653,20
+"DCT_CNT_CD","UpInTg","KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)",0.1205,12
+"DCT_CNT_CD","UpInTg","KEGG","Oxidative phosphorylation - Mus musculus (house mouse)",0.1205,13
+"DCT_CNT_CD","UpInTg","KEGG","Phagocytosis - Mus musculus (house mouse)",0.1653,17
+"DCT_CNT_CD","UpInTg","KEGG","Renin-angiotensin system - Mus musculus (house mouse)",0.005122,7
+"DCT_CNT_CD","UpInTg","KEGG","Rheumatoid arthritis - Mus musculus (house mouse)",1.847e-06,15
+"DCT_CNT_CD","UpInTg","KEGG","Synaptic vesicle cycle - Mus musculus (house mouse)",0.003888,11
+"DCT_CNT_CD","UpInTg","KEGG","Taste transduction - Mus musculus (house mouse)",0.1653,5
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8",4.842e-05,38
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Kegg Epithelial Cell Signaling in Helicobacter Pylori Infection",1.111e-05,15
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Kegg Vibrio Cholerae Infection",1.868e-05,13
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","LEE Liver Cancer Acox1 UP",0.000172,13
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","LI Wilms Tumor VS Fetal Kidney 1 UP",1.111e-05,26
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","LIU Vav3 Prostate Carcinogenesis UP",1.868e-05,15
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Mclachlan Dental Caries UP",0.0001233,20
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Naba ECM Affiliated",1.111e-05,16
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Naba Matrisome",5.998e-06,46
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Naba Matrisome Associated",5.998e-06,37
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN",2.186e-05,40
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome ION Channel Transport",1.111e-05,22
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome Insulin Receptor Recycling",6.978e-07,12
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome ROS and RNS Production in Phagocytes",5.164e-06,11
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome Regulation of Mitf M Dependent Genes Involved in Lysosome Biogenesis and Autophagy",3.686e-05,8
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome Signaling by Insulin Receptor",9.595e-05,14
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Reactome Transferrin Endocytosis and Recycling",6.978e-07,12
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP",0.0002059,29
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",6.842e-05,35
+"DCT_CNT_CD","UpInTg","MSigDB_C2_Curated","WP Proximal Tubule Transport",6.762e-06,14
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Amino Acids Regulate Mtorc1",0.006665,10
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Aquaporin Mediated Transport",0.003074,8
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Class A 1 Rhodopsin Like Receptors",0.01915,12
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Ephb Mediated Forward Signaling",0.03458,7
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Extra Nuclear Estrogen Signaling",0.04931,9
+"DCT_CNT_CD","UpInTg","Reactome","Reactome G Alpha I Signalling Events",0.01248,15
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Glucagon Like Peptide 1 Glp1 Regulates Insulin Secretion",0.001412,8
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Gpcr Ligand Binding",0.004593,16
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Hemostasis",0.008273,34
+"DCT_CNT_CD","UpInTg","Reactome","Reactome ION Channel Transport",8.603e-06,22
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Insulin Receptor Recycling",2.215e-07,12
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Integration of Energy Metabolism",0.01894,10
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Iron Uptake and Transport",0.0001414,12
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Peptide Ligand Binding Receptors",0.01678,9
+"DCT_CNT_CD","UpInTg","Reactome","Reactome ROS and RNS Production in Phagocytes",1.564e-06,11
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Regulation of Insulin Secretion",0.005101,10
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Signaling by Insulin Receptor",0.0001386,13
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Transferrin Endocytosis and Recycling",2.215e-07,12
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Transport of Small Molecules",0.0001386,46
+"DCT_CNT_CD","UpInTg","Reactome","Reactome Vasopressin Regulates Renal Water Homeostasis via Aquaporins",0.01007,7
+"DCT_CNT_CD","UpInTg","WikiPathways","WP Metapathway Biotransformation",0.07148,12
+"DCT_CNT_CD","UpInTg","WikiPathways","WP Microglia Pathogen Phagocytosis Pathway",0.08875,5
+"DCT_CNT_CD","UpInTg","WikiPathways","WP Oxidation by Cytochrome P450",0.03768,6
+"DCT_CNT_CD","UpInTg","WikiPathways","WP Prostaglandin Synthesis and Regulation",0.01121,7
+"DCT_CNT_CD","UpInWT","GO_BP","antibacterial humoral response",0.1447,6
+"DCT_CNT_CD","UpInWT","GO_BP","organ or tissue specific immune response",0.1447,6
+"DCT_CNT_CD","UpInWT","GO_BP","regulation of cellular response to growth factor stimulus",0.1701,19
+"DCT_CNT_CD","UpInWT","GO_MF","alpha-actinin binding",0.1522,5
+"DCT_CNT_CD","UpInWT","GO_MF","muscle alpha-actinin binding",0.151,4
+"DCT_CNT_CD","UpInWT","GO_MF","structural constituent of chromatin",0.1555,6
+"DCT_CNT_CD","UpInWT","Hallmark","Hallmark Kras Signaling DN",0.07368,8
+"DCT_CNT_CD","UpInWT","KEGG","Alcoholism - Mus musculus (house mouse)",0.1325,10
+"DCT_CNT_CD","UpInWT","KEGG","Fatty acid metabolism - Mus musculus (house mouse)",0.1325,7
+"DCT_CNT_CD","UpInWT","KEGG","Ferroptosis - Mus musculus (house mouse)",0.1708,5
+"DCT_CNT_CD","UpInWT","KEGG","Systemic lupus erythematosus - Mus musculus (house mouse)",0.1325,7
+"DCT_CNT_CD","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP",0.1894,12
+"DCT_CNT_CD","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP Ctnnb1 Dependent",0.1894,8
+"DCT_CNT_CD","UpInWT","MSigDB_C2_Curated","Misiak Anaplastic Thyroid Carcinoma UP",0.1894,6
+"DCT_CNT_CD","UpInWT","MSigDB_C2_Curated","Naba Matrisome Associated",0.1894,20
+"DCT_CNT_CD","UpInWT","MSigDB_C2_Curated","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways",0.1894,7
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Condensation of Prophase Chromosomes",0.0121,8
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Epigenetic Regulation of Gene Expression by Mll3 and Mll4 Complexes",0.03607,7
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Prc2 Methylates Histones and DNA",0.03607,7
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Regulation of Cdh1 Gene Transcription",0.04081,7
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Regulation of Endogenous Retroelements",0.104,8
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Rmts Methylate Histone Arginines",0.03607,7
+"DCT_CNT_CD","UpInWT","Reactome","Reactome Runx1 Regulates Genes Involved in Megakaryocyte Differentiation and Platelet Function",0.04081,7
+"DCT_CNT_CD","UpInWT","WikiPathways","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways",0.008,7
+"DCT_CNT_CD","UpInWT","WikiPathways","WP Elongation of Very Long Chain Fatty Acids",0.1516,3
+"Endothelial","UpInTg","GO_BP","adaptive immune response",0.0002694,19
+"Endothelial","UpInTg","GO_BP","adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains",0.0003614,16
+"Endothelial","UpInTg","GO_BP","angiogenesis",0.0003614,25
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation",1.12e-05,12
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous antigen",0.0003614,6
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen",0.0002981,6
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I",0.0002981,6
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway",0.0003614,5
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway, TAP-independent",0.000308,5
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class Ib",0.0003614,5
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of exogenous peptide antigen",0.0003458,6
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of peptide antigen",8.869e-06,10
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of peptide antigen via MHC class I",0.000308,7
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation of peptide antigen via MHC class Ib",5.298e-05,6
+"Endothelial","UpInTg","GO_BP","antigen processing and presentation via MHC class Ib",0.0002694,6
+"Endothelial","UpInTg","GO_BP","cell killing",7.405e-05,14
+"Endothelial","UpInTg","GO_BP","cellular response to interferon-beta",7.547e-06,11
+"Endothelial","UpInTg","GO_BP","positive regulation of immune effector process",0.0003614,14
+"Endothelial","UpInTg","GO_BP","response to bacterium",0.0002981,26
+"Endothelial","UpInTg","GO_BP","response to interferon-beta",9.654e-06,11
+"Endothelial","UpInTg","GO_CC","Golgi medial cisterna",0.02749,4
+"Endothelial","UpInTg","GO_CC","MHC class I peptide loading complex",0.0004886,5
+"Endothelial","UpInTg","GO_CC","MHC class I protein complex",8.302e-06,6
+"Endothelial","UpInTg","GO_CC","MHC class II protein complex",0.0006573,4
+"Endothelial","UpInTg","GO_CC","MHC class Ib protein complex",2.867e-05,5
+"Endothelial","UpInTg","GO_CC","MHC protein complex",4.806e-09,9
+"Endothelial","UpInTg","GO_CC","cis-Golgi network membrane",0.01498,4
+"Endothelial","UpInTg","GO_CC","external encapsulating structure",0.002932,16
+"Endothelial","UpInTg","GO_CC","external side of plasma membrane",1.978e-05,18
+"Endothelial","UpInTg","GO_CC","extracellular matrix",0.001576,16
+"Endothelial","UpInTg","GO_CC","lumenal side of endoplasmic reticulum membrane",0.00079,5
+"Endothelial","UpInTg","GO_CC","lumenal side of membrane",0.006209,5
+"Endothelial","UpInTg","GO_CC","lysosomal membrane",0.02495,14
+"Endothelial","UpInTg","GO_CC","lytic vacuole membrane",0.02495,14
+"Endothelial","UpInTg","GO_CC","phagocytic vesicle membrane",0.02146,6
+"Endothelial","UpInTg","GO_CC","side of membrane",0.004126,21
+"Endothelial","UpInTg","GO_CC","symbiont cell surface",0.02621,3
+"Endothelial","UpInTg","GO_CC","symbiont-containing vacuole",0.02244,3
+"Endothelial","UpInTg","GO_CC","symbiont-containing vacuole membrane",0.02244,3
+"Endothelial","UpInTg","GO_CC","vacuolar membrane",0.02258,16
+"Endothelial","UpInTg","GO_MF","CD8 receptor binding",0.001504,4
+"Endothelial","UpInTg","GO_MF","GTP binding",0.001569,18
+"Endothelial","UpInTg","GO_MF","GTPase activity",0.004743,15
+"Endothelial","UpInTg","GO_MF","MHC class I protein binding",0.0009816,5
+"Endothelial","UpInTg","GO_MF","MHC class II protein complex binding",0.0009816,4
+"Endothelial","UpInTg","GO_MF","MHC protein binding",0.00219,5
+"Endothelial","UpInTg","GO_MF","MHC protein complex binding",0.00219,4
+"Endothelial","UpInTg","GO_MF","T cell receptor binding",0.0001014,6
+"Endothelial","UpInTg","GO_MF","TAP binding",0.00219,4
+"Endothelial","UpInTg","GO_MF","TAP complex binding",0.001504,4
+"Endothelial","UpInTg","GO_MF","TAP1 binding",0.00219,4
+"Endothelial","UpInTg","GO_MF","TAP2 binding",0.00219,4
+"Endothelial","UpInTg","GO_MF","aldose reductase (NADPH) activity",0.0009816,4
+"Endothelial","UpInTg","GO_MF","antigen binding",1.293e-05,9
+"Endothelial","UpInTg","GO_MF","beta-2-microglobulin binding",0.0006757,5
+"Endothelial","UpInTg","GO_MF","guanyl nucleotide binding",0.00219,18
+"Endothelial","UpInTg","GO_MF","guanyl ribonucleotide binding",0.00219,18
+"Endothelial","UpInTg","GO_MF","natural killer cell lectin-like receptor binding",0.00219,4
+"Endothelial","UpInTg","GO_MF","peptide antigen binding",1.032e-07,9
+"Endothelial","UpInTg","GO_MF","receptor ligand activity",0.01103,13
+"Endothelial","UpInTg","Hallmark","Hallmark Complement",0.05208,10
+"Endothelial","UpInTg","Hallmark","Hallmark Inflammatory Response",0.1246,8
+"Endothelial","UpInTg","Hallmark","Hallmark Interferon Alpha Response",0.0006957,11
+"Endothelial","UpInTg","Hallmark","Hallmark Interferon Gamma Response",2.177e-06,19
+"Endothelial","UpInTg","Hallmark","Hallmark Kras Signaling UP",0.05208,10
+"Endothelial","UpInTg","Hallmark","Hallmark Tnfa Signaling via Nfkb",0.02835,12
+"Endothelial","UpInTg","KEGG","Allograft rejection - Mus musculus (house mouse)",4.329e-07,8
+"Endothelial","UpInTg","KEGG","Antigen processing and presentation - Mus musculus (house mouse)",1.113e-05,10
+"Endothelial","UpInTg","KEGG","Asthma - Mus musculus (house mouse)",0.0004808,4
+"Endothelial","UpInTg","KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)",5.087e-07,8
+"Endothelial","UpInTg","KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)",5.102e-05,12
+"Endothelial","UpInTg","KEGG","Epstein-Barr virus infection - Mus musculus (house mouse)",0.0004808,15
+"Endothelial","UpInTg","KEGG","Graft-versus-host disease - Mus musculus (house mouse)",4.329e-07,8
+"Endothelial","UpInTg","KEGG","Herpes simplex virus 1 infection - Mus musculus (house mouse)",0.003784,12
+"Endothelial","UpInTg","KEGG","Human T-cell leukemia virus 1 infection - Mus musculus (house mouse)",0.03644,12
+"Endothelial","UpInTg","KEGG","Inflammatory bowel disease - Mus musculus (house mouse)",0.0151,5
+"Endothelial","UpInTg","KEGG","Influenza A - Mus musculus (house mouse)",0.003039,11
+"Endothelial","UpInTg","KEGG","Kaposi sarcoma-associated herpesvirus infection - Mus musculus (house mouse)",0.07964,10
+"Endothelial","UpInTg","KEGG","Phagocytosis - Mus musculus (house mouse)",0.0267,12
+"Endothelial","UpInTg","KEGG","Rheumatoid arthritis - Mus musculus (house mouse)",0.1209,5
+"Endothelial","UpInTg","KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)",0.001541,5
+"Endothelial","UpInTg","KEGG","Th17 cell differentiation - Mus musculus (house mouse)",0.126,6
+"Endothelial","UpInTg","KEGG","Toll-like receptor signaling pathway - Mus musculus (house mouse)",0.03305,7
+"Endothelial","UpInTg","KEGG","Type I diabetes mellitus - Mus musculus (house mouse)",1.665e-06,8
+"Endothelial","UpInTg","KEGG","Viral myocarditis - Mus musculus (house mouse)",0.0001273,9
+"Endothelial","UpInTg","KEGG","Viral protein interaction with cytokine and cytokine receptor - Mus musculus (house mouse)",0.1065,4
+"Endothelial","UpInTg","MSigDB_C2_Curated","Blanco Melo Covid19 Sars COV 2 Infection Calu3 Cells UP",1.184e-11,26
+"Endothelial","UpInTg","MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP",5.64e-08,18
+"Endothelial","UpInTg","MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP",7.569e-07,24
+"Endothelial","UpInTg","MSigDB_C2_Curated","Browne Interferon Responsive Genes",1.04e-05,10
+"Endothelial","UpInTg","MSigDB_C2_Curated","Graessmann Response to MC and Serum Deprivation UP",7.683e-06,17
+"Endothelial","UpInTg","MSigDB_C2_Curated","Ichiba Graft Versus Host Disease D7 UP",1.275e-07,14
+"Endothelial","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm10 Lamina Propria",1.524e-06,10
+"Endothelial","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm2 CD8",1.229e-05,13
+"Endothelial","UpInTg","MSigDB_C2_Curated","KIM Glis2 Targets UP",1.275e-07,12
+"Endothelial","UpInTg","MSigDB_C2_Curated","LIU Vav3 Prostate Carcinogenesis UP",1.581e-08,13
+"Endothelial","UpInTg","MSigDB_C2_Curated","Moserle Ifna Response",1.03e-06,8
+"Endothelial","UpInTg","MSigDB_C2_Curated","Naba Matrisome",2.584e-07,27
+"Endothelial","UpInTg","MSigDB_C2_Curated","Reactome Interferon Gamma Signaling",1.291e-05,11
+"Endothelial","UpInTg","MSigDB_C2_Curated","Sana Response to Ifng UP",1.581e-08,13
+"Endothelial","UpInTg","MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP",1.691e-05,19
+"Endothelial","UpInTg","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",7.086e-06,22
+"Endothelial","UpInTg","MSigDB_C2_Curated","Wallace Prostate Cancer Race UP",4.839e-08,19
+"Endothelial","UpInTg","MSigDB_C2_Curated","Wieland UP by HBV Infection",6.843e-08,13
+"Endothelial","UpInTg","MSigDB_C2_Curated","Wunder Inflammatory Response and Cholesterol UP",1.869e-07,11
+"Endothelial","UpInTg","MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP",7.563e-10,18
+"Endothelial","UpInTg","Reactome","Reactome Dissolution of Fibrin Clot",0.1343,3
+"Endothelial","UpInTg","Reactome","Reactome Endosomal Vacuolar Pathway",0.05101,3
+"Endothelial","UpInTg","Reactome","Reactome Generation of Second Messenger Molecules",0.1619,3
+"Endothelial","UpInTg","Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell",0.0811,5
+"Endothelial","UpInTg","Reactome","Reactome Phosphorylation of CD3 and TCR Zeta Chains",0.1091,3
+"Endothelial","UpInTg","Reactome","Reactome Prednisone Adme",0.1091,3
+"Endothelial","UpInTg","Reactome","Reactome Translocation of ZAP 70 to Immunological Synapse",0.05101,3
+"Endothelial","UpInTg","WikiPathways","WP Type II Interferon Signaling Ifng",0.002488,6
+"Endothelial","UpInWT","GO_BP","actin filament-based movement",0.01954,10
+"Endothelial","UpInWT","GO_BP","actin-mediated cell contraction",0.006623,10
+"Endothelial","UpInWT","GO_BP","adenylate cyclase-modulating G protein-coupled receptor signaling pathway",0.02556,11
+"Endothelial","UpInWT","GO_BP","blood circulation",0.001564,25
+"Endothelial","UpInWT","GO_BP","calcium ion transport",0.006623,19
+"Endothelial","UpInWT","GO_BP","carboxylic acid transport",0.03133,15
+"Endothelial","UpInWT","GO_BP","circulatory system process",0.002704,25
+"Endothelial","UpInWT","GO_BP","monoatomic cation transmembrane transport",0.01642,26
+"Endothelial","UpInWT","GO_BP","monocarboxylic acid transport",0.03218,10
+"Endothelial","UpInWT","GO_BP","muscle system process",0.006623,22
+"Endothelial","UpInWT","GO_BP","organic acid transport",0.03133,15
+"Endothelial","UpInWT","GO_BP","organic anion transport",0.03622,17
+"Endothelial","UpInWT","GO_BP","positive regulation of monoatomic ion transport",0.02583,12
+"Endothelial","UpInWT","GO_BP","regulation of GTPase activity",0.03218,11
+"Endothelial","UpInWT","GO_BP","regulation of metal ion transport",0.01954,17
+"Endothelial","UpInWT","GO_BP","regulation of monoatomic ion transport",0.007282,20
+"Endothelial","UpInWT","GO_BP","regulation of muscle system process",0.02583,14
+"Endothelial","UpInWT","GO_BP","regulation of renin secretion into blood stream",0.03578,3
+"Endothelial","UpInWT","GO_BP","regulation of system process",0.02333,22
+"Endothelial","UpInWT","GO_BP","vascular process in circulatory system",0.009426,15
+"Endothelial","UpInWT","GO_CC","apical part of cell",0.03876,22
+"Endothelial","UpInWT","GO_CC","apical plasma membrane",0.03506,19
+"Endothelial","UpInWT","GO_CC","asymmetric synapse",0.07256,18
+"Endothelial","UpInWT","GO_CC","basal part of cell",0.07256,14
+"Endothelial","UpInWT","GO_CC","basal plasma membrane",0.09711,13
+"Endothelial","UpInWT","GO_CC","basolateral plasma membrane",0.1011,12
+"Endothelial","UpInWT","GO_CC","cell cortex",0.1558,14
+"Endothelial","UpInWT","GO_CC","cell leading edge",0.07256,19
+"Endothelial","UpInWT","GO_CC","cell projection membrane",0.04953,16
+"Endothelial","UpInWT","GO_CC","distal axon",0.08127,15
+"Endothelial","UpInWT","GO_CC","growth cone",0.1281,11
+"Endothelial","UpInWT","GO_CC","leading edge membrane",0.01113,13
+"Endothelial","UpInWT","GO_CC","neuron to neuron synapse",0.07256,19
+"Endothelial","UpInWT","GO_CC","postsynaptic density",0.06952,18
+"Endothelial","UpInWT","GO_CC","postsynaptic specialization",0.07256,18
+"Endothelial","UpInWT","GO_CC","ruffle membrane",0.03506,9
+"Endothelial","UpInWT","GO_CC","site of polarized growth",0.1539,11
+"Endothelial","UpInWT","GO_CC","synaptic membrane",0.09711,16
+"Endothelial","UpInWT","GO_MF","G protein-coupled receptor activity",0.16,8
+"Endothelial","UpInWT","GO_MF","calcium ion binding",0.09651,18
+"Endothelial","UpInWT","GO_MF","calcium ion transmembrane transporter activity",0.09651,7
+"Endothelial","UpInWT","GO_MF","channel activity",0.07693,12
+"Endothelial","UpInWT","GO_MF","gated channel activity",0.02673,10
+"Endothelial","UpInWT","GO_MF","metal ion transmembrane transporter activity",0.00289,17
+"Endothelial","UpInWT","GO_MF","monoatomic cation channel activity",0.04067,10
+"Endothelial","UpInWT","GO_MF","monoatomic cation transmembrane transporter activity",0.01542,19
+"Endothelial","UpInWT","GO_MF","monoatomic ion channel activity",0.08055,11
+"Endothelial","UpInWT","GO_MF","monoatomic ion transmembrane transporter activity",0.02673,20
+"Endothelial","UpInWT","GO_MF","passive transmembrane transporter activity",0.07693,12
+"Endothelial","UpInWT","GO_MF","potassium channel activity",0.1034,5
+"Endothelial","UpInWT","GO_MF","potassium ion transmembrane transporter activity",0.05917,7
+"Endothelial","UpInWT","GO_MF","transmembrane transporter binding",0.1709,9
+"Endothelial","UpInWT","GO_MF","voltage-gated channel activity",0.1636,6
+"Endothelial","UpInWT","GO_MF","voltage-gated monoatomic cation channel activity",0.05711,6
+"Endothelial","UpInWT","GO_MF","voltage-gated monoatomic ion channel activity",0.16,6
+"Endothelial","UpInWT","GO_MF","voltage-gated potassium channel activity",0.172,4
+"Endothelial","UpInWT","Hallmark","Hallmark Kras Signaling DN",0.1274,6
+"Endothelial","UpInWT","Hallmark","Hallmark Myogenesis",0.1274,8
+"Endothelial","UpInWT","KEGG","Adrenergic signaling in cardiomyocytes - Mus musculus (house mouse)",0.06126,8
+"Endothelial","UpInWT","KEGG","Arrhythmogenic right ventricular cardiomyopathy - Mus musculus (house mouse)",0.06973,6
+"Endothelial","UpInWT","KEGG","Calcium signaling pathway - Mus musculus (house mouse)",0.06973,9
+"Endothelial","UpInWT","KEGG","Chemokine signaling pathway - Mus musculus (house mouse)",0.1871,7
+"Endothelial","UpInWT","KEGG","Dilated cardiomyopathy - Mus musculus (house mouse)",0.03685,7
+"Endothelial","UpInWT","KEGG","GnRH secretion - Mus musculus (house mouse)",0.1871,4
+"Endothelial","UpInWT","KEGG","PPAR signaling pathway - Mus musculus (house mouse)",0.08472,5
+"Endothelial","UpInWT","KEGG","Pancreatic secretion - Mus musculus (house mouse)",0.09791,5
+"Endothelial","UpInWT","KEGG","Rap1 signaling pathway - Mus musculus (house mouse)",0.08472,9
+"Endothelial","UpInWT","KEGG","cAMP signaling pathway - Mus musculus (house mouse)",0.08472,8
+"Endothelial","UpInWT","KEGG","cGMP-PKG signaling pathway - Mus musculus (house mouse)",0.03685,9
+"Endothelial","UpInWT","MSigDB_C2_Curated","Browne Hcmv Infection 48hr DN",0.1255,18
+"Endothelial","UpInWT","MSigDB_C2_Curated","Doane Response to Androgen UP",0.1628,10
+"Endothelial","UpInWT","MSigDB_C2_Curated","Martoriati Mdm4 Targets Neuroepithelium DN",0.1689,8
+"Endothelial","UpInWT","MSigDB_C2_Curated","Meissner NPC HCP with H3 Unmethylated",0.01417,18
+"Endothelial","UpInWT","MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3",0.02193,11
+"Endothelial","UpInWT","MSigDB_C2_Curated","Meissner NPC HCP with H3k4me3 and H3k27me3",0.06945,8
+"Endothelial","UpInWT","MSigDB_C2_Curated","Mikkelsen NPC HCP with H3k4me3 and H3k27me3",0.003031,12
+"Endothelial","UpInWT","MSigDB_C2_Curated","Moreaux Multiple Myeloma by Taci UP",0.03235,15
+"Endothelial","UpInWT","MSigDB_C2_Curated","Nakayama Soft Tissue Tumors Pca2 DN",0.03235,7
+"Endothelial","UpInWT","MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets UP",0.06945,6
+"Endothelial","UpInWT","MSigDB_C2_Curated","Reactome Cardiac Conduction",0.1628,7
+"Endothelial","UpInWT","MSigDB_C2_Curated","Reactome Signaling by Gpcr",0.1628,16
+"Endothelial","UpInWT","MSigDB_C2_Curated","Riggi Ewing Sarcoma Progenitor UP",0.1785,16
+"Endothelial","UpInWT","MSigDB_C2_Curated","Sabates Colorectal Adenoma DN",0.08977,11
+"Endothelial","UpInWT","MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 10D DN",0.08952,8
+"Endothelial","UpInWT","MSigDB_C2_Curated","Vecchi Gastric Cancer Early DN",0.03235,15
+"Endothelial","UpInWT","Reactome","Reactome Cardiac Conduction",0.03446,7
+"Endothelial","UpInWT","Reactome","Reactome Class A 1 Rhodopsin Like Receptors",0.1665,7
+"Endothelial","UpInWT","Reactome","Reactome Gpcr Ligand Binding",0.1665,8
+"Endothelial","UpInWT","Reactome","Reactome ION Transport by P Type Atpases",0.1838,5
+"Endothelial","UpInWT","Reactome","Reactome Signaling by Gpcr",0.03446,16
+"Endothelial","UpInWT","WikiPathways","WP Calcium Regulation in Cardiac Cells",0.1973,7
+"Endothelial","UpInWT","WikiPathways","WP Gpcrs Class A Rhodopsinlike",0.06564,5
+"Endothelial","UpInWT","WikiPathways","WP Gpcrs Nonodorant",0.01001,8
+"Endothelial","UpInWT","WikiPathways","WP Ppar Signaling Pathway",0.1599,5
+"Immune","UpInTg","GO_BP","antigen processing and presentation of exogenous antigen",0.01372,7
+"Immune","UpInTg","GO_BP","antigen processing and presentation of exogenous peptide antigen",0.009068,7
+"Immune","UpInTg","GO_BP","antigen processing and presentation of exogenous peptide antigen via MHC class II",0.009066,6
+"Immune","UpInTg","GO_BP","antigen processing and presentation of peptide antigen",0.01372,8
+"Immune","UpInTg","GO_BP","antigen processing and presentation of peptide antigen via MHC class II",0.01372,6
+"Immune","UpInTg","GO_BP","antigen processing and presentation of peptide or polysaccharide antigen via MHC class II",0.01424,6
+"Immune","UpInTg","GO_BP","cell chemotaxis",0.01424,15
+"Immune","UpInTg","GO_BP","chemotaxis",0.03607,16
+"Immune","UpInTg","GO_BP","import into cell",0.04197,29
+"Immune","UpInTg","GO_BP","integrin-mediated signaling pathway",0.01372,10
+"Immune","UpInTg","GO_BP","monoatomic cation homeostasis",0.01738,18
+"Immune","UpInTg","GO_BP","monoatomic ion homeostasis",0.01968,18
+"Immune","UpInTg","GO_BP","positive regulation of cell motility",0.03607,22
+"Immune","UpInTg","GO_BP","positive regulation of locomotion",0.04197,22
+"Immune","UpInTg","GO_BP","receptor internalization",0.01968,11
+"Immune","UpInTg","GO_BP","receptor-mediated endocytosis",0.002645,18
+"Immune","UpInTg","GO_BP","regulation of cell motility",0.03607,31
+"Immune","UpInTg","GO_BP","regulation of locomotion",0.02563,32
+"Immune","UpInTg","GO_BP","small GTPase-mediated signal transduction",0.01372,20
+"Immune","UpInTg","GO_BP","taxis",0.03607,16
+"Immune","UpInTg","GO_CC","MHC class II protein complex",0.05133,3
+"Immune","UpInTg","GO_CC","actin-based cell projection",0.0503,10
+"Immune","UpInTg","GO_CC","apical part of cell",0.009419,18
+"Immune","UpInTg","GO_CC","caveola",0.0524,6
+"Immune","UpInTg","GO_CC","cell projection membrane",0.0524,11
+"Immune","UpInTg","GO_CC","cell surface",1.132e-07,34
+"Immune","UpInTg","GO_CC","external side of plasma membrane",6.365e-05,19
+"Immune","UpInTg","GO_CC","extracellular region",0.0001396,31
+"Immune","UpInTg","GO_CC","extracellular space",6.365e-05,27
+"Immune","UpInTg","GO_CC","late endosome",0.0524,13
+"Immune","UpInTg","GO_CC","lysosome",0.008763,21
+"Immune","UpInTg","GO_CC","lytic vacuole",0.008763,21
+"Immune","UpInTg","GO_CC","membrane microdomain",0.0503,13
+"Immune","UpInTg","GO_CC","membrane raft",0.0503,13
+"Immune","UpInTg","GO_CC","plasma membrane protein complex",0.03678,15
+"Immune","UpInTg","GO_CC","plasma membrane region",6.365e-05,34
+"Immune","UpInTg","GO_CC","postsynaptic membrane",0.04714,9
+"Immune","UpInTg","GO_CC","side of membrane",0.01064,21
+"Immune","UpInTg","GO_CC","synaptic membrane",0.03678,12
+"Immune","UpInTg","GO_CC","vacuole",0.01069,23
+"Immune","UpInTg","GO_MF","G protein-coupled receptor activity",0.08681,6
+"Immune","UpInTg","GO_MF","G protein-coupled receptor binding",0.0798,10
+"Immune","UpInTg","GO_MF","GTPase regulator activity",0.08681,16
+"Immune","UpInTg","GO_MF","IgG binding",0.02592,4
+"Immune","UpInTg","GO_MF","MHC class II protein complex binding",0.1037,3
+"Immune","UpInTg","GO_MF","cell adhesion molecule binding",0.0488,12
+"Immune","UpInTg","GO_MF","chemokine activity",0.08681,4
+"Immune","UpInTg","GO_MF","cytokine activity",0.08681,6
+"Immune","UpInTg","GO_MF","immunoglobulin binding",0.0798,4
+"Immune","UpInTg","GO_MF","lipid binding",0.08681,21
+"Immune","UpInTg","GO_MF","molecular transducer activity",0.04847,18
+"Immune","UpInTg","GO_MF","monosaccharide binding",0.12,5
+"Immune","UpInTg","GO_MF","nucleoside-triphosphatase regulator activity",0.08681,16
+"Immune","UpInTg","GO_MF","peptide binding",0.12,9
+"Immune","UpInTg","GO_MF","phosphatidylserine binding",0.08681,5
+"Immune","UpInTg","GO_MF","phospholipid binding",0.0798,16
+"Immune","UpInTg","GO_MF","proteoglycan binding",0.007871,6
+"Immune","UpInTg","GO_MF","signaling receptor activity",0.04847,18
+"Immune","UpInTg","GO_MF","signaling receptor binding",0.02319,31
+"Immune","UpInTg","GO_MF","sulfur compound binding",0.08681,8
+"Immune","UpInTg","Hallmark","Hallmark Angiogenesis",0.01581,4
+"Immune","UpInTg","Hallmark","Hallmark Coagulation",0.001257,9
+"Immune","UpInTg","Hallmark","Hallmark Complement",0.007944,13
+"Immune","UpInTg","Hallmark","Hallmark Epithelial Mesenchymal Transition",0.1595,7
+"Immune","UpInTg","KEGG","Allograft rejection - Mus musculus (house mouse)",0.0715,4
+"Immune","UpInTg","KEGG","Antigen processing and presentation - Mus musculus (house mouse)",0.0333,7
+"Immune","UpInTg","KEGG","Arginine and proline metabolism - Mus musculus (house mouse)",0.1365,3
+"Immune","UpInTg","KEGG","Asthma - Mus musculus (house mouse)",0.01495,4
+"Immune","UpInTg","KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)",0.05643,4
+"Immune","UpInTg","KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)",0.05643,7
+"Immune","UpInTg","KEGG","Complement and coagulation cascades - Mus musculus (house mouse)",0.01495,5
+"Immune","UpInTg","KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)",0.1193,7
+"Immune","UpInTg","KEGG","ECM-receptor interaction - Mus musculus (house mouse)",0.08939,4
+"Immune","UpInTg","KEGG","Efferocytosis - Mus musculus (house mouse)",0.1192,8
+"Immune","UpInTg","KEGG","Graft-versus-host disease - Mus musculus (house mouse)",0.08297,4
+"Immune","UpInTg","KEGG","Intestinal immune network for IgA production - Mus musculus (house mouse)",0.05643,4
+"Immune","UpInTg","KEGG","Lysosome biogenesis - Mus musculus (house mouse)",0.0715,11
+"Immune","UpInTg","KEGG","Mineral absorption - Mus musculus (house mouse)",0.0333,5
+"Immune","UpInTg","KEGG","Phagocytosis - Mus musculus (house mouse)",0.0715,12
+"Immune","UpInTg","KEGG","Rheumatoid arthritis - Mus musculus (house mouse)",0.05643,7
+"Immune","UpInTg","KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)",0.0001753,8
+"Immune","UpInTg","KEGG","Systemic lupus erythematosus - Mus musculus (house mouse)",0.01754,7
+"Immune","UpInTg","KEGG","Tuberculosis - Mus musculus (house mouse)",0.1063,9
+"Immune","UpInTg","KEGG","Type I diabetes mellitus - Mus musculus (house mouse)",0.08939,4
+"Immune","UpInTg","MSigDB_C2_Curated","Fulcher Inflammatory Response Lectin VS LPS DN",1.69e-06,29
+"Immune","UpInTg","MSigDB_C2_Curated","Heller Hdac Targets Silenced by Methylation UP",0.0001738,19
+"Immune","UpInTg","MSigDB_C2_Curated","Heller Silenced by Methylation UP",1.446e-05,18
+"Immune","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm4",6.932e-05,19
+"Immune","UpInTg","MSigDB_C2_Curated","LEE Aging Cerebellum UP",0.000362,10
+"Immune","UpInTg","MSigDB_C2_Curated","LI Wilms Tumor VS Fetal Kidney 1 UP",0.0001832,15
+"Immune","UpInTg","MSigDB_C2_Curated","Lian Lipa Targets 3M",1.578e-05,11
+"Immune","UpInTg","MSigDB_C2_Curated","Lian Lipa Targets 6M",5.937e-05,11
+"Immune","UpInTg","MSigDB_C2_Curated","Manne Covid19 Combined Cohort VS Healthy Donor Platelets DN",6.932e-05,13
+"Immune","UpInTg","MSigDB_C2_Curated","Markey RB1 Chronic LOF DN",2.936e-05,14
+"Immune","UpInTg","MSigDB_C2_Curated","Naba Matrisome",0.000362,17
+"Immune","UpInTg","MSigDB_C2_Curated","Naba Matrisome Associated",0.0001513,16
+"Immune","UpInTg","MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP",6.987e-13,22
+"Immune","UpInTg","MSigDB_C2_Curated","Rutella Response to HGF UP",0.0001738,23
+"Immune","UpInTg","MSigDB_C2_Curated","Rutella Response to HGF VS Csf2rb and IL4 UP",1.433e-05,26
+"Immune","UpInTg","MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 10D DN",1.239e-05,13
+"Immune","UpInTg","MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 8D DN",1.022e-06,17
+"Immune","UpInTg","MSigDB_C2_Curated","Tonks Targets of Runx1 Runx1t1 Fusion HSC UP",0.0001738,14
+"Immune","UpInTg","MSigDB_C2_Curated","Verhaak AML with Npm1 Mutated UP",1.637e-05,16
+"Immune","UpInTg","MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP",7.989e-05,17
+"Immune","UpInTg","Reactome","Reactome Cdc42 Gtpase Cycle",0.09342,7
+"Immune","UpInTg","Reactome","Reactome Chemokine Receptors Bind Chemokines",0.08831,4
+"Immune","UpInTg","Reactome","Reactome Class A 1 Rhodopsin Like Receptors",0.0763,6
+"Immune","UpInTg","Reactome","Reactome Complement Cascade",0.01872,5
+"Immune","UpInTg","Reactome","Reactome ECM Proteoglycans",0.04666,3
+"Immune","UpInTg","Reactome","Reactome Extracellular Matrix Organization",0.08831,7
+"Immune","UpInTg","Reactome","Reactome GAP Junction Degradation",0.09342,3
+"Immune","UpInTg","Reactome","Reactome Gpcr Ligand Binding",0.04575,8
+"Immune","UpInTg","Reactome","Reactome Initial Triggering of Complement",0.04666,3
+"Immune","UpInTg","Reactome","Reactome Innate Immune System",0.03106,30
+"Immune","UpInTg","Reactome","Reactome MHC Class II Antigen Presentation",0.04967,8
+"Immune","UpInTg","Reactome","Reactome Neutrophil Degranulation",0.0763,18
+"Immune","UpInTg","Reactome","Reactome Peptide Ligand Binding Receptors",0.03106,6
+"Immune","UpInTg","Reactome","Reactome Response to Elevated Platelet Cytosolic CA2",0.0763,7
+"Immune","UpInTg","Reactome","Reactome Rhog Gtpase Cycle",0.1332,6
+"Immune","UpInTg","Reactome","Reactome Signaling by Gpcr",0.04967,13
+"Immune","UpInTg","Reactome","Reactome Trafficking and Processing of Endosomal TLR",0.07788,3
+"Immune","UpInTg","WikiPathways","WP Complement and Coagulation Cascades",0.005558,5
+"Immune","UpInWT","GO_BP","CD4-positive, alpha-beta T cell activation",0.002041,16
+"Immune","UpInWT","GO_BP","T cell activation",0.002421,37
+"Immune","UpInWT","GO_BP","T cell differentiation",0.0008868,28
+"Immune","UpInWT","GO_BP","adaptive immune response",0.0001507,32
+"Immune","UpInWT","GO_BP","adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains",0.00253,23
+"Immune","UpInWT","GO_BP","alpha-beta T cell activation",5.358e-05,24
+"Immune","UpInWT","GO_BP","alpha-beta T cell differentiation",0.003163,16
+"Immune","UpInWT","GO_BP","antigen receptor-mediated signaling pathway",0.003396,19
+"Immune","UpInWT","GO_BP","gamma-delta T cell activation",0.00253,7
+"Immune","UpInWT","GO_BP","immune effector process",0.00253,35
+"Immune","UpInWT","GO_BP","leukocyte activation",9.623e-05,56
+"Immune","UpInWT","GO_BP","leukocyte cell-cell adhesion",0.002233,29
+"Immune","UpInWT","GO_BP","leukocyte differentiation",5.358e-05,47
+"Immune","UpInWT","GO_BP","leukocyte proliferation",0.003396,24
+"Immune","UpInWT","GO_BP","lymphocyte activation",6.142e-05,51
+"Immune","UpInWT","GO_BP","lymphocyte differentiation",5.358e-05,37
+"Immune","UpInWT","GO_BP","lymphocyte proliferation",0.002041,24
+"Immune","UpInWT","GO_BP","mononuclear cell differentiation",5.358e-05,42
+"Immune","UpInWT","GO_BP","mononuclear cell proliferation",0.002233,24
+"Immune","UpInWT","GO_BP","regulation of leukocyte differentiation",0.002767,26
+"Immune","UpInWT","GO_CC","B cell receptor complex",0.001216,5
+"Immune","UpInWT","GO_CC","external side of plasma membrane",0.02111,21
+"Immune","UpInWT","GO_CC","immunoglobulin complex",3.687e-08,9
+"Immune","UpInWT","GO_CC","side of membrane",0.1359,28
+"Immune","UpInWT","GO_MF","DNA-binding transcription activator activity",0.08357,18
+"Immune","UpInWT","GO_MF","DNA-binding transcription activator activity, RNA polymerase II-specific",0.08357,18
+"Immune","UpInWT","GO_MF","DNA-binding transcription factor activity",0.0427,31
+"Immune","UpInWT","GO_MF","DNA-binding transcription factor activity, RNA polymerase II-specific",0.0427,29
+"Immune","UpInWT","GO_MF","RNA polymerase II cis-regulatory region sequence-specific DNA binding",0.008387,33
+"Immune","UpInWT","GO_MF","RNA polymerase II transcription regulatory region sequence-specific DNA binding",0.02468,34
+"Immune","UpInWT","GO_MF","antigen binding",0.08357,7
+"Immune","UpInWT","GO_MF","cis-regulatory region sequence-specific DNA binding",0.01079,33
+"Immune","UpInWT","GO_MF","double-stranded DNA binding",0.0427,42
+"Immune","UpInWT","GO_MF","sequence-specific DNA binding",0.06523,40
+"Immune","UpInWT","GO_MF","sequence-specific double-stranded DNA binding",0.05925,37
+"Immune","UpInWT","GO_MF","transcription cis-regulatory region binding",0.05925,36
+"Immune","UpInWT","GO_MF","transcription regulatory region nucleic acid binding",0.0427,37
+"Immune","UpInWT","Hallmark","Hallmark Allograft Rejection",0.05106,14
+"Immune","UpInWT","Hallmark","Hallmark Complement",0.116,12
+"Immune","UpInWT","Hallmark","Hallmark IL2 Stat5 Signaling",0.06958,13
+"Immune","UpInWT","Hallmark","Hallmark Inflammatory Response",0.0004537,17
+"Immune","UpInWT","Hallmark","Hallmark Kras Signaling UP",0.07919,11
+"Immune","UpInWT","Hallmark","Hallmark MYC Targets V2",0.06958,5
+"Immune","UpInWT","Hallmark","Hallmark Tnfa Signaling via Nfkb",3.366e-06,26
+"Immune","UpInWT","MSigDB_C2_Curated","Biocarta IL2 Pathway",0.002127,7
+"Immune","UpInWT","MSigDB_C2_Curated","Casorelli Acute Promyelocytic Leukemia UP",0.003477,18
+"Immune","UpInWT","MSigDB_C2_Curated","Haddad B Lymphocyte Progenitor",0.002097,23
+"Immune","UpInWT","MSigDB_C2_Curated","Jiang Melanoma Trm5 CD8",0.0001253,27
+"Immune","UpInWT","MSigDB_C2_Curated","Kumar Targets of MLL AF9 Fusion",0.0001454,29
+"Immune","UpInWT","MSigDB_C2_Curated","Lindgren Bladder Cancer Cluster 2B",0.0004316,28
+"Immune","UpInWT","MSigDB_C2_Curated","Marson Foxp3 Targets DN",0.0001454,12
+"Immune","UpInWT","MSigDB_C2_Curated","Mclachlan Dental Caries UP",9.313e-06,27
+"Immune","UpInWT","MSigDB_C2_Curated","Pasqualucci Lymphoma by GC Stage DN",5.253e-07,26
+"Immune","UpInWT","MSigDB_C2_Curated","Poola Invasive Breast Cancer UP",0.0002993,22
+"Immune","UpInWT","MSigDB_C2_Curated","Reactome Interleukin 2 Signaling",0.0003436,6
+"Immune","UpInWT","MSigDB_C2_Curated","Sengupta Nasopharyngeal Carcinoma DN",0.002097,12
+"Immune","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",8.293e-12,41
+"Immune","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Normal Like UP",1.113e-08,38
+"Immune","UpInWT","MSigDB_C2_Curated","Vilimas Notch1 Targets UP",0.0007038,10
+"Immune","UpInWT","MSigDB_C2_Curated","WP Extrafollicular and Follicular B Cell Activation by Sarscov2",0.0002255,12
+"Immune","UpInWT","MSigDB_C2_Curated","Zhang Response to IKK Inhibitor and TNF UP",0.0003156,22
+"Immune","UpInWT","MSigDB_C2_Curated","Zheng Bound by Foxp3",0.0001454,42
+"Immune","UpInWT","MSigDB_C2_Curated","Zhou Inflammatory Response Live UP",0.002682,24
+"Immune","UpInWT","MSigDB_C2_Curated","Zwang Transiently UP by 2ND EGF Pulse Only",0.0004316,27
+"Immune","UpInWT","Reactome","Reactome Interleukin 2 Signaling",0.007945,5
+"Immune","UpInWT","WikiPathways","WP IL2 Signaling Pathway",0.05888,10
+"Immune","UpInWT","WikiPathways","WP IL5 Signaling Pathway",0.07445,9
+"Immune","UpInWT","WikiPathways","WP IL7 Signaling Pathway",0.02114,8
+"Immune","UpInWT","WikiPathways","WP T Cell Receptor Signaling Pathway",0.02114,15
+"Immune","UpInWT","WikiPathways","WP White FAT Cell Differentiation",0.09124,5
+"Injury","UpInTg","GO_BP","bile acid metabolic process",1.749e-05,8
+"Injury","UpInTg","GO_BP","carboxylic acid biosynthetic process",0.01387,13
+"Injury","UpInTg","GO_BP","carboxylic acid catabolic process",0.01201,13
+"Injury","UpInTg","GO_BP","carboxylic acid metabolic process",3.975e-11,42
+"Injury","UpInTg","GO_BP","fatty acid metabolic process",3.3e-05,21
+"Injury","UpInTg","GO_BP","lipid biosynthetic process",0.0006785,23
+"Injury","UpInTg","GO_BP","lipid metabolic process",1.607e-07,42
+"Injury","UpInTg","GO_BP","monocarboxylic acid metabolic process",8.716e-12,37
+"Injury","UpInTg","GO_BP","nucleobase-containing small molecule metabolic process",0.01108,24
+"Injury","UpInTg","GO_BP","nucleoside phosphate metabolic process",0.01615,23
+"Injury","UpInTg","GO_BP","organic acid biosynthetic process",0.01597,13
+"Injury","UpInTg","GO_BP","organic acid catabolic process",0.01201,13
+"Injury","UpInTg","GO_BP","organic acid metabolic process",4.545e-11,42
+"Injury","UpInTg","GO_BP","organic anion transport",0.005696,16
+"Injury","UpInTg","GO_BP","organophosphate metabolic process",4.583e-07,40
+"Injury","UpInTg","GO_BP","oxoacid metabolic process",4.02e-11,42
+"Injury","UpInTg","GO_BP","purine-containing compound metabolic process",0.004487,24
+"Injury","UpInTg","GO_BP","small molecule biosynthetic process",0.002337,21
+"Injury","UpInTg","GO_BP","small molecule catabolic process",0.006301,16
+"Injury","UpInTg","GO_BP","steroid metabolic process",0.01108,13
+"Injury","UpInTg","GO_MF","1-phosphatidylinositol-3-kinase activity",0.03816,3
+"Injury","UpInTg","GO_MF","active transmembrane transporter activity",0.0169,16
+"Injury","UpInTg","GO_MF","acyl-CoA hydrolase activity",0.006871,5
+"Injury","UpInTg","GO_MF","alcohol dehydrogenase [NAD(P)+] activity",0.02275,4
+"Injury","UpInTg","GO_MF","carbon-carbon lyase activity",0.04293,5
+"Injury","UpInTg","GO_MF","carboxylic acid transmembrane transporter activity",0.0001101,12
+"Injury","UpInTg","GO_MF","deacylase activity",0.006871,7
+"Injury","UpInTg","GO_MF","lipid transmembrane transporter activity",0.02275,5
+"Injury","UpInTg","GO_MF","monocarboxylic acid binding",0.02275,6
+"Injury","UpInTg","GO_MF","monocarboxylic acid transmembrane transporter activity",0.006871,6
+"Injury","UpInTg","GO_MF","nickel cation binding",0.02859,3
+"Injury","UpInTg","GO_MF","oxidoreductase activity",0.006871,20
+"Injury","UpInTg","GO_MF","oxidoreductase activity, acting on NAD(P)H",0.03816,5
+"Injury","UpInTg","GO_MF","phosphatidylinositol kinase activity",0.03816,4
+"Injury","UpInTg","GO_MF","salt transmembrane transporter activity",0.03816,3
+"Injury","UpInTg","GO_MF","secondary active transmembrane transporter activity",0.02734,11
+"Injury","UpInTg","GO_MF","thiolester hydrolase activity",0.03065,5
+"Injury","UpInTg","GO_MF","transmembrane transporter activity",0.006871,23
+"Injury","UpInTg","GO_MF","transporter activity",0.006871,26
+"Injury","UpInTg","GO_MF","urate transmembrane transporter activity",0.03816,3
+"Injury","UpInTg","KEGG","Ascorbate and aldarate metabolism - Mus musculus (house mouse)",0.148,3
+"Injury","UpInTg","KEGG","Bile secretion - Mus musculus (house mouse)",0.02109,7
+"Injury","UpInTg","KEGG","Biosynthesis of unsaturated fatty acids - Mus musculus (house mouse)",0.1092,4
+"Injury","UpInTg","KEGG","Glycine, serine and threonine metabolism - Mus musculus (house mouse)",0.148,4
+"Injury","UpInTg","KEGG","Inositol phosphate metabolism - Mus musculus (house mouse)",0.1721,6
+"Injury","UpInTg","KEGG","Metabolism of xenobiotics by cytochrome P450 - Mus musculus (house mouse)",0.148,3
+"Injury","UpInTg","KEGG","PPAR signaling pathway - Mus musculus (house mouse)",0.01975,7
+"Injury","UpInTg","KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)",0.01597,5
+"Injury","UpInTg","KEGG","Peroxisome - Mus musculus (house mouse)",0.04046,8
+"Injury","UpInTg","KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)",0.1721,3
+"Injury","UpInTg","MSigDB_C2_Curated","Boyault Liver Cancer Subclass G12 DN",0.02669,4
+"Injury","UpInTg","MSigDB_C2_Curated","Cairo Hepatoblastoma Classes DN",0.03389,11
+"Injury","UpInTg","MSigDB_C2_Curated","Cairo Hepatoblastoma DN",0.02313,12
+"Injury","UpInTg","MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal DN",3.359e-07,33
+"Injury","UpInTg","MSigDB_C2_Curated","Flechner Biopsy Kidney Transplant Rejected VS OK DN",3.359e-07,38
+"Injury","UpInTg","MSigDB_C2_Curated","Hoshida Liver Cancer Subclass S3",0.02313,13
+"Injury","UpInTg","MSigDB_C2_Curated","Hsiao Liver Specific Genes",0.00264,11
+"Injury","UpInTg","MSigDB_C2_Curated","Kegg Ppar Signaling Pathway",0.03389,6
+"Injury","UpInTg","MSigDB_C2_Curated","LEE Liver Cancer Survival UP",0.000602,12
+"Injury","UpInTg","MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN",1.474e-05,19
+"Injury","UpInTg","MSigDB_C2_Curated","Mootha Gluconeogenesis",0.04389,5
+"Injury","UpInTg","MSigDB_C2_Curated","Reactome Biological Oxidations",0.04602,8
+"Injury","UpInTg","MSigDB_C2_Curated","Reactome Drug Adme",0.01138,7
+"Injury","UpInTg","MSigDB_C2_Curated","Reactome Gluconeogenesis",0.01351,5
+"Injury","UpInTg","MSigDB_C2_Curated","Reactome Metabolism of Lipids",0.03389,21
+"Injury","UpInTg","MSigDB_C2_Curated","Sansom APC Targets DN",0.02313,12
+"Injury","UpInTg","MSigDB_C2_Curated","WOO Liver Cancer Recurrence DN",0.00264,8
+"Injury","UpInTg","MSigDB_C2_Curated","WP Glycerol Metabolism Including Linked Imds",0.0008325,7
+"Injury","UpInTg","MSigDB_C2_Curated","WP Glycerophospholipid Biosynthetic Pathway",0.02313,5
+"Injury","UpInTg","MSigDB_C2_Curated","WP Proximal Tubule Transport",0.02823,8
+"Injury","UpInTg","Reactome","Reactome Bile Acid and Bile Salt Metabolism",0.1636,4
+"Injury","UpInTg","Reactome","Reactome Biological Oxidations",0.05976,8
+"Injury","UpInTg","Reactome","Reactome Drug Adme",0.01991,7
+"Injury","UpInTg","Reactome","Reactome Fatty Acid Metabolism",0.05976,9
+"Injury","UpInTg","Reactome","Reactome Gluconeogenesis",0.05976,4
+"Injury","UpInTg","Reactome","Reactome Metabolism of Lipids",0.001823,22
+"Injury","UpInTg","Reactome","Reactome PI Metabolism",0.1869,6
+"Injury","UpInTg","Reactome","Reactome Phase II Conjugation of Compounds",0.05976,6
+"Injury","UpInTg","Reactome","Reactome Synthesis of Bile Acids and Bile Salts",0.1409,4
+"Injury","UpInTg","Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 7alpha Hydroxycholesterol",0.1869,3
+"Injury","UpInTg","WikiPathways","WP Metapathway Biotransformation",0.1556,5
+"Injury","UpInTg","WikiPathways","WP Nuclear Receptors in Lipid Metabolism and Toxicity",0.163,3
+"Injury","UpInTg","WikiPathways","WP Oxidation by Cytochrome P450",0.07602,3
+"Injury","UpInTg","WikiPathways","WP Oxidative Stress and Redox Pathway",0.1908,5
+"Injury","UpInTg","WikiPathways","WP Ppar Signaling Pathway",0.005274,7
+"Injury","UpInTg","WikiPathways","WP Transcriptional Activation by Nfe2l2 in Response to Phytochemicals",0.163,3
+"Injury","UpInWT","GO_BP","angiogenesis",0.1925,16
+"Injury","UpInWT","GO_BP","blood vessel morphogenesis",0.1297,19
+"Injury","UpInWT","GO_BP","cardiac conduction",0.1848,5
+"Injury","UpInWT","GO_BP","cell surface receptor protein tyrosine kinase signaling pathway",0.1848,19
+"Injury","UpInWT","GO_BP","circulatory system development",0.1925,27
+"Injury","UpInWT","GO_BP","negative regulation of angiogenesis",0.07016,7
+"Injury","UpInWT","GO_BP","negative regulation of blood coagulation",0.1925,4
+"Injury","UpInWT","GO_BP","negative regulation of blood vessel morphogenesis",0.07016,7
+"Injury","UpInWT","GO_BP","negative regulation of coagulation",0.1925,4
+"Injury","UpInWT","GO_BP","negative regulation of hemostasis",0.1925,4
+"Injury","UpInWT","GO_BP","negative regulation of sprouting angiogenesis",0.07016,4
+"Injury","UpInWT","GO_BP","negative regulation of vasculature development",0.07016,7
+"Injury","UpInWT","GO_BP","regulation of angiogenesis",0.1925,10
+"Injury","UpInWT","GO_BP","sprouting angiogenesis",0.1858,8
+"Injury","UpInWT","GO_MF","protein tyrosine kinase activity",0.1666,8
+"Injury","UpInWT","MSigDB_C2_Curated","Blanco Melo Bronchial Epithelial Cells Influenza A DEL NS1 Infection UP",0.1552,14
+"Injury","UpInWT","MSigDB_C2_Curated","Caffarel Response to THC DN",0.001982,6
+"Injury","UpInWT","MSigDB_C2_Curated","Gery Cebp Targets",0.03305,9
+"Injury","UpInWT","MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN",0.02857,22
+"Injury","UpInWT","MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3",0.04193,19
+"Injury","UpInWT","MSigDB_C2_Curated","Odonnell Tfrc Targets UP",0.01023,13
+"Injury","UpInWT","MSigDB_C2_Curated","Ueda Central Clock",0.06714,8
+"LOH","UpInTg","GO_BP","cell-cell fusion",0.01854,12
+"LOH","UpInTg","GO_BP","cellular detoxification",0.06352,11
+"LOH","UpInTg","GO_BP","cytoplasmic translation",0.01854,21
+"LOH","UpInTg","GO_BP","detoxification",0.01998,13
+"LOH","UpInTg","GO_BP","myoblast fusion",0.01854,12
+"LOH","UpInTg","GO_BP","myotube differentiation",0.03532,14
+"LOH","UpInTg","GO_BP","negative regulation of myoblast fusion",0.01998,9
+"LOH","UpInTg","GO_BP","negative regulation of syncytium formation by plasma membrane fusion",0.02282,9
+"LOH","UpInTg","GO_BP","protein neddylation",0.06352,5
+"LOH","UpInTg","GO_BP","purine ribonucleotide metabolic process",0.06352,21
+"LOH","UpInTg","GO_BP","regulation of myoblast fusion",0.01854,10
+"LOH","UpInTg","GO_BP","regulation of syncytium formation by plasma membrane fusion",0.02282,10
+"LOH","UpInTg","GO_BP","response to toxic substance",0.03944,16
+"LOH","UpInTg","GO_BP","ribose phosphate metabolic process",0.07279,22
+"LOH","UpInTg","GO_BP","striated muscle cell differentiation",0.02282,22
+"LOH","UpInTg","GO_BP","syncytium formation",0.01854,12
+"LOH","UpInTg","GO_BP","syncytium formation by plasma membrane fusion",0.01854,12
+"LOH","UpInTg","GO_BP","translation at postsynapse",0.06352,8
+"LOH","UpInTg","GO_BP","translation at presynapse",0.06352,8
+"LOH","UpInTg","GO_BP","translation at synapse",0.06352,8
+"LOH","UpInTg","GO_CC","MHC class I protein complex",0.08825,3
+"LOH","UpInTg","GO_CC","Ragulator complex",0.05601,3
+"LOH","UpInTg","GO_CC","apical part of cell",0.005715,30
+"LOH","UpInTg","GO_CC","apical plasma membrane",0.1373,21
+"LOH","UpInTg","GO_CC","brush border",0.1411,10
+"LOH","UpInTg","GO_CC","brush border membrane",0.1411,7
+"LOH","UpInTg","GO_CC","cell surface",0.01811,30
+"LOH","UpInTg","GO_CC","cytosolic large ribosomal subunit",0.0001422,11
+"LOH","UpInTg","GO_CC","cytosolic ribosome",4.832e-07,20
+"LOH","UpInTg","GO_CC","cytosolic small ribosomal subunit",5.807e-05,10
+"LOH","UpInTg","GO_CC","external encapsulating structure",0.02616,18
+"LOH","UpInTg","GO_CC","extracellular matrix",0.1411,15
+"LOH","UpInTg","GO_CC","large ribosomal subunit",0.02197,12
+"LOH","UpInTg","GO_CC","oligosaccharyltransferase complex A",0.1411,3
+"LOH","UpInTg","GO_CC","proteasome complex",0.02197,9
+"LOH","UpInTg","GO_CC","proteasome core complex",0.1373,4
+"LOH","UpInTg","GO_CC","ribosomal subunit",4.378e-06,23
+"LOH","UpInTg","GO_CC","ribosome",0.000142,23
+"LOH","UpInTg","GO_CC","small ribosomal subunit",6.26e-05,13
+"LOH","UpInTg","GO_CC","small-subunit processome",0.1411,8
+"LOH","UpInTg","GO_MF","5S rRNA binding",0.09155,4
+"LOH","UpInTg","GO_MF","antioxidant activity",0.03953,8
+"LOH","UpInTg","GO_MF","calcium-dependent protein binding",0.09311,7
+"LOH","UpInTg","GO_MF","endopeptidase inhibitor activity",0.1393,7
+"LOH","UpInTg","GO_MF","endopeptidase regulator activity",0.01028,11
+"LOH","UpInTg","GO_MF","glutathione peroxidase activity",0.138,4
+"LOH","UpInTg","GO_MF","modified amino acid binding",0.09218,8
+"LOH","UpInTg","GO_MF","molecular function inhibitor activity",0.1786,23
+"LOH","UpInTg","GO_MF","molecular sequestering activity",0.09865,8
+"LOH","UpInTg","GO_MF","oxidoreductase activity",0.1714,27
+"LOH","UpInTg","GO_MF","oxidoreductase activity, acting on peroxide as acceptor",0.02133,7
+"LOH","UpInTg","GO_MF","peptidase regulator activity",0.02132,12
+"LOH","UpInTg","GO_MF","peroxidase activity",0.01977,7
+"LOH","UpInTg","GO_MF","peroxiredoxin activity",0.02437,4
+"LOH","UpInTg","GO_MF","rRNA binding",0.01028,11
+"LOH","UpInTg","GO_MF","selenium binding",0.09155,3
+"LOH","UpInTg","GO_MF","structural constituent of ribosome",1.09e-05,22
+"LOH","UpInTg","GO_MF","structural molecule activity",0.01028,30
+"LOH","UpInTg","GO_MF","thioredoxin peroxidase activity",0.1075,3
+"LOH","UpInTg","GO_MF","thioredoxin-dependent peroxiredoxin activity",0.1075,3
+"LOH","UpInTg","Hallmark","Hallmark Apoptosis",0.1803,12
+"LOH","UpInTg","Hallmark","Hallmark DNA Repair",0.1803,13
+"LOH","UpInTg","Hallmark","Hallmark Reactive Oxygen Species Pathway",0.1803,6
+"LOH","UpInTg","KEGG","Coronavirus disease - Mus musculus (house mouse)",0.0003183,20
+"LOH","UpInTg","KEGG","Ribosome - Mus musculus (house mouse)",8.9e-05,23
+"LOH","UpInTg","MSigDB_C2_Curated","Hsiao Housekeeping Genes",8.604e-14,49
+"LOH","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8",1.474e-12,45
+"LOH","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4",8.853e-13,45
+"LOH","UpInTg","MSigDB_C2_Curated","Kegg Medicus Reference Translation Initiation",3.881e-09,19
+"LOH","UpInTg","MSigDB_C2_Curated","Kegg Ribosome",1.131e-08,19
+"LOH","UpInTg","MSigDB_C2_Curated","MA RAT Aging UP",1.069e-06,15
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Cellular Response to Starvation",2.076e-07,23
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Eukaryotic Translation Elongation",2.242e-08,19
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Eukaryotic Translation Initiation",1.766e-06,19
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Influenza Viral RNA Transcription and Replication",2.392e-06,20
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Metabolism of Amino Acids and Derivatives",1.75e-06,30
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Nervous System Development",8.361e-06,37
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Nonsense Mediated Decay NMD",1.069e-06,19
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Regulation of Expression of Slits and Robos",2.112e-09,26
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Response of Eif2ak4 Gcn2 to Amino Acid Deficiency",1.042e-07,19
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Ribosome Associated Quality Control",3.167e-09,25
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome SRP Dependent Cotranslational Protein Targeting to Membrane",3.51e-09,22
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Selenoamino Acid Metabolism",8.858e-07,19
+"LOH","UpInTg","MSigDB_C2_Curated","Reactome Signaling by Robo Receptors",2.112e-09,29
+"LOH","UpInTg","MSigDB_C2_Curated","WP Cytoplasmic Ribosomal Proteins",1.987e-08,19
+"LOH","UpInTg","Reactome","Reactome Activation of THE Mrna Upon Binding of THE CAP Binding Complex and Eifs and Subsequent Binding to 43S",0.001511,11
+"LOH","UpInTg","Reactome","Reactome Antigen Processing Cross Presentation",0.004762,9
+"LOH","UpInTg","Reactome","Reactome Antigen Processing UB ATP Independent Proteasomal Degradation",0.04295,5
+"LOH","UpInTg","Reactome","Reactome Cellular Response to Chemical Stress",0.1065,13
+"LOH","UpInTg","Reactome","Reactome Cross Presentation of Soluble Exogenous Antigens Endosomes",0.123,6
+"LOH","UpInTg","Reactome","Reactome Drug Adme",0.0849,7
+"LOH","UpInTg","Reactome","Reactome ER Phagosome Pathway",0.001146,7
+"LOH","UpInTg","Reactome","Reactome Eukaryotic Translation Initiation",1.767e-06,20
+"LOH","UpInTg","Reactome","Reactome Major Pathway of Rrna Processing in THE Nucleolus and Cytosol",0.001146,20
+"LOH","UpInTg","Reactome","Reactome Neutrophil Degranulation",0.04295,25
+"LOH","UpInTg","Reactome","Reactome Nonsense Mediated Decay NMD",1.142e-06,20
+"LOH","UpInTg","Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC",3.986e-08,20
+"LOH","UpInTg","Reactome","Reactome Nuclear Events Mediated by Nfe2l2",0.1053,7
+"LOH","UpInTg","Reactome","Reactome Proteasome Assembly",0.1065,7
+"LOH","UpInTg","Reactome","Reactome Regulation of RAS by Gaps",0.1456,7
+"LOH","UpInTg","Reactome","Reactome Regulation of TLR by Endogenous Ligand",0.1145,3
+"LOH","UpInTg","Reactome","Reactome Ribosome Associated Quality Control",4.125e-09,26
+"LOH","UpInTg","Reactome","Reactome Ribosome Quality Control RQC Complex Extracts and Degrades Nascent Peptide",0.0002935,15
+"LOH","UpInTg","Reactome","Reactome Translation",0.0001183,30
+"LOH","UpInTg","Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna",3.986e-08,20
+"LOH","UpInTg","WikiPathways","WP Cytoplasmic Ribosomal Proteins",8.475e-07,17
+"LOH","UpInWT","GO_MF","3'-5' DNA helicase activity",0.1004,4
+"LOH","UpInWT","GO_MF","channel activity",0.05758,12
+"LOH","UpInWT","GO_MF","four-way junction helicase activity",0.03372,3
+"LOH","UpInWT","GO_MF","gated channel activity",0.0277,10
+"LOH","UpInWT","GO_MF","ligand-gated channel activity",0.0277,8
+"LOH","UpInWT","GO_MF","ligand-gated monoatomic cation channel activity",0.0277,7
+"LOH","UpInWT","GO_MF","ligand-gated monoatomic ion channel activity",0.03372,7
+"LOH","UpInWT","GO_MF","metal ion transmembrane transporter activity",0.03372,14
+"LOH","UpInWT","GO_MF","monoatomic cation channel activity",0.03372,10
+"LOH","UpInWT","GO_MF","monoatomic cation transmembrane transporter activity",0.05758,17
+"LOH","UpInWT","GO_MF","passive transmembrane transporter activity",0.05758,12
+"LOH","UpInWT","GO_MF","potassium ion transmembrane transporter activity",0.1902,6
+"LOH","UpInWT","GO_MF","voltage-gated monoatomic cation channel activity",0.1968,5
+"LOH","UpInWT","Hallmark","Hallmark Estrogen Response Early",0.08834,8
+"LOH","UpInWT","Hallmark","Hallmark Kras Signaling DN",0.06894,6
+"LOH","UpInWT","Hallmark","Hallmark Tnfa Signaling via Nfkb",0.05829,9
+"LOH","UpInWT","WikiPathways","WP Mitochondrial Gene Expression",0.06632,4
+"PEC","UpInTg","GO_BP","actin cytoskeleton organization",0.03102,27
+"PEC","UpInTg","GO_BP","actin filament-based process",0.01161,30
+"PEC","UpInTg","GO_BP","cell junction organization",0.03538,31
+"PEC","UpInTg","GO_BP","enzyme-linked receptor protein signaling pathway",0.02556,34
+"PEC","UpInTg","GO_BP","epithelial cell differentiation",0.06911,23
+"PEC","UpInTg","GO_BP","extracellular matrix organization",0.07395,13
+"PEC","UpInTg","GO_BP","glomerular basement membrane development",0.06911,4
+"PEC","UpInTg","GO_BP","glomerular epithelial cell development",0.01161,5
+"PEC","UpInTg","GO_BP","glomerular epithelial cell differentiation",0.01161,6
+"PEC","UpInTg","GO_BP","glomerular epithelium development",0.01161,6
+"PEC","UpInTg","GO_BP","glomerulus development",0.01161,9
+"PEC","UpInTg","GO_BP","neuron projection development",0.01347,37
+"PEC","UpInTg","GO_BP","podocyte development",0.01161,5
+"PEC","UpInTg","GO_BP","podocyte differentiation",0.01161,6
+"PEC","UpInTg","GO_BP","regulation of cell junction assembly",0.06273,15
+"PEC","UpInTg","GO_BP","regulation of synapse organization",0.06911,18
+"PEC","UpInTg","GO_BP","regulation of synapse structure or activity",0.06911,18
+"PEC","UpInTg","GO_BP","renal filtration cell differentiation",0.01161,6
+"PEC","UpInTg","GO_BP","synapse assembly",0.06911,13
+"PEC","UpInTg","GO_BP","synapse organization",0.01161,27
+"PEC","UpInTg","GO_CC","actin-based cell projection",0.1176,12
+"PEC","UpInTg","GO_CC","apical part of cell",0.1417,18
+"PEC","UpInTg","GO_CC","extracellular region",0.1417,29
+"PEC","UpInTg","GO_CC","glutamatergic synapse",0.1836,26
+"PEC","UpInTg","GO_CC","membrane microdomain",0.1836,13
+"PEC","UpInTg","GO_CC","membrane raft",0.1836,13
+"PEC","UpInTg","GO_CC","postsynaptic membrane",0.1836,11
+"PEC","UpInTg","GO_CC","synaptic membrane",0.1417,15
+"PEC","UpInTg","GO_MF","actin binding",0.1714,18
+"PEC","UpInTg","Hallmark","Hallmark Epithelial Mesenchymal Transition",0.0838,10
+"PEC","UpInTg","KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)",0.05945,12
+"PEC","UpInTg","MSigDB_C2_Curated","Baelde Diabetic Nephropathy DN",9.881e-05,33
+"PEC","UpInTg","MSigDB_C2_Curated","Benporath EED Targets",0.0005905,24
+"PEC","UpInTg","MSigDB_C2_Curated","Benporath ES with H3k27me3",0.0009962,21
+"PEC","UpInTg","MSigDB_C2_Curated","Benporath Prc2 Targets",0.0004519,15
+"PEC","UpInTg","MSigDB_C2_Curated","Benporath Suz12 Targets",0.003702,20
+"PEC","UpInTg","MSigDB_C2_Curated","CUI Tcf21 Targets DN",0.0002163,8
+"PEC","UpInTg","MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal Hypomethylated and UP",0.0007109,14
+"PEC","UpInTg","MSigDB_C2_Curated","Chen Metabolic Syndrom Network",0.01014,31
+"PEC","UpInTg","MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes",0.003702,18
+"PEC","UpInTg","MSigDB_C2_Curated","KIM Glis2 Targets UP",0.006786,8
+"PEC","UpInTg","MSigDB_C2_Curated","LIM Mammary Stem Cell UP",0.008857,20
+"PEC","UpInTg","MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN",0.003702,33
+"PEC","UpInTg","MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3",0.007848,24
+"PEC","UpInTg","MSigDB_C2_Curated","Mikkelsen IPS ICP with H3k4me3 and H327me3",0.008857,5
+"PEC","UpInTg","MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP",0.01391,15
+"PEC","UpInTg","MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP",0.008857,17
+"PEC","UpInTg","MSigDB_C2_Curated","Vecchi Gastric Cancer Advanced VS Early UP",0.0002163,15
+"PEC","UpInTg","MSigDB_C2_Curated","WP Nephrotic Syndrome",0.01014,7
+"PEC","UpInTg","MSigDB_C2_Curated","WP Primary Focal Segmental Glomerulosclerosis Fsgs",0.005316,10
+"PEC","UpInTg","MSigDB_C2_Curated","Wong Adult Tissue Stem Module",0.003702,31
+"PEC","UpInTg","WikiPathways","WP Primary Focal Segmental Glomerulosclerosis Fsgs",0.001837,10
+"PEC","UpInWT","GO_BP","monoatomic cation transmembrane transport",0.04107,26
+"PEC","UpInWT","GO_BP","monoatomic cation transport",0.1073,29
+"PEC","UpInWT","GO_BP","monoatomic ion transmembrane transport",0.007808,30
+"PEC","UpInWT","GO_BP","monoatomic ion transport",0.02148,33
+"PEC","UpInWT","GO_BP","transmembrane transport",0.004947,43
+"PEC","UpInWT","GO_CC","basal part of cell",0.1549,12
+"PEC","UpInWT","GO_CC","basement membrane",0.04059,9
+"PEC","UpInWT","GO_CC","caveola",0.1549,7
+"PEC","UpInWT","GO_CC","cell surface",0.0121,25
+"PEC","UpInWT","GO_CC","external encapsulating structure",0.001175,21
+"PEC","UpInWT","GO_CC","external side of plasma membrane",0.001175,14
+"PEC","UpInWT","GO_CC","extracellular matrix",0.0005595,21
+"PEC","UpInWT","GO_CC","extracellular region",1.273e-05,45
+"PEC","UpInWT","GO_CC","extracellular space",0.000136,34
+"PEC","UpInWT","GO_CC","membrane protein complex",0.1549,35
+"PEC","UpInWT","GO_CC","plasma membrane region",0.1549,33
+"PEC","UpInWT","GO_CC","postsynaptic membrane",0.03695,13
+"PEC","UpInWT","GO_CC","side of membrane",0.1549,18
+"PEC","UpInWT","GO_CC","sodium:potassium-exchanging ATPase complex",0.0507,3
+"PEC","UpInWT","GO_CC","solid phase of basement membrane",0.0309,5
+"PEC","UpInWT","GO_CC","synaptic cleft",0.03245,4
+"PEC","UpInWT","GO_CC","transmembrane transporter complex",0.002103,19
+"PEC","UpInWT","GO_CC","transporter complex",0.005165,19
+"PEC","UpInWT","GO_MF","G protein-coupled receptor activity",0.08292,6
+"PEC","UpInWT","GO_MF","active monoatomic ion transmembrane transporter activity",0.03472,9
+"PEC","UpInWT","GO_MF","active transmembrane transporter activity",0.04397,14
+"PEC","UpInWT","GO_MF","amino acid transmembrane transporter activity",0.1231,4
+"PEC","UpInWT","GO_MF","carboxylic acid transmembrane transporter activity",0.03472,7
+"PEC","UpInWT","GO_MF","electron transfer activity",0.08292,7
+"PEC","UpInWT","GO_MF","extracellular matrix structural constituent",0.007598,10
+"PEC","UpInWT","GO_MF","ligand-gated channel activity",0.1231,4
+"PEC","UpInWT","GO_MF","ligand-gated monoatomic ion channel activity",0.1231,4
+"PEC","UpInWT","GO_MF","metal ion transmembrane transporter activity",0.1231,9
+"PEC","UpInWT","GO_MF","modified amino acid binding",0.1067,7
+"PEC","UpInWT","GO_MF","monoatomic cation transmembrane transporter activity",0.003072,18
+"PEC","UpInWT","GO_MF","monoatomic ion transmembrane transporter activity",0.002884,20
+"PEC","UpInWT","GO_MF","oligopeptide binding",0.111,3
+"PEC","UpInWT","GO_MF","oxidoreduction-driven active transmembrane transporter activity",0.01322,7
+"PEC","UpInWT","GO_MF","primary active transmembrane transporter activity",0.03505,10
+"PEC","UpInWT","GO_MF","proton transmembrane transporter activity",0.04397,9
+"PEC","UpInWT","GO_MF","signaling receptor regulator activity",0.1231,12
+"PEC","UpInWT","GO_MF","transmembrane transporter activity",0.004592,24
+"PEC","UpInWT","GO_MF","transporter activity",0.003072,28
+"PEC","UpInWT","Hallmark","Hallmark Epithelial Mesenchymal Transition",0.09365,11
+"PEC","UpInWT","KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)",0.06815,11
+"PEC","UpInWT","KEGG","ECM-receptor interaction - Mus musculus (house mouse)",0.004116,9
+"PEC","UpInWT","KEGG","Focal adhesion - Mus musculus (house mouse)",0.06815,13
+"PEC","UpInWT","KEGG","Integrin signaling - Mus musculus (house mouse)",0.009669,12
+"PEC","UpInWT","KEGG","PI3K-Akt signaling pathway - Mus musculus (house mouse)",0.03818,16
+"PEC","UpInWT","KEGG","Protein digestion and absorption - Mus musculus (house mouse)",0.1787,5
+"PEC","UpInWT","MSigDB_C2_Curated","Benporath EED Targets",0.003975,24
+"PEC","UpInWT","MSigDB_C2_Curated","Benporath ES with H3k27me3",0.002893,22
+"PEC","UpInWT","MSigDB_C2_Curated","Benporath Prc2 Targets",0.004413,14
+"PEC","UpInWT","MSigDB_C2_Curated","Boquest Stem Cell UP",0.002893,16
+"PEC","UpInWT","MSigDB_C2_Curated","Kegg ECM Receptor Interaction",0.002893,9
+"PEC","UpInWT","MSigDB_C2_Curated","LEE Liver Cancer Dena UP",0.002893,9
+"PEC","UpInWT","MSigDB_C2_Curated","LIM Mammary Stem Cell UP",0.008095,22
+"PEC","UpInWT","MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN",0.0003261,40
+"PEC","UpInWT","MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3",0.001374,29
+"PEC","UpInWT","MSigDB_C2_Curated","Naba Basement Membranes",0.008095,7
+"PEC","UpInWT","MSigDB_C2_Curated","Naba Core Matrisome",1.22e-05,17
+"PEC","UpInWT","MSigDB_C2_Curated","Naba ECM Glycoproteins",4.794e-05,14
+"PEC","UpInWT","MSigDB_C2_Curated","Naba Matrisome",1.22e-05,28
+"PEC","UpInWT","MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN",0.003941,18
+"PEC","UpInWT","MSigDB_C2_Curated","PID Integrin1 Pathway",0.004413,9
+"PEC","UpInWT","MSigDB_C2_Curated","Reactome Integrin Cell Surface Interactions",0.00734,8
+"PEC","UpInWT","MSigDB_C2_Curated","Reactome Laminin Interactions",0.001781,8
+"PEC","UpInWT","MSigDB_C2_Curated","Schaeffer Prostate Development 48hr UP",0.004413,20
+"PEC","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Basal UP",0.001781,25
+"PEC","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",0.001374,21
+"PEC","UpInWT","Reactome","Reactome Integrin Cell Surface Interactions",0.001364,8
+"PEC","UpInWT","WikiPathways","WP Electron Transport Chain",0.04693,10
+"PEC","UpInWT","WikiPathways","WP Focal Adhesion",0.04693,12
+"PEC","UpInWT","WikiPathways","WP Focal Adhesion Pi3kaktmtor Signaling Pathway",0.04387,15
+"PEC","UpInWT","WikiPathways","WP Metapathway Biotransformation",0.1558,5
+"PEC","UpInWT","WikiPathways","WP Selenium Micronutrient Network",0.1558,3
+"PT","UpInTg","GO_BP","acyl-CoA metabolic process",1.429e-07,22
+"PT","UpInTg","GO_BP","alpha-amino acid metabolic process",2.736e-06,26
+"PT","UpInTg","GO_BP","amino acid metabolic process",3.639e-06,30
+"PT","UpInTg","GO_BP","carboxylic acid biosynthetic process",9.466e-07,34
+"PT","UpInTg","GO_BP","carboxylic acid catabolic process",4.225e-09,34
+"PT","UpInTg","GO_BP","carboxylic acid transmembrane transport",8.151e-06,21
+"PT","UpInTg","GO_BP","carboxylic acid transport",8.659e-07,33
+"PT","UpInTg","GO_BP","fatty acid metabolic process",7.448e-10,48
+"PT","UpInTg","GO_BP","import across plasma membrane",1.367e-08,33
+"PT","UpInTg","GO_BP","lipid catabolic process",1.038e-05,31
+"PT","UpInTg","GO_BP","monocarboxylic acid metabolic process",4.632e-17,74
+"PT","UpInTg","GO_BP","organic acid biosynthetic process",1.374e-06,34
+"PT","UpInTg","GO_BP","organic acid catabolic process",4.225e-09,34
+"PT","UpInTg","GO_BP","organic acid transport",8.982e-07,33
+"PT","UpInTg","GO_BP","organic anion transport",3.049e-09,43
+"PT","UpInTg","GO_BP","proteinogenic amino acid metabolic process",8.151e-06,21
+"PT","UpInTg","GO_BP","purine-containing compound metabolic process",3.664e-09,57
+"PT","UpInTg","GO_BP","small molecule biosynthetic process",3.049e-09,56
+"PT","UpInTg","GO_BP","small molecule catabolic process",4.92e-10,44
+"PT","UpInTg","GO_BP","sulfur compound metabolic process",3.049e-09,38
+"PT","UpInTg","GO_CC","apical part of cell",3.308e-06,48
+"PT","UpInTg","GO_CC","apical plasma membrane",8.36e-08,45
+"PT","UpInTg","GO_CC","basal part of cell",0.04588,23
+"PT","UpInTg","GO_CC","basal plasma membrane",0.02618,23
+"PT","UpInTg","GO_CC","basolateral plasma membrane",0.01642,22
+"PT","UpInTg","GO_CC","brush border",0.00107,18
+"PT","UpInTg","GO_CC","brush border membrane",2.634e-05,15
+"PT","UpInTg","GO_CC","cell projection membrane",0.007666,26
+"PT","UpInTg","GO_CC","cluster of actin-based cell projections",0.03177,18
+"PT","UpInTg","GO_CC","lysosome",0.09532,34
+"PT","UpInTg","GO_CC","lytic vacuole",0.09532,34
+"PT","UpInTg","GO_CC","microbody",0.001429,18
+"PT","UpInTg","GO_CC","microbody membrane",0.09445,8
+"PT","UpInTg","GO_CC","mitochondrial inner membrane",0.07318,37
+"PT","UpInTg","GO_CC","peroxisomal matrix",0.1277,6
+"PT","UpInTg","GO_CC","peroxisomal membrane",0.09445,8
+"PT","UpInTg","GO_CC","peroxisome",0.001429,18
+"PT","UpInTg","GO_CC","respiratory chain complex",0.001429,14
+"PT","UpInTg","GO_CC","transmembrane transporter complex",3.308e-06,33
+"PT","UpInTg","GO_CC","transporter complex",1.019e-06,36
+"PT","UpInTg","GO_MF","L-amino acid transmembrane transporter activity",8.203e-06,12
+"PT","UpInTg","GO_MF","active transmembrane transporter activity",4e-14,51
+"PT","UpInTg","GO_MF","amino acid transmembrane transporter activity",1.304e-06,15
+"PT","UpInTg","GO_MF","carboxylic acid transmembrane transporter activity",2.143e-08,24
+"PT","UpInTg","GO_MF","metal ion transmembrane transporter activity",0.0001156,26
+"PT","UpInTg","GO_MF","monoatomic anion transmembrane transporter activity",9.072e-05,15
+"PT","UpInTg","GO_MF","monoatomic cation transmembrane transporter activity",2.143e-08,41
+"PT","UpInTg","GO_MF","monoatomic ion transmembrane transporter activity",1.071e-10,50
+"PT","UpInTg","GO_MF","monocarboxylic acid transmembrane transporter activity",0.001414,10
+"PT","UpInTg","GO_MF","monooxygenase activity",0.0001432,13
+"PT","UpInTg","GO_MF","neutral L-amino acid transmembrane transporter activity",0.0001612,9
+"PT","UpInTg","GO_MF","oxidoreductase activity",1.003e-08,57
+"PT","UpInTg","GO_MF","proton transmembrane transporter activity",0.0001049,17
+"PT","UpInTg","GO_MF","secondary active transmembrane transporter activity",1.425e-11,37
+"PT","UpInTg","GO_MF","sodium ion transmembrane transporter activity",7.805e-06,17
+"PT","UpInTg","GO_MF","solute:monoatomic cation symporter activity",1.516e-07,18
+"PT","UpInTg","GO_MF","solute:sodium symporter activity",1.318e-06,14
+"PT","UpInTg","GO_MF","sulfur compound transmembrane transporter activity",0.0005276,11
+"PT","UpInTg","GO_MF","symporter activity",2.862e-09,23
+"PT","UpInTg","GO_MF","urate transmembrane transporter activity",0.001559,5
+"PT","UpInTg","Hallmark","Hallmark Adipogenesis",0.1888,17
+"PT","UpInTg","Hallmark","Hallmark Fatty Acid Metabolism",0.004478,18
+"PT","UpInTg","Hallmark","Hallmark Kras Signaling DN",0.1888,9
+"PT","UpInTg","Hallmark","Hallmark Peroxisome",0.09085,11
+"PT","UpInTg","Hallmark","Hallmark Xenobiotic Metabolism",0.0003495,21
+"PT","UpInTg","KEGG","Arginine and proline metabolism - Mus musculus (house mouse)",0.05881,7
+"PT","UpInTg","KEGG","Butanoate metabolism - Mus musculus (house mouse)",0.0318,6
+"PT","UpInTg","KEGG","Chemical carcinogenesis - reactive oxygen species - Mus musculus (house mouse)",0.0318,21
+"PT","UpInTg","KEGG","Diabetic cardiomyopathy - Mus musculus (house mouse)",0.0318,19
+"PT","UpInTg","KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)",0.0318,10
+"PT","UpInTg","KEGG","Fatty acid metabolism - Mus musculus (house mouse)",0.1525,8
+"PT","UpInTg","KEGG","Glycine, serine and threonine metabolism - Mus musculus (house mouse)",0.1155,6
+"PT","UpInTg","KEGG","Glycosphingolipid biosynthesis - globo and isoglobo series - Mus musculus (house mouse)",0.04084,4
+"PT","UpInTg","KEGG","Glyoxylate and dicarboxylate metabolism - Mus musculus (house mouse)",0.1155,6
+"PT","UpInTg","KEGG","Mineral absorption - Mus musculus (house mouse)",0.0318,8
+"PT","UpInTg","KEGG","Other glycan degradation - Mus musculus (house mouse)",0.02518,5
+"PT","UpInTg","KEGG","Oxidative phosphorylation - Mus musculus (house mouse)",0.009002,17
+"PT","UpInTg","KEGG","PPAR signaling pathway - Mus musculus (house mouse)",0.01112,11
+"PT","UpInTg","KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)",0.0318,6
+"PT","UpInTg","KEGG","Peroxisome - Mus musculus (house mouse)",0.0009245,16
+"PT","UpInTg","KEGG","Propanoate metabolism - Mus musculus (house mouse)",0.109,6
+"PT","UpInTg","KEGG","Protein digestion and absorption - Mus musculus (house mouse)",2.233e-05,14
+"PT","UpInTg","KEGG","Proximal tubule bicarbonate reclamation - Mus musculus (house mouse)",0.1891,4
+"PT","UpInTg","KEGG","Tryptophan metabolism - Mus musculus (house mouse)",0.01112,8
+"PT","UpInTg","KEGG","beta-Alanine metabolism - Mus musculus (house mouse)",0.009002,7
+"PT","UpInTg","MSigDB_C2_Curated","Cairo Hepatoblastoma DN",6.097e-08,30
+"PT","UpInTg","MSigDB_C2_Curated","Chiang Liver Cancer Subclass Proliferation DN",1.43e-07,22
+"PT","UpInTg","MSigDB_C2_Curated","Desert Periportal Hepatocellular Carcinoma Subclass UP",7.764e-08,21
+"PT","UpInTg","MSigDB_C2_Curated","Hoshida Liver Cancer Subclass S3",1.594e-06,29
+"PT","UpInTg","MSigDB_C2_Curated","Hsiao Liver Specific Genes",1.065e-08,28
+"PT","UpInTg","MSigDB_C2_Curated","LEE Liver Cancer Dena DN",1.065e-08,16
+"PT","UpInTg","MSigDB_C2_Curated","LEE Liver Cancer Survival UP",2.529e-06,22
+"PT","UpInTg","MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN",5.569e-18,51
+"PT","UpInTg","MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets DN",6.097e-08,23
+"PT","UpInTg","MSigDB_C2_Curated","Piontek Pkd1 Targets UP",2.246e-08,15
+"PT","UpInTg","MSigDB_C2_Curated","Reactome Biological Oxidations",8.652e-11,28
+"PT","UpInTg","MSigDB_C2_Curated","Reactome Phase II Conjugation of Compounds",5.734e-06,15
+"PT","UpInTg","MSigDB_C2_Curated","Reactome SLC Mediated Transmembrane Transport",6.072e-10,31
+"PT","UpInTg","MSigDB_C2_Curated","Reactome SLC Mediated Transport of Amino Acids",4.14e-06,10
+"PT","UpInTg","MSigDB_C2_Curated","Reactome Transport of Small Molecules",4.14e-06,49
+"PT","UpInTg","MSigDB_C2_Curated","Reactome Triglyceride Biosynthesis",1.149e-05,7
+"PT","UpInTg","MSigDB_C2_Curated","Sansom APC Targets DN",9.056e-07,31
+"PT","UpInTg","MSigDB_C2_Curated","Sheth Liver Cancer VS Txnip Loss Pam4",6.178e-06,30
+"PT","UpInTg","MSigDB_C2_Curated","WOO Liver Cancer Recurrence DN",2.63e-07,17
+"PT","UpInTg","MSigDB_C2_Curated","WP Proximal Tubule Transport",3.736e-10,19
+"PT","UpInTg","Reactome","Reactome Aerobic Respiration and Respiratory Electron Transport",0.02432,23
+"PT","UpInTg","Reactome","Reactome Aflatoxin Activation and Detoxification",0.02749,4
+"PT","UpInTg","Reactome","Reactome Aspirin Adme",0.02025,6
+"PT","UpInTg","Reactome","Reactome Biological Oxidations",1.811e-09,28
+"PT","UpInTg","Reactome","Reactome Drug Adme",0.0004562,13
+"PT","UpInTg","Reactome","Reactome Fatty Acid Metabolism",5.393e-05,22
+"PT","UpInTg","Reactome","Reactome Glutathione Conjugation",0.06222,6
+"PT","UpInTg","Reactome","Reactome Metabolism of Amino Acids and Derivatives",5.393e-05,26
+"PT","UpInTg","Reactome","Reactome Metabolism of Lipids",9.012e-08,55
+"PT","UpInTg","Reactome","Reactome Phase I Functionalization of Compounds",0.01666,10
+"PT","UpInTg","Reactome","Reactome Phase II Conjugation of Compounds",5.393e-05,15
+"PT","UpInTg","Reactome","Reactome Phenylalanine and Tyrosine Metabolism",0.04472,4
+"PT","UpInTg","Reactome","Reactome Respiratory Electron Transport",0.04995,16
+"PT","UpInTg","Reactome","Reactome SLC Mediated Transmembrane Transport",2.46e-07,28
+"PT","UpInTg","Reactome","Reactome SLC Mediated Transport of Amino Acids",5.393e-05,9
+"PT","UpInTg","Reactome","Reactome SLC Mediated Transport of Inorganic Anions",0.002616,8
+"PT","UpInTg","Reactome","Reactome Synthesis of Leukotrienes LT and Eoxins EX",0.06222,4
+"PT","UpInTg","Reactome","Reactome Transport of Small Molecules",0.0003106,45
+"PT","UpInTg","Reactome","Reactome Triglyceride Biosynthesis",0.0001688,6
+"PT","UpInTg","Reactome","Reactome Triglyceride Metabolism",0.0002541,7
+"PT","UpInTg","WikiPathways","WP Eicosanoid Metabolism via Cytochrome P450 Monooxygenases",0.02986,3
+"PT","UpInTg","WikiPathways","WP Eicosanoid Metabolism via Lipoxygenases LOX",0.006513,6
+"PT","UpInTg","WikiPathways","WP Electron Transport Chain",0.002361,14
+"PT","UpInTg","WikiPathways","WP Glutathione Metabolism",0.1751,4
+"PT","UpInTg","WikiPathways","WP Metapathway Biotransformation",0.01193,12
+"PT","UpInTg","WikiPathways","WP Methylation",0.05105,3
+"PT","UpInTg","WikiPathways","WP Nuclear Receptors in Lipid Metabolism and Toxicity",0.002361,7
+"PT","UpInTg","WikiPathways","WP Omega3 Omega6 Fatty Acid Synthesis",0.0797,4
+"PT","UpInTg","WikiPathways","WP Oxidation by Cytochrome P450",0.1751,4
+"PT","UpInTg","WikiPathways","WP Oxidative Phosphorylation",0.02239,8
+"PT","UpInTg","WikiPathways","WP Ppar Signaling Pathway",0.002638,11
+"PT","UpInTg","WikiPathways","WP Triacylglyceride Synthesis",0.01193,6
+"PT","UpInTg","WikiPathways","WP Tryptophan Metabolism",0.0797,6
+"PT","UpInWT","GO_BP","G protein-coupled receptor signaling pathway",0.009561,28
+"PT","UpInWT","GO_BP","adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway",0.006394,8
+"PT","UpInWT","GO_BP","adenylate cyclase-modulating G protein-coupled receptor signaling pathway",0.006092,14
+"PT","UpInWT","GO_BP","angiogenesis",0.0112,32
+"PT","UpInWT","GO_BP","antibacterial humoral response",0.000143,9
+"PT","UpInWT","GO_BP","antimicrobial humoral response",0.0004019,11
+"PT","UpInWT","GO_BP","blood vessel morphogenesis",0.0007977,40
+"PT","UpInWT","GO_BP","cell-substrate adhesion",0.006394,26
+"PT","UpInWT","GO_BP","cellular response to growth factor stimulus",0.006394,39
+"PT","UpInWT","GO_BP","defense response to Gram-positive bacterium",0.01875,8
+"PT","UpInWT","GO_BP","defense response to bacterium",0.006394,17
+"PT","UpInWT","GO_BP","external encapsulating structure organization",2.775e-05,26
+"PT","UpInWT","GO_BP","extracellular matrix organization",2.775e-05,26
+"PT","UpInWT","GO_BP","extracellular structure organization",2.775e-05,26
+"PT","UpInWT","GO_BP","fibrinolysis",0.01875,5
+"PT","UpInWT","GO_BP","humoral immune response",0.000143,15
+"PT","UpInWT","GO_BP","regulation of extracellular matrix disassembly",0.006394,6
+"PT","UpInWT","GO_BP","response to bacterium",0.003759,35
+"PT","UpInWT","GO_BP","response to wounding",0.006224,32
+"PT","UpInWT","GO_BP","tissue morphogenesis",0.00128,40
+"PT","UpInWT","GO_CC","GABA-ergic synapse",0.06617,10
+"PT","UpInWT","GO_CC","basal part of cell",0.06156,21
+"PT","UpInWT","GO_CC","basement membrane",3.372e-05,15
+"PT","UpInWT","GO_CC","cell surface",1.89e-06,45
+"PT","UpInWT","GO_CC","cell-cell junction",0.05884,29
+"PT","UpInWT","GO_CC","chicken-wire-like collagen network",0.06156,3
+"PT","UpInWT","GO_CC","collagen type IV trimer",0.06156,3
+"PT","UpInWT","GO_CC","collagenous component of basement membrane",0.06156,3
+"PT","UpInWT","GO_CC","complex of network-forming collagens",0.06156,3
+"PT","UpInWT","GO_CC","cytosolic ribosome",0.06156,12
+"PT","UpInWT","GO_CC","external encapsulating structure",1.401e-07,32
+"PT","UpInWT","GO_CC","external side of plasma membrane",0.06617,15
+"PT","UpInWT","GO_CC","extracellular matrix",4.736e-08,32
+"PT","UpInWT","GO_CC","network-forming collagen trimer",0.06156,3
+"PT","UpInWT","GO_CC","plasma membrane protein complex",0.06156,22
+"PT","UpInWT","GO_CC","postsynaptic membrane",0.01434,19
+"PT","UpInWT","GO_CC","radial spoke",0.06156,3
+"PT","UpInWT","GO_CC","side of membrane",0.01575,30
+"PT","UpInWT","GO_CC","solid phase of basement membrane",0.06156,5
+"PT","UpInWT","GO_CC","synaptic membrane",0.06617,22
+"PT","UpInWT","GO_MF","G protein-coupled receptor activity",0.001176,13
+"PT","UpInWT","GO_MF","calcium ion binding",0.009193,27
+"PT","UpInWT","GO_MF","cell adhesion molecule binding",0.0002225,23
+"PT","UpInWT","GO_MF","chemokine receptor binding",0.01233,6
+"PT","UpInWT","GO_MF","cytokine activity",0.025,9
+"PT","UpInWT","GO_MF","cytokine binding",0.009193,10
+"PT","UpInWT","GO_MF","extracellular matrix binding",0.0002807,10
+"PT","UpInWT","GO_MF","extracellular matrix structural constituent",4.18e-05,14
+"PT","UpInWT","GO_MF","growth factor activity",0.005338,10
+"PT","UpInWT","GO_MF","integrin binding",0.005186,13
+"PT","UpInWT","GO_MF","laminin binding",0.0001795,8
+"PT","UpInWT","GO_MF","molecular transducer activity",3.156e-06,38
+"PT","UpInWT","GO_MF","peptidase inhibitor activity",0.0108,10
+"PT","UpInWT","GO_MF","receptor ligand activity",2.283e-05,24
+"PT","UpInWT","GO_MF","signaling receptor activator activity",4.18e-05,24
+"PT","UpInWT","GO_MF","signaling receptor activity",3.156e-06,38
+"PT","UpInWT","GO_MF","signaling receptor regulator activity",1.562e-06,29
+"PT","UpInWT","GO_MF","structural molecule activity",0.0002225,37
+"PT","UpInWT","GO_MF","transmembrane signaling receptor activity",8.296e-05,26
+"PT","UpInWT","GO_MF","voltage-gated monoatomic cation channel activity",0.02517,7
+"PT","UpInWT","Hallmark","Hallmark Coagulation",0.0579,10
+"PT","UpInWT","Hallmark","Hallmark Epithelial Mesenchymal Transition",0.00905,16
+"PT","UpInWT","Hallmark","Hallmark Hedgehog Signaling",0.1852,4
+"PT","UpInWT","Hallmark","Hallmark Inflammatory Response",0.0579,11
+"PT","UpInWT","Hallmark","Hallmark Tnfa Signaling via Nfkb",0.1852,13
+"PT","UpInWT","KEGG","AGE-RAGE signaling pathway in diabetic complications - Mus musculus (house mouse)",0.1503,9
+"PT","UpInWT","KEGG","Complement and coagulation cascades - Mus musculus (house mouse)",0.01636,8
+"PT","UpInWT","KEGG","Cornified envelope formation - Mus musculus (house mouse)",0.08077,10
+"PT","UpInWT","KEGG","Coronavirus disease - Mus musculus (house mouse)",0.01809,17
+"PT","UpInWT","KEGG","Cytokine-cytokine receptor interaction - Mus musculus (house mouse)",0.1316,9
+"PT","UpInWT","KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)",0.1503,12
+"PT","UpInWT","KEGG","ECM-receptor interaction - Mus musculus (house mouse)",0.08077,8
+"PT","UpInWT","KEGG","Legionellosis - Mus musculus (house mouse)",0.1503,6
+"PT","UpInWT","KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)",0.08077,8
+"PT","UpInWT","KEGG","Viral protein interaction with cytokine and cytokine receptor - Mus musculus (house mouse)",0.1989,4
+"PT","UpInWT","MSigDB_C2_Curated","Biocarta Plateletapp Pathway",0.0002647,6
+"PT","UpInWT","MSigDB_C2_Curated","Boquest Stem Cell UP",3.923e-05,22
+"PT","UpInWT","MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal UP",0.0001678,44
+"PT","UpInWT","MSigDB_C2_Curated","Delys Thyroid Cancer UP",7.672e-07,35
+"PT","UpInWT","MSigDB_C2_Curated","Gozgit Esr1 Targets DN",3.006e-05,46
+"PT","UpInWT","MSigDB_C2_Curated","LIM Mammary Stem Cell UP",9.48e-10,44
+"PT","UpInWT","MSigDB_C2_Curated","LIU Prostate Cancer DN",7.95e-06,37
+"PT","UpInWT","MSigDB_C2_Curated","Naba Core Matrisome",7.95e-06,19
+"PT","UpInWT","MSigDB_C2_Curated","Naba ECM Glycoproteins",0.0004525,14
+"PT","UpInWT","MSigDB_C2_Curated","Naba Matrisome",1.312e-08,42
+"PT","UpInWT","MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN",5.703e-05,32
+"PT","UpInWT","MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP",0.0003174,20
+"PT","UpInWT","MSigDB_C2_Curated","Reactome Extracellular Matrix Organization",2.573e-05,24
+"PT","UpInWT","MSigDB_C2_Curated","Reactome Nervous System Development",0.0004597,37
+"PT","UpInWT","MSigDB_C2_Curated","Rodwell Aging Kidney NO Blood UP",3.332e-05,22
+"PT","UpInWT","MSigDB_C2_Curated","Rodwell Aging Kidney UP",6.218e-05,32
+"PT","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Basal UP",2.96e-06,41
+"PT","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",1.39e-08,37
+"PT","UpInWT","MSigDB_C2_Curated","Sweet Lung Cancer Kras DN",2.534e-05,33
+"PT","UpInWT","MSigDB_C2_Curated","Winzen Degraded via Khsrp",9.25e-05,14
+"PT","UpInWT","Reactome","Reactome Assembly of Collagen Fibrils and Other Multimeric Structures",0.01147,6
+"PT","UpInWT","Reactome","Reactome Class A 1 Rhodopsin Like Receptors",0.07693,7
+"PT","UpInWT","Reactome","Reactome Collagen Biosynthesis and Modifying Enzymes",0.1554,5
+"PT","UpInWT","Reactome","Reactome Collagen Degradation",0.02926,5
+"PT","UpInWT","Reactome","Reactome Collagen Formation",0.02926,7
+"PT","UpInWT","Reactome","Reactome Crosslinking of Collagen Fibrils",0.008097,5
+"PT","UpInWT","Reactome","Reactome Developmental Biology",0.04213,21
+"PT","UpInWT","Reactome","Reactome Eukaryotic Translation Initiation",0.1478,11
+"PT","UpInWT","Reactome","Reactome Extracellular Matrix Organization",2.069e-05,20
+"PT","UpInWT","Reactome","Reactome G Alpha I Signalling Events",0.04778,10
+"PT","UpInWT","Reactome","Reactome Gpcr Ligand Binding",0.02926,10
+"PT","UpInWT","Reactome","Reactome Integrin Cell Surface Interactions",0.02383,8
+"PT","UpInWT","Reactome","Reactome NON Integrin Membrane ECM Interactions",0.02926,7
+"PT","UpInWT","Reactome","Reactome Nonsense Mediated Decay NMD",0.04213,12
+"PT","UpInWT","Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC",0.03252,11
+"PT","UpInWT","Reactome","Reactome Peptide Ligand Binding Receptors",0.1053,5
+"PT","UpInWT","Reactome","Reactome Potassium Channels",0.04213,6
+"PT","UpInWT","Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps",0.03081,10
+"PT","UpInWT","Reactome","Reactome Rnd1 Gtpase Cycle",0.1152,6
+"PT","UpInWT","Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna",0.09813,10
+"PT","UpInWT","WikiPathways","WP Complement and Coagulation Cascades",0.007788,8
+"PT","UpInWT","WikiPathways","WP Comprehensive Il17a Signaling",0.1457,11
+"PT","UpInWT","WikiPathways","WP Cytoplasmic Ribosomal Proteins",0.1172,11
+"PT","UpInWT","WikiPathways","WP Lung Fibrosis",0.1679,6
+"Podo","UpInTg","GO_MF","structural constituent of cytoskeleton",0.1855,6
+"Podo","UpInTg","Hallmark","Hallmark Epithelial Mesenchymal Transition",0.0006143,13
+"Podo","UpInTg","MSigDB_C2_Curated","Charafe Breast Cancer Luminal VS Mesenchymal DN",0.0105,19
+"Podo","UpInTg","MSigDB_C2_Curated","Chicas RB1 Targets Confluent",0.02102,17
+"Podo","UpInTg","MSigDB_C2_Curated","Ebauer Myogenic Targets of Pax3 Foxo1 Fusion",0.02378,5
+"Podo","UpInTg","MSigDB_C2_Curated","Foroutan Prodrank Tgfb EMT UP",0.03902,10
+"Podo","UpInTg","MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes",4.723e-05,19
+"Podo","UpInTg","MSigDB_C2_Curated","Izadpanah Stem Cell Adipose VS Bone DN",0.01172,8
+"Podo","UpInTg","MSigDB_C2_Curated","LIM Mammary Stem Cell UP",0.02378,14
+"Podo","UpInTg","MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN",0.0002676,28
+"Podo","UpInTg","MSigDB_C2_Curated","LIU Prostate Cancer DN",0.01124,17
+"Podo","UpInTg","MSigDB_C2_Curated","Naba Matrisome",0.02378,14
+"Podo","UpInTg","MSigDB_C2_Curated","Oishi Cholangioma Stem Cell Like DN",0.02279,10
+"Podo","UpInTg","MSigDB_C2_Curated","Onder Cdh1 Signaling via Ctnnb1",0.02378,6
+"Podo","UpInTg","MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP",0.002872,13
+"Podo","UpInTg","MSigDB_C2_Curated","Pasini Suz12 Targets DN",0.009052,19
+"Podo","UpInTg","MSigDB_C2_Curated","Petretto Cardiac Hypertrophy",0.02378,6
+"Podo","UpInTg","MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP",0.005677,12
+"Podo","UpInTg","MSigDB_C2_Curated","Sasai Resistance to Neoplastic Transfromation",0.01267,7
+"Podo","UpInTg","MSigDB_C2_Curated","Smirnov Response to IR 2HR DN",0.02378,5
+"Podo","UpInTg","MSigDB_C2_Curated","Wong Adult Tissue Stem Module",0.0004592,27
+"Podo","UpInTg","MSigDB_C2_Curated","Zwang Class 2 Transiently Induced by EGF",0.01562,6
+"Podo","UpInTg","WikiPathways","WP Myometrial Relaxation and Contraction Pathways",0.1761,6
+"Podo","UpInTg","WikiPathways","WP Striated Muscle Contraction",0.01709,4
+"Podo","UpInWT","MSigDB_C2_Curated","Martin Viral Gpcr Signaling DN",0.121,5
+"Podo","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Basal DN",0.121,17
+"Stromal","UpInTg","GO_BP","alcohol metabolic process",0.0006087,26
+"Stromal","UpInTg","GO_BP","aldehyde metabolic process",0.00238,12
+"Stromal","UpInTg","GO_BP","angiogenesis",0.0008638,37
+"Stromal","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen",0.003312,6
+"Stromal","UpInTg","GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I",0.003312,6
+"Stromal","UpInTg","GO_BP","cellular response to interferon-beta",0.0001985,11
+"Stromal","UpInTg","GO_BP","chemotaxis",0.0006087,28
+"Stromal","UpInTg","GO_BP","defense response to bacterium",0.0001985,20
+"Stromal","UpInTg","GO_BP","external encapsulating structure organization",0.0004062,26
+"Stromal","UpInTg","GO_BP","extracellular matrix organization",0.0004062,26
+"Stromal","UpInTg","GO_BP","extracellular structure organization",0.0004062,26
+"Stromal","UpInTg","GO_BP","lipid localization",0.002671,28
+"Stromal","UpInTg","GO_BP","lipid transport",0.002671,27
+"Stromal","UpInTg","GO_BP","monocarboxylic acid metabolic process",0.0001243,43
+"Stromal","UpInTg","GO_BP","olefinic compound metabolic process",0.0004062,15
+"Stromal","UpInTg","GO_BP","primary alcohol metabolic process",0.00278,11
+"Stromal","UpInTg","GO_BP","response to bacterium",2.021e-07,46
+"Stromal","UpInTg","GO_BP","response to interferon-beta",3.936e-05,13
+"Stromal","UpInTg","GO_BP","taxis",0.0006087,28
+"Stromal","UpInTg","GO_BP","tissue remodeling",0.0002904,21
+"Stromal","UpInTg","GO_CC","Golgi medial cisterna",0.02681,5
+"Stromal","UpInTg","GO_CC","MHC class I peptide loading complex",1.294e-05,7
+"Stromal","UpInTg","GO_CC","MHC class I protein complex",0.002192,5
+"Stromal","UpInTg","GO_CC","MHC class Ib protein complex",0.0006048,5
+"Stromal","UpInTg","GO_CC","MHC protein complex",0.00979,5
+"Stromal","UpInTg","GO_CC","apical part of cell",0.01242,32
+"Stromal","UpInTg","GO_CC","apical plasma membrane",0.02385,26
+"Stromal","UpInTg","GO_CC","basement membrane",0.002368,13
+"Stromal","UpInTg","GO_CC","endocytic vesicle membrane",0.007797,10
+"Stromal","UpInTg","GO_CC","external encapsulating structure",2.176e-13,45
+"Stromal","UpInTg","GO_CC","external side of plasma membrane",3.237e-06,26
+"Stromal","UpInTg","GO_CC","extracellular matrix",2.176e-13,44
+"Stromal","UpInTg","GO_CC","interstitial matrix",0.002368,11
+"Stromal","UpInTg","GO_CC","phagocytic vesicle membrane",0.01468,8
+"Stromal","UpInTg","GO_CC","plasma membrane protein complex",0.005425,27
+"Stromal","UpInTg","GO_CC","receptor complex",0.007741,21
+"Stromal","UpInTg","GO_CC","side of membrane",4.793e-06,40
+"Stromal","UpInTg","GO_CC","solid phase of interstitial matrix",0.00346,9
+"Stromal","UpInTg","GO_CC","symbiont-containing vacuole",0.002477,4
+"Stromal","UpInTg","GO_CC","symbiont-containing vacuole membrane",0.002477,4
+"Stromal","UpInTg","GO_MF","MHC class I protein binding",0.00108,6
+"Stromal","UpInTg","GO_MF","MHC protein binding",0.002912,6
+"Stromal","UpInTg","GO_MF","TAP binding",0.001737,5
+"Stromal","UpInTg","GO_MF","TAP complex binding",0.0003177,5
+"Stromal","UpInTg","GO_MF","TAP1 binding",0.001737,5
+"Stromal","UpInTg","GO_MF","TAP2 binding",0.001737,5
+"Stromal","UpInTg","GO_MF","calcium ion binding",3.746e-05,36
+"Stromal","UpInTg","GO_MF","calcium-dependent protein binding",0.001737,10
+"Stromal","UpInTg","GO_MF","extracellular matrix structural constituent",0.00108,14
+"Stromal","UpInTg","GO_MF","iron ion binding",0.0003177,15
+"Stromal","UpInTg","GO_MF","lipase inhibitor activity",0.002548,4
+"Stromal","UpInTg","GO_MF","molecular transducer activity",0.0001084,39
+"Stromal","UpInTg","GO_MF","monooxygenase activity",3.746e-05,13
+"Stromal","UpInTg","GO_MF","natural killer cell lectin-like receptor binding",0.001737,5
+"Stromal","UpInTg","GO_MF","pattern recognition receptor activity",0.002326,6
+"Stromal","UpInTg","GO_MF","receptor ligand activity",0.003104,21
+"Stromal","UpInTg","GO_MF","signaling receptor activator activity",0.002326,22
+"Stromal","UpInTg","GO_MF","signaling receptor activity",0.0001084,39
+"Stromal","UpInTg","GO_MF","signaling receptor regulator activity",0.0002758,26
+"Stromal","UpInTg","GO_MF","transmembrane signaling receptor activity",0.003104,26
+"Stromal","UpInTg","Hallmark","Hallmark Allograft Rejection",0.01445,12
+"Stromal","UpInTg","Hallmark","Hallmark Bile Acid Metabolism",0.1595,9
+"Stromal","UpInTg","Hallmark","Hallmark Coagulation",0.0006953,14
+"Stromal","UpInTg","Hallmark","Hallmark Complement",0.006268,17
+"Stromal","UpInTg","Hallmark","Hallmark Epithelial Mesenchymal Transition",5.322e-07,28
+"Stromal","UpInTg","Hallmark","Hallmark Hypoxia",0.09659,16
+"Stromal","UpInTg","Hallmark","Hallmark Interferon Alpha Response",2.83e-07,20
+"Stromal","UpInTg","Hallmark","Hallmark Interferon Gamma Response",5.322e-07,26
+"Stromal","UpInTg","Hallmark","Hallmark Kras Signaling UP",0.005771,18
+"Stromal","UpInTg","Hallmark","Hallmark Xenobiotic Metabolism",0.01893,16
+"Stromal","UpInTg","KEGG","Allograft rejection - Mus musculus (house mouse)",0.1125,4
+"Stromal","UpInTg","KEGG","Antigen processing and presentation - Mus musculus (house mouse)",0.1125,8
+"Stromal","UpInTg","KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)",0.1125,4
+"Stromal","UpInTg","KEGG","Bile secretion - Mus musculus (house mouse)",0.1125,7
+"Stromal","UpInTg","KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)",0.1125,10
+"Stromal","UpInTg","KEGG","Cholesterol metabolism - Mus musculus (house mouse)",0.1125,6
+"Stromal","UpInTg","KEGG","Complement and coagulation cascades - Mus musculus (house mouse)",0.1125,6
+"Stromal","UpInTg","KEGG","Cornified envelope formation - Mus musculus (house mouse)",0.1125,10
+"Stromal","UpInTg","KEGG","Cytokine-cytokine receptor interaction - Mus musculus (house mouse)",0.1311,10
+"Stromal","UpInTg","KEGG","ECM-receptor interaction - Mus musculus (house mouse)",0.1295,8
+"Stromal","UpInTg","KEGG","Graft-versus-host disease - Mus musculus (house mouse)",0.1125,4
+"Stromal","UpInTg","KEGG","Herpes simplex virus 1 infection - Mus musculus (house mouse)",0.1125,14
+"Stromal","UpInTg","KEGG","Human immunodeficiency virus 1 infection - Mus musculus (house mouse)",0.1295,15
+"Stromal","UpInTg","KEGG","Malaria - Mus musculus (house mouse)",0.1295,5
+"Stromal","UpInTg","KEGG","Ovarian steroidogenesis - Mus musculus (house mouse)",0.1311,5
+"Stromal","UpInTg","KEGG","PPAR signaling pathway - Mus musculus (house mouse)",0.1311,7
+"Stromal","UpInTg","KEGG","Retinol metabolism - Mus musculus (house mouse)",0.1295,4
+"Stromal","UpInTg","KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)",0.1125,5
+"Stromal","UpInTg","KEGG","Type I diabetes mellitus - Mus musculus (house mouse)",0.1295,4
+"Stromal","UpInTg","KEGG","Viral myocarditis - Mus musculus (house mouse)",0.1125,7
+"Stromal","UpInTg","MSigDB_C2_Curated","Berenjeno Transformed by Rhoa DN",7.383e-09,43
+"Stromal","UpInTg","MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP",5.425e-09,25
+"Stromal","UpInTg","MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP",1.124e-10,44
+"Stromal","UpInTg","MSigDB_C2_Curated","Boquest Stem Cell UP",1.208e-14,39
+"Stromal","UpInTg","MSigDB_C2_Curated","Chicas RB1 Targets Confluent",2.543e-10,51
+"Stromal","UpInTg","MSigDB_C2_Curated","Colina Targets of 4ebp1 and 4ebp2",3.576e-10,40
+"Stromal","UpInTg","MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes",4.781e-12,36
+"Stromal","UpInTg","MSigDB_C2_Curated","Hecker Ifnb1 Targets",9.691e-09,15
+"Stromal","UpInTg","MSigDB_C2_Curated","Hsiao Liver Specific Genes",2.347e-10,25
+"Stromal","UpInTg","MSigDB_C2_Curated","Markey RB1 Acute LOF DN",1.135e-11,32
+"Stromal","UpInTg","MSigDB_C2_Curated","Naba Matrisome",6.54e-20,65
+"Stromal","UpInTg","MSigDB_C2_Curated","Naba Matrisome Associated",2.756e-13,44
+"Stromal","UpInTg","MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP",2.543e-10,30
+"Stromal","UpInTg","MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN",6.512e-09,44
+"Stromal","UpInTg","MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP",1.053e-10,39
+"Stromal","UpInTg","MSigDB_C2_Curated","Sweet Lung Cancer Kras DN",1.797e-09,41
+"Stromal","UpInTg","MSigDB_C2_Curated","Wallace Prostate Cancer Race UP",1.135e-11,30
+"Stromal","UpInTg","MSigDB_C2_Curated","Wieland UP by HBV Infection",2.398e-09,18
+"Stromal","UpInTg","MSigDB_C2_Curated","Wunder Inflammatory Response and Cholesterol UP",2.012e-08,14
+"Stromal","UpInTg","MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP",5.753e-11,25
+"Stromal","UpInTg","Reactome","Reactome Arachidonate Metabolism",0.0695,6
+"Stromal","UpInTg","Reactome","Reactome Aspirin Adme",0.0135,5
+"Stromal","UpInTg","Reactome","Reactome Biological Oxidations",0.002273,16
+"Stromal","UpInTg","Reactome","Reactome Collagen Biosynthesis and Modifying Enzymes",0.09447,7
+"Stromal","UpInTg","Reactome","Reactome Collagen Formation",0.06684,8
+"Stromal","UpInTg","Reactome","Reactome Common Pathway of Fibrin Clot Formation",0.0135,4
+"Stromal","UpInTg","Reactome","Reactome Drug Adme",0.009313,10
+"Stromal","UpInTg","Reactome","Reactome Extracellular Matrix Organization",0.00755,19
+"Stromal","UpInTg","Reactome","Reactome Formation of Fibrin Clot Clotting Cascade",0.0135,5
+"Stromal","UpInTg","Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell",0.00149,8
+"Stromal","UpInTg","Reactome","Reactome Intrinsic Pathway of Fibrin Clot Formation",0.1079,3
+"Stromal","UpInTg","Reactome","Reactome Metabolism of FAT Soluble Vitamins",0.05986,6
+"Stromal","UpInTg","Reactome","Reactome Phase I Functionalization of Compounds",0.06333,8
+"Stromal","UpInTg","Reactome","Reactome Phase II Conjugation of Compounds",0.09447,8
+"Stromal","UpInTg","Reactome","Reactome Platelet Activation Signaling and Aggregation",0.09447,16
+"Stromal","UpInTg","Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps",0.02762,10
+"Stromal","UpInTg","Reactome","Reactome Response to Elevated Platelet Cytosolic CA2",0.05943,11
+"Stromal","UpInTg","Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 24 Hydroxycholesterol",0.01935,4
+"Stromal","UpInTg","Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 7alpha Hydroxycholesterol",0.1219,4
+"Stromal","UpInTg","Reactome","Reactome Vegf Ligand Receptor Interactions",0.1079,3
+"Stromal","UpInTg","WikiPathways","WP Alanine and Aspartate Metabolism",0.1373,3
+"Stromal","UpInTg","WikiPathways","WP Complement and Coagulation Cascades",0.06343,5
+"Stromal","UpInTg","WikiPathways","WP Focal Adhesion Pi3kaktmtor Signaling Pathway",0.06343,19
+"Stromal","UpInTg","WikiPathways","WP Metapathway Biotransformation",0.008911,12
+"Stromal","UpInTg","WikiPathways","WP Oxidation by Cytochrome P450",0.02849,5
+"Stromal","UpInTg","WikiPathways","WP Ppar Signaling Pathway",0.07298,7
+"Stromal","UpInTg","WikiPathways","WP Prostaglandin Synthesis and Regulation",0.01773,6
+"Stromal","UpInTg","WikiPathways","WP Retinol Metabolism",0.1254,4
+"Stromal","UpInTg","WikiPathways","WP Type II Interferon Signaling Ifng",0.06343,5
+"Stromal","UpInWT","GO_BP","acid secretion",0.07623,5
+"Stromal","UpInWT","GO_BP","adenylate cyclase-activating G protein-coupled receptor signaling pathway",0.07623,8
+"Stromal","UpInWT","GO_BP","axon ensheathment",0.1567,9
+"Stromal","UpInWT","GO_BP","axon ensheathment in central nervous system",0.1567,4
+"Stromal","UpInWT","GO_BP","carboxylic acid transport",0.1567,12
+"Stromal","UpInWT","GO_BP","cellular heat acclimation",0.07623,3
+"Stromal","UpInWT","GO_BP","central nervous system myelination",0.1567,4
+"Stromal","UpInWT","GO_BP","chaperone-mediated autophagy",0.07623,4
+"Stromal","UpInWT","GO_BP","ensheathment of neurons",0.1567,9
+"Stromal","UpInWT","GO_BP","gastric acid secretion",0.07623,3
+"Stromal","UpInWT","GO_BP","heat acclimation",0.07623,3
+"Stromal","UpInWT","GO_BP","inclusion body assembly",0.1034,5
+"Stromal","UpInWT","GO_BP","monocarboxylic acid transport",0.007301,11
+"Stromal","UpInWT","GO_BP","myelination",0.1567,9
+"Stromal","UpInWT","GO_BP","oligodendrocyte development",0.1567,5
+"Stromal","UpInWT","GO_BP","organic acid transport",0.1567,12
+"Stromal","UpInWT","GO_BP","organic anion transport",0.02641,17
+"Stromal","UpInWT","GO_BP","regulation of gastrulation",0.07623,3
+"Stromal","UpInWT","GO_BP","regulation of ketone metabolic process",0.1034,9
+"Stromal","UpInWT","GO_BP","regulation of small molecule metabolic process",0.1034,15
+"Stromal","UpInWT","MSigDB_C2_Curated","Bosco Epithelial Differentiation Module",0.1388,5
+"Stromal","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN",0.1388,6
+"Stromal","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN Ctnnb1 Independent",0.1522,3
+"Stromal","UpInWT","MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets UP",0.1388,6
+"TAL","UpInTg","GO_BP","antimicrobial humoral response",0.0005135,11
+"TAL","UpInTg","GO_BP","carboxylic acid transport",0.002644,25
+"TAL","UpInTg","GO_BP","cell killing",4.396e-05,20
+"TAL","UpInTg","GO_BP","cellular detoxification",0.0005434,16
+"TAL","UpInTg","GO_BP","cellular response to toxic substance",0.0005434,17
+"TAL","UpInTg","GO_BP","detoxification",6.202e-05,19
+"TAL","UpInTg","GO_BP","disruption of anatomical structure in another organism",0.001022,10
+"TAL","UpInTg","GO_BP","disruption of cell in another organism",0.0005434,10
+"TAL","UpInTg","GO_BP","humoral immune response",0.002245,13
+"TAL","UpInTg","GO_BP","icosanoid transport",0.002644,9
+"TAL","UpInTg","GO_BP","killing of cells of another organism",0.0005434,10
+"TAL","UpInTg","GO_BP","modified amino acid transport",0.0001408,11
+"TAL","UpInTg","GO_BP","monocarboxylic acid metabolic process",0.0001408,45
+"TAL","UpInTg","GO_BP","olefinic compound metabolic process",0.001274,15
+"TAL","UpInTg","GO_BP","organic acid transport",0.002644,25
+"TAL","UpInTg","GO_BP","organic anion transport",0.001305,30
+"TAL","UpInTg","GO_BP","response to bacterium",4.396e-05,44
+"TAL","UpInTg","GO_BP","response to toxic substance",8.596e-06,27
+"TAL","UpInTg","GO_BP","secondary metabolic process",0.001222,10
+"TAL","UpInTg","GO_BP","xenobiotic transport",0.0002464,10
+"TAL","UpInTg","GO_CC","MHC class I peptide loading complex",0.05674,4
+"TAL","UpInTg","GO_CC","MHC class II protein complex",0.0574,3
+"TAL","UpInTg","GO_CC","MHC protein complex",0.01079,5
+"TAL","UpInTg","GO_CC","apical part of cell",7.867e-10,53
+"TAL","UpInTg","GO_CC","apical plasma membrane",7.867e-10,45
+"TAL","UpInTg","GO_CC","basal part of cell",0.01721,23
+"TAL","UpInTg","GO_CC","basal plasma membrane",0.01026,23
+"TAL","UpInTg","GO_CC","basolateral plasma membrane",0.03821,20
+"TAL","UpInTg","GO_CC","brush border",2.058e-05,19
+"TAL","UpInTg","GO_CC","brush border membrane",3.568e-06,15
+"TAL","UpInTg","GO_CC","cell projection membrane",0.01079,25
+"TAL","UpInTg","GO_CC","cluster of actin-based cell projections",0.0005775,20
+"TAL","UpInTg","GO_CC","external encapsulating structure",0.0001837,28
+"TAL","UpInTg","GO_CC","external side of plasma membrane",0.0001086,24
+"TAL","UpInTg","GO_CC","extracellular matrix",6.846e-05,28
+"TAL","UpInTg","GO_CC","myelin sheath",0.0574,16
+"TAL","UpInTg","GO_CC","plasma membrane protein complex",0.002869,29
+"TAL","UpInTg","GO_CC","side of membrane",5.589e-05,40
+"TAL","UpInTg","GO_CC","sperm fibrous sheath",0.0574,3
+"TAL","UpInTg","GO_CC","transmembrane transporter complex",0.0574,22
+"TAL","UpInTg","GO_MF","antigen binding",0.011,7
+"TAL","UpInTg","GO_MF","antioxidant activity",0.006858,10
+"TAL","UpInTg","GO_MF","calcium ion binding",0.0007251,35
+"TAL","UpInTg","GO_MF","calcium-dependent protein binding",0.011,9
+"TAL","UpInTg","GO_MF","carboxylic acid transmembrane transporter activity",0.003673,16
+"TAL","UpInTg","GO_MF","endopeptidase inhibitor activity",0.005835,11
+"TAL","UpInTg","GO_MF","endopeptidase regulator activity",0.009872,12
+"TAL","UpInTg","GO_MF","icosanoid transmembrane transporter activity",0.005363,5
+"TAL","UpInTg","GO_MF","lipid transmembrane transporter activity",0.004738,8
+"TAL","UpInTg","GO_MF","monooxygenase activity",0.01036,10
+"TAL","UpInTg","GO_MF","oxidoreductase activity, acting on CH-OH group of donors",0.01036,13
+"TAL","UpInTg","GO_MF","oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor",0.009351,13
+"TAL","UpInTg","GO_MF","peptidase inhibitor activity",0.009872,11
+"TAL","UpInTg","GO_MF","peptidase regulator activity",0.01036,14
+"TAL","UpInTg","GO_MF","peptide antigen binding",0.001638,7
+"TAL","UpInTg","GO_MF","prostaglandin transmembrane transporter activity",0.01196,4
+"TAL","UpInTg","GO_MF","quaternary ammonium group transmembrane transporter activity",0.01036,5
+"TAL","UpInTg","GO_MF","secondary active transmembrane transporter activity",0.009872,20
+"TAL","UpInTg","GO_MF","toxin transmembrane transporter activity",0.009872,4
+"TAL","UpInTg","GO_MF","xenobiotic transmembrane transporter activity",0.0001052,9
+"TAL","UpInTg","Hallmark","Hallmark Apoptosis",0.04338,15
+"TAL","UpInTg","Hallmark","Hallmark Coagulation",0.02369,12
+"TAL","UpInTg","Hallmark","Hallmark Complement",0.1347,14
+"TAL","UpInTg","Hallmark","Hallmark Interferon Alpha Response",0.04338,11
+"TAL","UpInTg","Hallmark","Hallmark Interferon Gamma Response",0.001345,21
+"TAL","UpInTg","Hallmark","Hallmark Xenobiotic Metabolism",0.04338,16
+"TAL","UpInTg","KEGG","Allograft rejection - Mus musculus (house mouse)",0.1074,4
+"TAL","UpInTg","KEGG","Ascorbate and aldarate metabolism - Mus musculus (house mouse)",0.1163,4
+"TAL","UpInTg","KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)",0.1163,4
+"TAL","UpInTg","KEGG","Bile secretion - Mus musculus (house mouse)",0.002574,11
+"TAL","UpInTg","KEGG","Chemical carcinogenesis - DNA adducts - Mus musculus (house mouse)",0.06634,6
+"TAL","UpInTg","KEGG","Cornified envelope formation - Mus musculus (house mouse)",0.008397,14
+"TAL","UpInTg","KEGG","Drug metabolism - cytochrome P450 - Mus musculus (house mouse)",0.019,7
+"TAL","UpInTg","KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)",0.1063,8
+"TAL","UpInTg","KEGG","Folate transport and metabolism - Mus musculus (house mouse)",0.006834,7
+"TAL","UpInTg","KEGG","GABAergic synapse - Mus musculus (house mouse)",0.1163,7
+"TAL","UpInTg","KEGG","Glycolysis / Gluconeogenesis - Mus musculus (house mouse)",0.1163,7
+"TAL","UpInTg","KEGG","Graft-versus-host disease - Mus musculus (house mouse)",0.1074,4
+"TAL","UpInTg","KEGG","Maturity onset diabetes of the young - Mus musculus (house mouse)",0.08495,3
+"TAL","UpInTg","KEGG","Metabolism of xenobiotics by cytochrome P450 - Mus musculus (house mouse)",0.03534,7
+"TAL","UpInTg","KEGG","Nicotine addiction - Mus musculus (house mouse)",0.1074,3
+"TAL","UpInTg","KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)",0.03289,6
+"TAL","UpInTg","KEGG","Phagocytosis - Mus musculus (house mouse)",0.1163,17
+"TAL","UpInTg","KEGG","Retinol metabolism - Mus musculus (house mouse)",0.1063,5
+"TAL","UpInTg","KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)",0.0002542,8
+"TAL","UpInTg","KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)",0.006834,7
+"TAL","UpInTg","MSigDB_C2_Curated","Chicas RB1 Targets Confluent",6.277e-06,42
+"TAL","UpInTg","MSigDB_C2_Curated","Hsiao Housekeeping Genes",3.43e-07,42
+"TAL","UpInTg","MSigDB_C2_Curated","Huang Gata2 Targets UP",8.238e-06,20
+"TAL","UpInTg","MSigDB_C2_Curated","Huper Breast Basal VS Luminal DN",4.912e-06,13
+"TAL","UpInTg","MSigDB_C2_Curated","Iglesias E2F Targets UP",1.437e-08,24
+"TAL","UpInTg","MSigDB_C2_Curated","Jaeger Metastasis DN",2.695e-06,24
+"TAL","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8",2.036e-17,58
+"TAL","UpInTg","MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4",8.923e-08,42
+"TAL","UpInTg","MSigDB_C2_Curated","LEI MYB Targets",4.039e-06,32
+"TAL","UpInTg","MSigDB_C2_Curated","LI Induced T to Natural Killer UP",6.565e-06,30
+"TAL","UpInTg","MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets DN",7.289e-09,21
+"TAL","UpInTg","MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN",9.19e-06,38
+"TAL","UpInTg","MSigDB_C2_Curated","Reactome Aspirin Adme",5.98e-06,8
+"TAL","UpInTg","MSigDB_C2_Curated","Reactome Biological Oxidations",6.243e-06,20
+"TAL","UpInTg","MSigDB_C2_Curated","Reactome Developmental Cell Lineages",2.528e-06,17
+"TAL","UpInTg","MSigDB_C2_Curated","Servitja Islet Hnf1a Targets UP",1.206e-08,24
+"TAL","UpInTg","MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN",8.811e-06,33
+"TAL","UpInTg","MSigDB_C2_Curated","Suzuki Response to TSA and Decitabine 1A",5.404e-08,10
+"TAL","UpInTg","MSigDB_C2_Curated","WP Proximal Tubule Transport",1.207e-06,14
+"TAL","UpInTg","MSigDB_C2_Curated","WU Cell Migration",3.465e-09,28
+"TAL","UpInTg","Reactome","Reactome Aspirin Adme",7.643e-06,9
+"TAL","UpInTg","Reactome","Reactome Biological Oxidations",7.643e-06,22
+"TAL","UpInTg","Reactome","Reactome Detoxification of Reactive Oxygen Species",0.1671,6
+"TAL","UpInTg","Reactome","Reactome Drug Adme",0.0007265,13
+"TAL","UpInTg","Reactome","Reactome Gluconeogenesis",0.01555,6
+"TAL","UpInTg","Reactome","Reactome Metabolism of Steroid Hormones",0.1671,5
+"TAL","UpInTg","Reactome","Reactome Phase II Conjugation of Compounds",0.004553,12
+"TAL","UpInTg","Reactome","Reactome SLC Mediated Transmembrane Transport",0.0007454,22
+"TAL","UpInTg","Reactome","Reactome SLC Mediated Transport of Organic Anions",0.0659,6
+"TAL","UpInTg","Reactome","Reactome SLC Mediated Transport of Organic Cations",0.1027,4
+"TAL","UpInTg","Reactome","Reactome Transport of Small Molecules",0.08683,38
+"TAL","UpInTg","WikiPathways","WP Glutathione Metabolism",0.07304,5
+"TAL","UpInTg","WikiPathways","WP Glycolysis and Gluconeogenesis",0.04502,8
+"TAL","UpInTg","WikiPathways","WP Metapathway Biotransformation",0.07216,11
+"TAL","UpInTg","WikiPathways","WP Oxidative Stress and Redox Pathway",0.04502,11
+"TAL","UpInTg","WikiPathways","WP Prostaglandin Synthesis and Regulation",0.1226,5
+"TAL","UpInWT","GO_BP","cartilage development",0.001574,16
+"TAL","UpInWT","GO_BP","connective tissue development",0.0006151,21
+"TAL","UpInWT","GO_BP","embryonic skeletal system development",0.002439,12
+"TAL","UpInWT","GO_BP","kidney development",0.001574,22
+"TAL","UpInWT","GO_BP","kidney epithelium development",0.001574,14
+"TAL","UpInWT","GO_BP","kidney morphogenesis",0.001574,11
+"TAL","UpInWT","GO_BP","mesonephric epithelium development",0.0006151,12
+"TAL","UpInWT","GO_BP","mesonephric tubule development",0.0006151,12
+"TAL","UpInWT","GO_BP","mesonephric tubule morphogenesis",0.001574,9
+"TAL","UpInWT","GO_BP","mesonephros development",6.868e-05,14
+"TAL","UpInWT","GO_BP","nephron epithelium morphogenesis",0.001574,10
+"TAL","UpInWT","GO_BP","nephron morphogenesis",0.001574,10
+"TAL","UpInWT","GO_BP","nephron tubule development",0.001715,11
+"TAL","UpInWT","GO_BP","nephron tubule morphogenesis",0.001574,10
+"TAL","UpInWT","GO_BP","renal system development",0.001707,22
+"TAL","UpInWT","GO_BP","renal tubule development",0.002603,11
+"TAL","UpInWT","GO_BP","renal tubule morphogenesis",0.001574,10
+"TAL","UpInWT","GO_BP","skeletal system morphogenesis",0.002402,16
+"TAL","UpInWT","GO_BP","ureteric bud development",0.0006151,12
+"TAL","UpInWT","GO_BP","ureteric bud morphogenesis",0.001574,9
+"TAL","UpInWT","GO_MF","3',5'-cyclic-AMP phosphodiesterase activity",0.1774,4
+"TAL","UpInWT","GO_MF","3',5'-cyclic-GMP phosphodiesterase activity",0.1774,4
+"TAL","UpInWT","GO_MF","3',5'-cyclic-nucleotide phosphodiesterase activity",0.1882,4
+"TAL","UpInWT","GO_MF","L-aspartate transmembrane transporter activity",0.1774,3
+"TAL","UpInWT","GO_MF","amino acid transmembrane transporter activity",0.1774,7
+"TAL","UpInWT","GO_MF","carboxylic acid transmembrane transporter activity",0.1774,10
+"TAL","UpInWT","GO_MF","metal ion transmembrane transporter activity",0.1774,14
+"TAL","UpInWT","GO_MF","neutral L-amino acid transmembrane transporter activity",0.1774,5
+"TAL","UpInWT","GO_MF","sodium ion transmembrane transporter activity",0.1774,8
+"TAL","UpInWT","GO_MF","sulfur amino acid transmembrane transporter activity",0.1882,3
+"TAL","UpInWT","GO_MF","sulfur compound binding",0.1774,12
+"TAL","UpInWT","GO_MF","symporter activity",0.1774,9
+"TAL","UpInWT","Hallmark","Hallmark Estrogen Response Early",0.08603,11
+"TAL","UpInWT","Hallmark","Hallmark Kras Signaling DN",0.03955,9
+"TAL","UpInWT","Hallmark","Hallmark TGF Beta Signaling",0.06312,6
+"TAL","UpInWT","MSigDB_C2_Curated","Benporath Suz12 Targets",0.1159,24
+"TAL","UpInWT","MSigDB_C2_Curated","Bhat Esr1 Targets NOT via Akt1 UP",0.01473,15
+"TAL","UpInWT","MSigDB_C2_Curated","Bhat Esr1 Targets via Akt1 UP",0.1387,14
+"TAL","UpInWT","MSigDB_C2_Curated","Frasor Response to Estradiol DN",0.0507,9
+"TAL","UpInWT","MSigDB_C2_Curated","Jinesh Blebbishield to Immune Cell Fusion Pbshms DN",0.1159,17
+"TAL","UpInWT","MSigDB_C2_Curated","Kegg Medicus Reference Beta Oxidation Acyl COA Synthesis",0.1546,3
+"TAL","UpInWT","MSigDB_C2_Curated","Lopez Mesothelioma Survival Overall DN",0.08073,4
+"TAL","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN",0.1367,16
+"TAL","UpInWT","MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN",0.1873,6
+"TAL","UpInWT","MSigDB_C2_Curated","Perez TP53 and TP63 Targets",0.1159,12
+"TAL","UpInWT","MSigDB_C2_Curated","Perez TP63 Targets",0.1159,16
+"TAL","UpInWT","MSigDB_C2_Curated","Reactome Acyl Chain Remodeling of DAG and TAG",0.1029,3
+"TAL","UpInWT","MSigDB_C2_Curated","Rorie Targets of Ewsr1 Fli1 Fusion DN",0.1367,4
+"TAL","UpInWT","MSigDB_C2_Curated","SU Liver",0.03646,6
+"TAL","UpInWT","MSigDB_C2_Curated","Smid Breast Cancer Basal DN",0.06584,26
+"TAL","UpInWT","MSigDB_C2_Curated","WP Hair Follicle Development Organogenesis Stage 2 of 3",0.1159,5
+"TAL","UpInWT","MSigDB_C2_Curated","WP Mitochondrial Fatty Acid Oxidation Disorders",0.06584,5
+"TAL","UpInWT","MSigDB_C2_Curated","WP Mitochondrial Long Chain Fatty Acid Betaoxidation",0.05459,5
+"TAL","UpInWT","MSigDB_C2_Curated","WP Omega3 Omega6 Fatty Acid Synthesis",0.1159,4
+"TAL","UpInWT","MSigDB_C2_Curated","WP Tgfbeta Receptor Signaling",0.1786,6
+"TAL","UpInWT","Reactome","Reactome Acyl Chain Remodeling of DAG and TAG",0.1126,3
+"TAL","UpInWT","Reactome","Reactome G Alpha S Signalling Events",0.1834,7
+"TAL","UpInWT","WikiPathways","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways",0.1005,5
+"TAL","UpInWT","WikiPathways","WP Deltanotch Signaling Pathway",0.1748,6
+"TAL","UpInWT","WikiPathways","WP Distal Convoluted Tubule 1 Dct1 Cell",0.1752,2
+"TAL","UpInWT","WikiPathways","WP Dravet Syndrome Scn1aa1783v Point Mutation Model",0.1986,4
+"TAL","UpInWT","WikiPathways","WP Fatty Acid Betaoxidation",0.02725,5
+"TAL","UpInWT","WikiPathways","WP Fatty Acid Betaoxidation Streamlined",0.003858,6
+"TAL","UpInWT","WikiPathways","WP Fatty Acid Biosynthesis",0.1795,3
+"TAL","UpInWT","WikiPathways","WP Gpcrs Class C Metabotropic Glutamate Pheromone",0.1007,2
+"TAL","UpInWT","WikiPathways","WP Gpcrs Other",0.05261,4
+"TAL","UpInWT","WikiPathways","WP Heart Development",0.07616,4
+"TAL","UpInWT","WikiPathways","WP Hypoxiadependent Proliferation of Myoblasts",0.0771,3
+"TAL","UpInWT","WikiPathways","WP Hypoxiadependent Selfrenewal of Myoblasts",0.1986,2
+"TAL","UpInWT","WikiPathways","WP Mitochondrial Long Chain Fatty Acid Betaoxidation",0.003858,5
+"TAL","UpInWT","WikiPathways","WP Omega3 Omega6 Fatty Acid Synthesis",0.0169,4
+"TAL","UpInWT","WikiPathways","WP Omega9 Fatty Acid Synthesis",0.01643,4
+"TAL","UpInWT","WikiPathways","WP Retinol Metabolism",0.02725,4
+"TAL","UpInWT","WikiPathways","WP Tgfbeta Signaling Pathway",0.02725,6

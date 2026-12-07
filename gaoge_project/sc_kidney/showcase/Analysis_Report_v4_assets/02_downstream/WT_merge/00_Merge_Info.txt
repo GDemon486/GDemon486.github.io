@@ -1,0 +1,4 @@
+Merged sample: WT_merge
+Source samples: WT6856, WTB3
+Final method: raw_merge
+Batch effect threshold: 0.1500

@@ -1,0 +1,75 @@
+"method","pathway","fdr","count"
+"GO_BP","renal system development","1.707e-03",22
+"GO_BP","kidney development","1.574e-03",22
+"GO_BP","connective tissue development","6.151e-04",21
+"GO_BP","skeletal system morphogenesis","2.402e-03",16
+"GO_BP","cartilage development","1.574e-03",16
+"GO_BP","kidney epithelium development","1.574e-03",14
+"GO_BP","mesonephros development","6.868e-05",14
+"GO_BP","embryonic skeletal system development","2.439e-03",12
+"GO_BP","mesonephric tubule development","6.151e-04",12
+"GO_BP","mesonephric epithelium development","6.151e-04",12
+"GO_BP","ureteric bud development","6.151e-04",12
+"GO_BP","renal tubule development","2.603e-03",11
+"GO_BP","nephron tubule development","1.715e-03",11
+"GO_BP","kidney morphogenesis","1.574e-03",11
+"GO_BP","renal tubule morphogenesis","1.574e-03",10
+"GO_BP","nephron morphogenesis","1.574e-03",10
+"GO_BP","nephron epithelium morphogenesis","1.574e-03",10
+"GO_BP","nephron tubule morphogenesis","1.574e-03",10
+"GO_BP","mesonephric tubule morphogenesis","1.574e-03",9
+"GO_BP","ureteric bud morphogenesis","1.574e-03",9
+"GO_MF","metal ion transmembrane transporter activity","1.774e-01",14
+"GO_MF","sulfur compound binding","1.774e-01",12
+"GO_MF","carboxylic acid transmembrane transporter activity","1.774e-01",10
+"GO_MF","symporter activity","1.774e-01",9
+"GO_MF","sodium ion transmembrane transporter activity","1.774e-01",8
+"GO_MF","amino acid transmembrane transporter activity","1.774e-01",7
+"GO_MF","neutral L-amino acid transmembrane transporter activity","1.774e-01",5
+"GO_MF","3',5'-cyclic-nucleotide phosphodiesterase activity","1.882e-01",4
+"GO_MF","3',5'-cyclic-GMP phosphodiesterase activity","1.774e-01",4
+"GO_MF","3',5'-cyclic-AMP phosphodiesterase activity","1.774e-01",4
+"GO_MF","sulfur amino acid transmembrane transporter activity","1.882e-01",3
+"GO_MF","L-aspartate transmembrane transporter activity","1.774e-01",3
+"Hallmark","Hallmark Estrogen Response Early","8.603e-02",11
+"Hallmark","Hallmark Kras Signaling DN","3.955e-02",9
+"Hallmark","Hallmark TGF Beta Signaling","6.312e-02",6
+"MSigDB_C2_Curated","Smid Breast Cancer Basal DN","6.584e-02",26
+"MSigDB_C2_Curated","Benporath Suz12 Targets","1.159e-01",24
+"MSigDB_C2_Curated","Jinesh Blebbishield to Immune Cell Fusion Pbshms DN","1.159e-01",17
+"MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN","1.367e-01",16
+"MSigDB_C2_Curated","Perez TP63 Targets","1.159e-01",16
+"MSigDB_C2_Curated","Bhat Esr1 Targets NOT via Akt1 UP","1.473e-02",15
+"MSigDB_C2_Curated","Bhat Esr1 Targets via Akt1 UP","1.387e-01",14
+"MSigDB_C2_Curated","Perez TP53 and TP63 Targets","1.159e-01",12
+"MSigDB_C2_Curated","Frasor Response to Estradiol DN","5.070e-02",9
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN","1.873e-01",6
+"MSigDB_C2_Curated","WP Tgfbeta Receptor Signaling","1.786e-01",6
+"MSigDB_C2_Curated","SU Liver","3.646e-02",6
+"MSigDB_C2_Curated","WP Hair Follicle Development Organogenesis Stage 2 of 3","1.159e-01",5
+"MSigDB_C2_Curated","WP Mitochondrial Fatty Acid Oxidation Disorders","6.584e-02",5
+"MSigDB_C2_Curated","WP Mitochondrial Long Chain Fatty Acid Betaoxidation","5.459e-02",5
+"MSigDB_C2_Curated","Rorie Targets of Ewsr1 Fli1 Fusion DN","1.367e-01",4
+"MSigDB_C2_Curated","WP Omega3 Omega6 Fatty Acid Synthesis","1.159e-01",4
+"MSigDB_C2_Curated","Lopez Mesothelioma Survival Overall DN","8.073e-02",4
+"MSigDB_C2_Curated","Kegg Medicus Reference Beta Oxidation Acyl COA Synthesis","1.546e-01",3
+"MSigDB_C2_Curated","Reactome Acyl Chain Remodeling of DAG and TAG","1.029e-01",3
+"Reactome","Reactome G Alpha S Signalling Events","1.834e-01",7
+"Reactome","Reactome Acyl Chain Remodeling of DAG and TAG","1.126e-01",3
+"WikiPathways","WP Deltanotch Signaling Pathway","1.748e-01",6
+"WikiPathways","WP Tgfbeta Signaling Pathway","2.725e-02",6
+"WikiPathways","WP Fatty Acid Betaoxidation Streamlined","3.858e-03",6
+"WikiPathways","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways","1.005e-01",5
+"WikiPathways","WP Fatty Acid Betaoxidation","2.725e-02",5
+"WikiPathways","WP Mitochondrial Long Chain Fatty Acid Betaoxidation","3.858e-03",5
+"WikiPathways","WP Dravet Syndrome Scn1aa1783v Point Mutation Model","1.986e-01",4
+"WikiPathways","WP Heart Development","7.616e-02",4
+"WikiPathways","WP Gpcrs Other","5.261e-02",4
+"WikiPathways","WP Retinol Metabolism","2.725e-02",4
+"WikiPathways","WP Omega3 Omega6 Fatty Acid Synthesis","1.690e-02",4
+"WikiPathways","WP Omega9 Fatty Acid Synthesis","1.643e-02",4
+"WikiPathways","WP Fatty Acid Biosynthesis","1.795e-01",3
+"WikiPathways","WP Hypoxiadependent Proliferation of Myoblasts","7.710e-02",3
+"WikiPathways","WP Hypoxiadependent Selfrenewal of Myoblasts","1.986e-01",2
+"WikiPathways","WP Distal Convoluted Tubule 1 Dct1 Cell","1.752e-01",2
+"WikiPathways","WP Gpcrs Class C Metabotropic Glutamate Pheromone","1.007e-01",2

@@ -1,0 +1,121 @@
+"scVI","cluster_marker","Freq"
+"DCT_CNT_CD","CNT/CD",4150
+"Endothelial","CNT/CD",9
+"Immune","CNT/CD",4
+"Injury","CNT/CD",28
+"LOH","CNT/CD",72
+"PEC","CNT/CD",0
+"Podo","CNT/CD",0
+"PT","CNT/CD",73
+"Stromal","CNT/CD",196
+"TAL","CNT/CD",148
+"DCT_CNT_CD","DCT",3263
+"Endothelial","DCT",0
+"Immune","DCT",1
+"Injury","DCT",7
+"LOH","DCT",1
+"PEC","DCT",0
+"Podo","DCT",1
+"PT","DCT",6
+"Stromal","DCT",40
+"TAL","DCT",13
+"DCT_CNT_CD","Endothelial cell",100
+"Endothelial","Endothelial cell",5473
+"Immune","Endothelial cell",1
+"Injury","Endothelial cell",37
+"LOH","Endothelial cell",4
+"PEC","Endothelial cell",0
+"Podo","Endothelial cell",0
+"PT","Endothelial cell",7
+"Stromal","Endothelial cell",122
+"TAL","Endothelial cell",71
+"DCT_CNT_CD","Fibroblast/Myofibroblast",7
+"Endothelial","Fibroblast/Myofibroblast",17
+"Immune","Fibroblast/Myofibroblast",1
+"Injury","Fibroblast/Myofibroblast",0
+"LOH","Fibroblast/Myofibroblast",3
+"PEC","Fibroblast/Myofibroblast",0
+"Podo","Fibroblast/Myofibroblast",0
+"PT","Fibroblast/Myofibroblast",8
+"Stromal","Fibroblast/Myofibroblast",267
+"TAL","Fibroblast/Myofibroblast",7
+"DCT_CNT_CD","Immune",43
+"Endothelial","Immune",95
+"Immune","Immune",591
+"Injury","Immune",0
+"LOH","Immune",3
+"PEC","Immune",0
+"Podo","Immune",0
+"PT","Immune",82
+"Stromal","Immune",39
+"TAL","Immune",9
+"DCT_CNT_CD","LOH",21
+"Endothelial","LOH",1
+"Immune","LOH",12
+"Injury","LOH",26
+"LOH","LOH",811
+"PEC","LOH",0
+"Podo","LOH",0
+"PT","LOH",51
+"Stromal","LOH",16
+"TAL","LOH",182
+"DCT_CNT_CD","Mesangial cell",2
+"Endothelial","Mesangial cell",0
+"Immune","Mesangial cell",0
+"Injury","Mesangial cell",0
+"LOH","Mesangial cell",0
+"PEC","Mesangial cell",0
+"Podo","Mesangial cell",0
+"PT","Mesangial cell",0
+"Stromal","Mesangial cell",548
+"TAL","Mesangial cell",0
+"DCT_CNT_CD","PEC",6
+"Endothelial","PEC",3
+"Immune","PEC",0
+"Injury","PEC",1
+"LOH","PEC",9
+"PEC","PEC",110
+"Podo","PEC",13
+"PT","PEC",322
+"Stromal","PEC",34
+"TAL","PEC",6
+"DCT_CNT_CD","Pericyte/VSMC",19
+"Endothelial","Pericyte/VSMC",10
+"Immune","Pericyte/VSMC",2
+"Injury","Pericyte/VSMC",0
+"LOH","Pericyte/VSMC",2
+"PEC","Pericyte/VSMC",0
+"Podo","Pericyte/VSMC",1
+"PT","Pericyte/VSMC",3
+"Stromal","Pericyte/VSMC",1736
+"TAL","Pericyte/VSMC",6
+"DCT_CNT_CD","Podocyte",0
+"Endothelial","Podocyte",0
+"Immune","Podocyte",0
+"Injury","Podocyte",0
+"LOH","Podocyte",1
+"PEC","Podocyte",89
+"Podo","Podocyte",86
+"PT","Podocyte",5
+"Stromal","Podocyte",0
+"TAL","Podocyte",0
+"DCT_CNT_CD","PT",67
+"Endothelial","PT",60
+"Immune","PT",1
+"Injury","PT",212
+"LOH","PT",15
+"PEC","PT",0
+"Podo","PT",0
+"PT","PT",2185
+"Stromal","PT",100
+"TAL","PT",65
+"DCT_CNT_CD","TAL",204
+"Endothelial","TAL",0
+"Immune","TAL",5
+"Injury","TAL",132
+"LOH","TAL",1182
+"PEC","TAL",0
+"Podo","TAL",0
+"PT","TAL",58
+"Stromal","TAL",410
+"TAL","TAL",4451

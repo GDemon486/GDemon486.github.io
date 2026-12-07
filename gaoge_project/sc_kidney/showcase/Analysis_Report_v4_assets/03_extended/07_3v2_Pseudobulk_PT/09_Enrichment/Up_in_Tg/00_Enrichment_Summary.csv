@@ -1,0 +1,97 @@
+"method","pathway","fdr","count"
+"GO_BP","monocarboxylic acid metabolic process","8.442e-17",72
+"GO_BP","purine-containing compound metabolic process","2.647e-10",58
+"GO_BP","small molecule biosynthetic process","5.115e-09",54
+"GO_BP","monoatomic cation transmembrane transport","6.243e-08",52
+"GO_BP","fatty acid metabolic process","1.893e-09",46
+"GO_BP","small molecule catabolic process","7.450e-12",46
+"GO_BP","organic anion transport","2.445e-07",38
+"GO_BP","sulfur compound metabolic process","3.676e-09",37
+"GO_BP","carboxylic acid catabolic process","3.844e-11",37
+"GO_BP","organic acid catabolic process","3.844e-11",37
+"GO_BP","alcohol metabolic process","9.858e-06",32
+"GO_BP","organic acid biosynthetic process","9.455e-06",32
+"GO_BP","lipid catabolic process","1.938e-06",32
+"GO_BP","carboxylic acid biosynthetic process","2.023e-05",31
+"GO_BP","amino acid metabolic process","9.455e-06",29
+"GO_BP","import across plasma membrane","2.537e-05",26
+"GO_BP","alpha-amino acid metabolic process","9.455e-06",25
+"GO_BP","proton transmembrane transport","1.893e-09",25
+"GO_BP","monocarboxylic acid catabolic process","1.165e-06",22
+"GO_BP","acyl-CoA metabolic process","7.367e-08",22
+"GO_CC","apical part of cell","1.827e-06",47
+"GO_CC","apical plasma membrane","6.908e-08",43
+"GO_CC","transporter complex","3.817e-08",37
+"GO_CC","transmembrane transporter complex","3.635e-08",36
+"GO_CC","basal part of cell","9.065e-04",27
+"GO_CC","basal plasma membrane","3.638e-04",27
+"GO_CC","basolateral plasma membrane","2.112e-04",26
+"GO_CC","cluster of actin-based cell projections","2.869e-02",17
+"GO_CC","microbody","2.842e-03",17
+"GO_CC","peroxisome","2.842e-03",17
+"GO_CC","brush border","1.283e-03",17
+"GO_CC","respiratory chain complex","2.112e-04",15
+"GO_CC","brush border membrane","9.261e-05",14
+"GO_CC","NADH dehydrogenase complex","2.972e-02",8
+"GO_CC","ATPase dependent transmembrane transport complex","2.129e-02",8
+"GO_CC","cation-transporting ATPase complex","1.318e-02",8
+"GO_CC","proton-transporting two-sector ATPase complex","3.003e-03",8
+"GO_CC","proton-transporting V-type ATPase, V1 domain","5.796e-03",5
+"GO_CC","proton-transporting two-sector ATPase complex, catalytic domain","5.796e-03",5
+"GO_CC","vacuolar proton-transporting V-type ATPase, V1 domain","5.796e-03",5
+"GO_MF","ATPase-coupled transmembrane transporter activity","1.728e-01",7
+"GO_MF","monooxygenase activity","1.728e-01",6
+"GO_MF","salt transmembrane transporter activity","1.728e-01",3
+"GO_MF","urate transmembrane transporter activity","1.728e-01",3
+"Hallmark","Hallmark Kras Signaling DN","1.579e-01",6
+"Hallmark","Hallmark Interferon Alpha Response","1.579e-01",6
+"KEGG","Oxidative phosphorylation - Mus musculus (house mouse)","2.874e-05",22
+"KEGG","Chemical carcinogenesis - reactive oxygen species - Mus musculus (house mouse)","2.550e-02",21
+"KEGG","Diabetic cardiomyopathy - Mus musculus (house mouse)","1.434e-02",20
+"KEGG","Peroxisome - Mus musculus (house mouse)","2.094e-03",15
+"KEGG","Protein digestion and absorption - Mus musculus (house mouse)","3.124e-05",13
+"KEGG","PPAR signaling pathway - Mus musculus (house mouse)","1.108e-02",11
+"KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)","2.550e-02",10
+"KEGG","Rheumatoid arthritis - Mus musculus (house mouse)","2.550e-02",9
+"KEGG","Cysteine and methionine metabolism - Mus musculus (house mouse)","1.434e-02",9
+"KEGG","Synaptic vesicle cycle - Mus musculus (house mouse)","7.566e-02",8
+"KEGG","Arginine and proline metabolism - Mus musculus (house mouse)","5.515e-02",7
+"KEGG","Tryptophan metabolism - Mus musculus (house mouse)","2.550e-02",7
+"KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)","8.450e-03",7
+"KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)","7.566e-02",6
+"KEGG","Butanoate metabolism - Mus musculus (house mouse)","2.550e-02",6
+"KEGG","beta-Alanine metabolism - Mus musculus (house mouse)","2.550e-02",6
+"KEGG","Proximal tubule bicarbonate reclamation - Mus musculus (house mouse)","2.550e-02",5
+"KEGG","Glycosphingolipid biosynthesis - lacto and neolacto series - Mus musculus (house mouse)","2.550e-02",5
+"KEGG","Glycosphingolipid biosynthesis - globo and isoglobo series - Mus musculus (house mouse)","4.865e-02",4
+"KEGG","Taurine and hypotaurine metabolism - Mus musculus (house mouse)","4.865e-02",4
+"MSigDB_C2_Curated","Yang Bcl3 Targets UP","4.371e-02",13
+"MSigDB_C2_Curated","WP Nuclear Receptors in Lipid Metabolism and Toxicity","4.809e-05",7
+"MSigDB_C2_Curated","Biocarta Nuclearrs Pathway","4.809e-05",7
+"MSigDB_C2_Curated","Varela Zmpste24 Targets DN","1.636e-01",5
+"MSigDB_C2_Curated","Fekir Heparg Sphere VS Heparg DN","1.298e-01",5
+"MSigDB_C2_Curated","Geserick Tert Targets DN","3.891e-02",5
+"MSigDB_C2_Curated","Kegg Beta Alanine Metabolism","1.929e-01",4
+"MSigDB_C2_Curated","Marks Hdac Targets UP","1.685e-01",4
+"MSigDB_C2_Curated","Sartipy Normal at Insulin Resistance DN","1.636e-01",4
+"Reactome","Reactome Metabolism of Lipids","4.080e-06",50
+"Reactome","Reactome Transport of Small Molecules","4.611e-05",46
+"Reactome","Reactome SLC Mediated Transmembrane Transport","1.618e-08",29
+"Reactome","Reactome Metabolism of Amino Acids and Derivatives","1.300e-05",27
+"Reactome","Reactome Biological Oxidations","5.107e-09",27
+"Reactome","Reactome Aerobic Respiration and Respiratory Electron Transport","5.853e-03",24
+"Reactome","Reactome Fatty Acid Metabolism","1.288e-04",21
+"Reactome","Reactome Respiratory Electron Transport","1.231e-02",17
+"Reactome","Reactome Phase II Conjugation of Compounds","1.288e-04",14
+"Reactome","Reactome Drug Adme","7.821e-03",11
+"Reactome","Reactome Phase I Functionalization of Compounds","2.399e-03",11
+"Reactome","Reactome SLC Mediated Transport of Inorganic Anions","1.883e-03",8
+"Reactome","Reactome Transferrin Endocytosis and Recycling","1.428e-02",7
+"Reactome","Reactome SLC Mediated Transport of Amino Acids","3.449e-03",7
+"Reactome","Reactome Aspirin Adme","1.295e-02",6
+"Reactome","Reactome Triglyceride Metabolism","3.577e-03",6
+"Reactome","Reactome Triglyceride Biosynthesis","1.288e-04",6
+"Reactome","Reactome Phenylalanine and Tyrosine Metabolism","1.288e-04",6
+"Reactome","Reactome Phenylalanine Metabolism","2.458e-03",4
+"Reactome","Reactome Formation of Xylulose 5 Phosphate","2.458e-03",4
+"WikiPathways","WP Nuclear Receptors in Lipid Metabolism and Toxicity","4.287e-06",7

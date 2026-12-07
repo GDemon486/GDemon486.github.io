@@ -1,0 +1,130 @@
+"method","pathway","fdr","count"
+"GO_BP","positive regulation of locomotion","1.252e-03",42
+"GO_BP","positive regulation of cell motility","1.436e-03",41
+"GO_BP","positive regulation of cell migration","1.114e-03",41
+"GO_BP","leukocyte migration","1.436e-03",26
+"GO_BP","regulation of blood pressure","1.588e-04",22
+"GO_BP","proton transmembrane transport","4.324e-04",18
+"GO_BP","renal system process","2.474e-04",18
+"GO_BP","regulation of systemic arterial blood pressure","5.347e-05",17
+"GO_BP","regulation of pH","1.252e-03",15
+"GO_BP","regulation of cellular pH","2.745e-04",15
+"GO_BP","regulation of intracellular pH","4.324e-04",14
+"GO_BP","neuron cellular homeostasis","4.324e-04",12
+"GO_BP","intracellular pH reduction","1.588e-04",12
+"GO_BP","zymogen activation","1.181e-04",11
+"GO_BP","synaptic vesicle maturation","1.565e-05",11
+"GO_BP","synaptic vesicle lumen acidification","1.525e-07",11
+"GO_BP","regulation of systemic arterial blood pressure mediated by a chemical signal","1.252e-03",10
+"GO_BP","negative regulation of coagulation","4.324e-04",10
+"GO_BP","regulation of systemic arterial blood pressure by hormone","1.461e-03",9
+"GO_BP","membrane raft organization","1.436e-03",8
+"GO_CC","apical part of cell","2.054e-08",53
+"GO_CC","apical plasma membrane","6.802e-05",37
+"GO_CC","plasma membrane protein complex","6.539e-05",36
+"GO_CC","transporter complex","8.231e-05",33
+"GO_CC","transmembrane transporter complex","6.802e-05",32
+"GO_CC","external encapsulating structure","6.802e-05",31
+"GO_CC","extracellular matrix","6.802e-05",30
+"GO_CC","external side of plasma membrane","1.313e-04",25
+"GO_CC","exocytic vesicle membrane","2.155e-04",18
+"GO_CC","synaptic vesicle membrane","2.155e-04",18
+"GO_CC","ATPase dependent transmembrane transport complex","1.673e-07",14
+"GO_CC","cation-transporting ATPase complex","6.883e-08",14
+"GO_CC","proton-transporting two-sector ATPase complex","7.531e-10",14
+"GO_CC","proton-transporting V-type ATPase complex","1.651e-10",14
+"GO_CC","vacuolar proton-transporting V-type ATPase complex","7.531e-10",13
+"GO_CC","proton-transporting V-type ATPase, V1 domain","1.285e-05",7
+"GO_CC","proton-transporting two-sector ATPase complex, catalytic domain","1.285e-05",7
+"GO_CC","vacuolar proton-transporting V-type ATPase, V1 domain","1.285e-05",7
+"GO_CC","proton-transporting V-type ATPase, V0 domain","9.969e-05",6
+"GO_CC","proton-transporting two-sector ATPase complex, proton-transporting domain","9.969e-05",6
+"GO_MF","molecular transducer activity","3.809e-03",39
+"GO_MF","signaling receptor activity","3.809e-03",39
+"GO_MF","monoatomic ion transmembrane transporter activity","2.518e-03",37
+"GO_MF","monoatomic cation transmembrane transporter activity","2.518e-03",33
+"GO_MF","transmembrane signaling receptor activity","1.422e-02",29
+"GO_MF","proton transmembrane transporter activity","2.738e-03",15
+"GO_MF","active monoatomic ion transmembrane transporter activity","1.173e-03",13
+"GO_MF","ATPase-coupled transmembrane transporter activity","4.228e-03",12
+"GO_MF","calcium-dependent protein binding","5.879e-04",12
+"GO_MF","ATPase-coupled monoatomic cation transmembrane transporter activity","2.385e-05",12
+"GO_MF","endopeptidase inhibitor activity","1.788e-02",11
+"GO_MF","proton-transporting ATPase activity, rotational mechanism","5.397e-08",11
+"GO_MF","ATPase activity, coupled to transmembrane movement of ions, rotational mechanism","5.397e-08",11
+"GO_MF","ATPase-coupled ion transmembrane transporter activity","5.397e-08",11
+"GO_MF","phosphatidylserine binding","3.665e-03",9
+"GO_MF","calcium-dependent phospholipid binding","3.159e-03",8
+"GO_MF","S100 protein binding","6.472e-03",5
+"GO_MF","lipase inhibitor activity","3.159e-03",5
+"GO_MF","phospholipase inhibitor activity","5.879e-04",5
+"GO_MF","carbonyl reductase (NADPH) activity","1.432e-02",4
+"Hallmark","Hallmark Complement","6.463e-03",19
+"Hallmark","Hallmark Xenobiotic Metabolism","3.899e-02",17
+"Hallmark","Hallmark Estrogen Response Late","1.099e-01",16
+"Hallmark","Hallmark IL2 Stat5 Signaling","1.220e-01",15
+"Hallmark","Hallmark Coagulation","6.388e-03",15
+"Hallmark","Hallmark Kras Signaling UP","1.627e-01",14
+"Hallmark","Hallmark Apoptosis","1.627e-01",13
+"Hallmark","Hallmark Interferon Alpha Response","1.133e-01",10
+"Hallmark","Hallmark Cholesterol Homeostasis","1.627e-01",8
+"Hallmark","Hallmark Hedgehog Signaling","3.899e-02",6
+"KEGG","Human papillomavirus infection - Mus musculus (house mouse)","3.571e-02",26
+"KEGG","Lysosome biogenesis - Mus musculus (house mouse)","1.653e-01",20
+"KEGG","Phagocytosis - Mus musculus (house mouse)","1.653e-01",17
+"KEGG","Axon guidance - Mus musculus (house mouse)","1.436e-01",16
+"KEGG","Hormone signaling - Mus musculus (house mouse)","5.654e-03",16
+"KEGG","Rheumatoid arthritis - Mus musculus (house mouse)","1.847e-06",15
+"KEGG","Chemokine signaling pathway - Mus musculus (house mouse)","1.063e-01",14
+"KEGG","Oxidative phosphorylation - Mus musculus (house mouse)","1.205e-01",13
+"KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)","1.205e-01",12
+"KEGG","Synaptic vesicle cycle - Mus musculus (house mouse)","3.888e-03",11
+"KEGG","Collecting duct acid secretion - Mus musculus (house mouse)","1.657e-06",11
+"KEGG","Endocrine and other factor-regulated calcium reabsorption - Mus musculus (house mouse)","1.205e-01",8
+"KEGG","Fc epsilon RI signaling pathway - Mus musculus (house mouse)","1.973e-01",7
+"KEGG","Renin-angiotensin system - Mus musculus (house mouse)","5.122e-03",7
+"KEGG","Taste transduction - Mus musculus (house mouse)","1.653e-01",5
+"MSigDB_C2_Curated","Naba Matrisome","5.998e-06",46
+"MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN","2.186e-05",40
+"MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8","4.842e-05",38
+"MSigDB_C2_Curated","Naba Matrisome Associated","5.998e-06",37
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","6.842e-05",35
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","2.059e-04",29
+"MSigDB_C2_Curated","LI Wilms Tumor VS Fetal Kidney 1 UP","1.111e-05",26
+"MSigDB_C2_Curated","Reactome ION Channel Transport","1.111e-05",22
+"MSigDB_C2_Curated","Mclachlan Dental Caries UP","1.233e-04",20
+"MSigDB_C2_Curated","Naba ECM Affiliated","1.111e-05",16
+"MSigDB_C2_Curated","LIU Vav3 Prostate Carcinogenesis UP","1.868e-05",15
+"MSigDB_C2_Curated","Kegg Epithelial Cell Signaling in Helicobacter Pylori Infection","1.111e-05",15
+"MSigDB_C2_Curated","Reactome Signaling by Insulin Receptor","9.595e-05",14
+"MSigDB_C2_Curated","WP Proximal Tubule Transport","6.762e-06",14
+"MSigDB_C2_Curated","LEE Liver Cancer Acox1 UP","1.720e-04",13
+"MSigDB_C2_Curated","Kegg Vibrio Cholerae Infection","1.868e-05",13
+"MSigDB_C2_Curated","Reactome Insulin Receptor Recycling","6.978e-07",12
+"MSigDB_C2_Curated","Reactome Transferrin Endocytosis and Recycling","6.978e-07",12
+"MSigDB_C2_Curated","Reactome ROS and RNS Production in Phagocytes","5.164e-06",11
+"MSigDB_C2_Curated","Reactome Regulation of Mitf M Dependent Genes Involved in Lysosome Biogenesis and Autophagy","3.686e-05",8
+"Reactome","Reactome Transport of Small Molecules","1.386e-04",46
+"Reactome","Reactome Hemostasis","8.273e-03",34
+"Reactome","Reactome ION Channel Transport","8.603e-06",22
+"Reactome","Reactome Gpcr Ligand Binding","4.593e-03",16
+"Reactome","Reactome G Alpha I Signalling Events","1.248e-02",15
+"Reactome","Reactome Signaling by Insulin Receptor","1.386e-04",13
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","1.915e-02",12
+"Reactome","Reactome Iron Uptake and Transport","1.414e-04",12
+"Reactome","Reactome Insulin Receptor Recycling","2.215e-07",12
+"Reactome","Reactome Transferrin Endocytosis and Recycling","2.215e-07",12
+"Reactome","Reactome ROS and RNS Production in Phagocytes","1.564e-06",11
+"Reactome","Reactome Integration of Energy Metabolism","1.894e-02",10
+"Reactome","Reactome Amino Acids Regulate Mtorc1","6.665e-03",10
+"Reactome","Reactome Regulation of Insulin Secretion","5.101e-03",10
+"Reactome","Reactome Extra Nuclear Estrogen Signaling","4.931e-02",9
+"Reactome","Reactome Peptide Ligand Binding Receptors","1.678e-02",9
+"Reactome","Reactome Aquaporin Mediated Transport","3.074e-03",8
+"Reactome","Reactome Glucagon Like Peptide 1 Glp1 Regulates Insulin Secretion","1.412e-03",8
+"Reactome","Reactome Ephb Mediated Forward Signaling","3.458e-02",7
+"Reactome","Reactome Vasopressin Regulates Renal Water Homeostasis via Aquaporins","1.007e-02",7
+"WikiPathways","WP Metapathway Biotransformation","7.148e-02",12
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.121e-02",7
+"WikiPathways","WP Oxidation by Cytochrome P450","3.768e-02",6
+"WikiPathways","WP Microglia Pathogen Phagocytosis Pathway","8.875e-02",5

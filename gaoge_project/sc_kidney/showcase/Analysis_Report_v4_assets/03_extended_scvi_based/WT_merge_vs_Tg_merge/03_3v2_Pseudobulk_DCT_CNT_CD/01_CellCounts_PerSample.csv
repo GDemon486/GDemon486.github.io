@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","DCT_CNT_CD",1450,1450,0,1450,TRUE
+"TgS854","Tg","DCT_CNT_CD",1738,1738,0,1738,TRUE
+"TgS855","Tg","DCT_CNT_CD",1089,1089,0,1089,TRUE
+"WT6856","WT","DCT_CNT_CD",1758,1758,0,1758,TRUE
+"WTB3","WT","DCT_CNT_CD",1847,1847,0,1847,TRUE

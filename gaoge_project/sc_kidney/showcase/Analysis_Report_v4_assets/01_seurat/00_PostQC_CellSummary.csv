@@ -1,0 +1,6 @@
+sample_id,group,post_qc_cells,detected_genes,median_nFeature_RNA,median_nCount_RNA,median_percent_mt,mean_percent_mt
+TgB1B12,Tg,5944,22930,2039,5296.5,22.28,22.38
+TgS854,Tg,7131,22893,2058,5438,24.13,23.91
+TgS855,Tg,4251,22036,1960,5288,27.03,26.02
+WT6856,WT,5386,22378,2225,6140,26.43,25.5
+WTB3,WT,5568,22187,1917,5011,26.22,25.35

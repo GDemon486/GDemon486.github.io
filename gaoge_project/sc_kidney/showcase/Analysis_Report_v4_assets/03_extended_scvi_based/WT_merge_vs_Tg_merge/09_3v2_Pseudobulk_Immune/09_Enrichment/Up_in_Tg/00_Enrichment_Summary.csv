@@ -1,0 +1,123 @@
+"method","pathway","fdr","count"
+"GO_BP","regulation of locomotion","2.563e-02",32
+"GO_BP","regulation of cell motility","3.607e-02",31
+"GO_BP","import into cell","4.197e-02",29
+"GO_BP","positive regulation of locomotion","4.197e-02",22
+"GO_BP","positive regulation of cell motility","3.607e-02",22
+"GO_BP","small GTPase-mediated signal transduction","1.372e-02",20
+"GO_BP","monoatomic ion homeostasis","1.968e-02",18
+"GO_BP","monoatomic cation homeostasis","1.738e-02",18
+"GO_BP","receptor-mediated endocytosis","2.645e-03",18
+"GO_BP","taxis","3.607e-02",16
+"GO_BP","chemotaxis","3.607e-02",16
+"GO_BP","cell chemotaxis","1.424e-02",15
+"GO_BP","receptor internalization","1.968e-02",11
+"GO_BP","integrin-mediated signaling pathway","1.372e-02",10
+"GO_BP","antigen processing and presentation of peptide antigen","1.372e-02",8
+"GO_BP","antigen processing and presentation of exogenous antigen","1.372e-02",7
+"GO_BP","antigen processing and presentation of exogenous peptide antigen","9.068e-03",7
+"GO_BP","antigen processing and presentation of peptide or polysaccharide antigen via MHC class II","1.424e-02",6
+"GO_BP","antigen processing and presentation of peptide antigen via MHC class II","1.372e-02",6
+"GO_BP","antigen processing and presentation of exogenous peptide antigen via MHC class II","9.066e-03",6
+"GO_CC","plasma membrane region","6.365e-05",34
+"GO_CC","cell surface","1.132e-07",34
+"GO_CC","extracellular region","1.396e-04",31
+"GO_CC","extracellular space","6.365e-05",27
+"GO_CC","vacuole","1.069e-02",23
+"GO_CC","side of membrane","1.064e-02",21
+"GO_CC","lysosome","8.763e-03",21
+"GO_CC","lytic vacuole","8.763e-03",21
+"GO_CC","external side of plasma membrane","6.365e-05",19
+"GO_CC","apical part of cell","9.419e-03",18
+"GO_CC","plasma membrane protein complex","3.678e-02",15
+"GO_CC","late endosome","5.240e-02",13
+"GO_CC","membrane microdomain","5.030e-02",13
+"GO_CC","membrane raft","5.030e-02",13
+"GO_CC","synaptic membrane","3.678e-02",12
+"GO_CC","cell projection membrane","5.240e-02",11
+"GO_CC","actin-based cell projection","5.030e-02",10
+"GO_CC","postsynaptic membrane","4.714e-02",9
+"GO_CC","caveola","5.240e-02",6
+"GO_CC","MHC class II protein complex","5.133e-02",3
+"GO_MF","signaling receptor binding","2.319e-02",31
+"GO_MF","lipid binding","8.681e-02",21
+"GO_MF","molecular transducer activity","4.847e-02",18
+"GO_MF","signaling receptor activity","4.847e-02",18
+"GO_MF","nucleoside-triphosphatase regulator activity","8.681e-02",16
+"GO_MF","GTPase regulator activity","8.681e-02",16
+"GO_MF","phospholipid binding","7.980e-02",16
+"GO_MF","cell adhesion molecule binding","4.880e-02",12
+"GO_MF","G protein-coupled receptor binding","7.980e-02",10
+"GO_MF","peptide binding","1.200e-01",9
+"GO_MF","sulfur compound binding","8.681e-02",8
+"GO_MF","cytokine activity","8.681e-02",6
+"GO_MF","G protein-coupled receptor activity","8.681e-02",6
+"GO_MF","proteoglycan binding","7.871e-03",6
+"GO_MF","monosaccharide binding","1.200e-01",5
+"GO_MF","phosphatidylserine binding","8.681e-02",5
+"GO_MF","chemokine activity","8.681e-02",4
+"GO_MF","immunoglobulin binding","7.980e-02",4
+"GO_MF","IgG binding","2.592e-02",4
+"GO_MF","MHC class II protein complex binding","1.037e-01",3
+"Hallmark","Hallmark Complement","7.944e-03",13
+"Hallmark","Hallmark Coagulation","1.257e-03",9
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","1.595e-01",7
+"Hallmark","Hallmark Angiogenesis","1.581e-02",4
+"KEGG","Phagocytosis - Mus musculus (house mouse)","7.150e-02",12
+"KEGG","Lysosome biogenesis - Mus musculus (house mouse)","7.150e-02",11
+"KEGG","Tuberculosis - Mus musculus (house mouse)","1.063e-01",9
+"KEGG","Efferocytosis - Mus musculus (house mouse)","1.192e-01",8
+"KEGG","Staphylococcus aureus infection - Mus musculus (house mouse)","1.753e-04",8
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","1.193e-01",7
+"KEGG","Rheumatoid arthritis - Mus musculus (house mouse)","5.643e-02",7
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","5.643e-02",7
+"KEGG","Antigen processing and presentation - Mus musculus (house mouse)","3.330e-02",7
+"KEGG","Systemic lupus erythematosus - Mus musculus (house mouse)","1.754e-02",7
+"KEGG","Mineral absorption - Mus musculus (house mouse)","3.330e-02",5
+"KEGG","Complement and coagulation cascades - Mus musculus (house mouse)","1.495e-02",5
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","8.939e-02",4
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","8.939e-02",4
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","8.297e-02",4
+"KEGG","Allograft rejection - Mus musculus (house mouse)","7.150e-02",4
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","5.643e-02",4
+"KEGG","Intestinal immune network for IgA production - Mus musculus (house mouse)","5.643e-02",4
+"KEGG","Asthma - Mus musculus (house mouse)","1.495e-02",4
+"KEGG","Arginine and proline metabolism - Mus musculus (house mouse)","1.365e-01",3
+"MSigDB_C2_Curated","Fulcher Inflammatory Response Lectin VS LPS DN","1.690e-06",29
+"MSigDB_C2_Curated","Rutella Response to HGF VS Csf2rb and IL4 UP","1.433e-05",26
+"MSigDB_C2_Curated","Rutella Response to HGF UP","1.738e-04",23
+"MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP","6.987e-13",22
+"MSigDB_C2_Curated","Heller Hdac Targets Silenced by Methylation UP","1.738e-04",19
+"MSigDB_C2_Curated","Jiang Melanoma Trm4","6.932e-05",19
+"MSigDB_C2_Curated","Heller Silenced by Methylation UP","1.446e-05",18
+"MSigDB_C2_Curated","Naba Matrisome","3.620e-04",17
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","7.989e-05",17
+"MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 8D DN","1.022e-06",17
+"MSigDB_C2_Curated","Naba Matrisome Associated","1.513e-04",16
+"MSigDB_C2_Curated","Verhaak AML with Npm1 Mutated UP","1.637e-05",16
+"MSigDB_C2_Curated","LI Wilms Tumor VS Fetal Kidney 1 UP","1.832e-04",15
+"MSigDB_C2_Curated","Tonks Targets of Runx1 Runx1t1 Fusion HSC UP","1.738e-04",14
+"MSigDB_C2_Curated","Markey RB1 Chronic LOF DN","2.936e-05",14
+"MSigDB_C2_Curated","Manne Covid19 Combined Cohort VS Healthy Donor Platelets DN","6.932e-05",13
+"MSigDB_C2_Curated","Takeda Targets of Nup98 Hoxa9 Fusion 10D DN","1.239e-05",13
+"MSigDB_C2_Curated","Lian Lipa Targets 6M","5.937e-05",11
+"MSigDB_C2_Curated","Lian Lipa Targets 3M","1.578e-05",11
+"MSigDB_C2_Curated","LEE Aging Cerebellum UP","3.620e-04",10
+"Reactome","Reactome Innate Immune System","3.106e-02",30
+"Reactome","Reactome Neutrophil Degranulation","7.630e-02",18
+"Reactome","Reactome Signaling by Gpcr","4.967e-02",13
+"Reactome","Reactome MHC Class II Antigen Presentation","4.967e-02",8
+"Reactome","Reactome Gpcr Ligand Binding","4.575e-02",8
+"Reactome","Reactome Cdc42 Gtpase Cycle","9.342e-02",7
+"Reactome","Reactome Extracellular Matrix Organization","8.831e-02",7
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","7.630e-02",7
+"Reactome","Reactome Rhog Gtpase Cycle","1.332e-01",6
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","7.630e-02",6
+"Reactome","Reactome Peptide Ligand Binding Receptors","3.106e-02",6
+"Reactome","Reactome Complement Cascade","1.872e-02",5
+"Reactome","Reactome Chemokine Receptors Bind Chemokines","8.831e-02",4
+"Reactome","Reactome GAP Junction Degradation","9.342e-02",3
+"Reactome","Reactome Trafficking and Processing of Endosomal TLR","7.788e-02",3
+"Reactome","Reactome Initial Triggering of Complement","4.666e-02",3
+"Reactome","Reactome ECM Proteoglycans","4.666e-02",3
+"WikiPathways","WP Complement and Coagulation Cascades","5.558e-03",5

@@ -1,0 +1,45 @@
+"method","pathway","fdr","count"
+"GO_MF","actin binding","9.774e-02",20
+"GO_MF","metal ion transmembrane transporter activity","7.007e-02",15
+"GO_MF","GTPase activator activity","1.990e-01",14
+"GO_MF","secondary active transmembrane transporter activity","1.060e-01",13
+"GO_MF","symporter activity","4.102e-03",11
+"GO_MF","solute:monoatomic cation symporter activity","6.955e-03",9
+"GO_MF","sodium ion transmembrane transporter activity","7.007e-02",8
+"GO_MF","amino acid transmembrane transporter activity","7.007e-02",7
+"GO_MF","solute:sodium symporter activity","7.007e-02",6
+"GO_MF","L-amino acid transmembrane transporter activity","7.007e-02",6
+"GO_MF","neutral L-amino acid transmembrane transporter activity","7.007e-02",5
+"GO_MF","amino acid:monoatomic cation symporter activity","4.102e-03",5
+"GO_MF","amino acid:sodium symporter activity","4.102e-03",5
+"GO_MF","phospholipase binding","1.990e-01",4
+"GO_MF","organic acid:sodium symporter activity","7.007e-02",4
+"GO_MF","acidic amino acid transmembrane transporter activity","1.990e-01",3
+"GO_MF","basic amino acid transmembrane transporter activity","1.615e-01",3
+"GO_MF","L-arginine transmembrane transporter activity","1.104e-01",3
+"GO_MF","L-glutamate transmembrane transporter activity","8.082e-02",3
+"Hallmark","Hallmark Estrogen Response Early","1.063e-01",11
+"Hallmark","Hallmark Tnfa Signaling via Nfkb","1.063e-01",11
+"Hallmark","Hallmark Myogenesis","1.063e-01",10
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","1.063e-01",9
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","3.567e-07",47
+"MSigDB_C2_Curated","Zwang Transiently UP by 2ND EGF Pulse Only","8.707e-02",28
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","1.696e-02",28
+"MSigDB_C2_Curated","Lindgren Bladder Cancer Cluster 1 DN","2.890e-02",21
+"MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP","7.646e-02",20
+"MSigDB_C2_Curated","Perez TP63 Targets","6.949e-02",17
+"MSigDB_C2_Curated","Wang Smarce1 Targets UP","5.726e-02",17
+"MSigDB_C2_Curated","Durand Stroma S UP","1.340e-01",14
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 UP","1.340e-01",14
+"MSigDB_C2_Curated","Phong TNF Response via P38 Partial","8.707e-02",13
+"MSigDB_C2_Curated","Katsanou Elavl1 Targets UP","5.726e-02",13
+"MSigDB_C2_Curated","Blanco Melo Mers COV Infection Mcr5 Cells UP","1.340e-01",12
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP","3.784e-02",12
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","7.450e-02",11
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT UP Blocked by Fzd8crd","5.726e-02",10
+"MSigDB_C2_Curated","Naba ECM Regulators","1.048e-01",9
+"MSigDB_C2_Curated","LIM Mammary Luminal Mature DN","6.949e-02",9
+"MSigDB_C2_Curated","Kanai YAP TAZ UP","6.949e-02",8
+"MSigDB_C2_Curated","Reactome SLC Mediated Transport of Amino Acids","1.696e-02",6
+"MSigDB_C2_Curated","LEI Hoxc8 Targets DN","3.377e-02",5
+"Reactome","Reactome SLC Mediated Transport of Amino Acids","6.908e-03",6

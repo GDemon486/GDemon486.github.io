@@ -1,0 +1,61 @@
+"cell_type","sample_id","n_cells"
+"CNT/CD","TgB1B12",955
+"DCT","TgB1B12",577
+"Endothelial cell","TgB1B12",1396
+"Fibroblast/Myofibroblast","TgB1B12",150
+"Immune","TgB1B12",144
+"LOH","TgB1B12",253
+"Mesangial cell","TgB1B12",146
+"PEC","TgB1B12",112
+"Pericyte/VSMC","TgB1B12",367
+"Podocyte","TgB1B12",35
+"PT","TgB1B12",687
+"TAL","TgB1B12",1122
+"CNT/CD","TgS854",1268
+"DCT","TgS854",499
+"Endothelial cell","TgS854",1207
+"Fibroblast/Myofibroblast","TgS854",58
+"Immune","TgS854",355
+"LOH","TgS854",314
+"Mesangial cell","TgS854",128
+"PEC","TgS854",119
+"Pericyte/VSMC","TgS854",493
+"Podocyte","TgS854",58
+"PT","TgS854",1113
+"TAL","TgS854",1519
+"CNT/CD","TgS855",671
+"DCT","TgS855",441
+"Endothelial cell","TgS855",913
+"Fibroblast/Myofibroblast","TgS855",79
+"Immune","TgS855",125
+"LOH","TgS855",168
+"Mesangial cell","TgS855",101
+"PEC","TgS855",69
+"Pericyte/VSMC","TgS855",275
+"Podocyte","TgS855",31
+"PT","TgS855",336
+"TAL","TgS855",1042
+"CNT/CD","WT6856",834
+"DCT","WT6856",917
+"Endothelial cell","WT6856",1093
+"Fibroblast/Myofibroblast","WT6856",7
+"Immune","WT6856",141
+"LOH","WT6856",195
+"Mesangial cell","WT6856",104
+"PEC","WT6856",101
+"Pericyte/VSMC","WT6856",277
+"Podocyte","WT6856",38
+"PT","WT6856",84
+"TAL","WT6856",1595
+"CNT/CD","WTB3",952
+"DCT","WTB3",898
+"Endothelial cell","WTB3",1206
+"Fibroblast/Myofibroblast","WTB3",16
+"Immune","WTB3",97
+"LOH","WTB3",190
+"Mesangial cell","WTB3",71
+"PEC","WTB3",103
+"Pericyte/VSMC","WTB3",367
+"Podocyte","WTB3",19
+"PT","WTB3",485
+"TAL","WTB3",1164

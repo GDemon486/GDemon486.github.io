@@ -1,0 +1,128 @@
+"method","pathway","fdr","count"
+"GO_BP","cell-cell adhesion","5.014e-04",48
+"GO_BP","metal ion transport","5.014e-04",45
+"GO_BP","actin cytoskeleton organization","1.591e-02",44
+"GO_BP","leukocyte migration","1.591e-02",23
+"GO_BP","renal system process","3.243e-07",21
+"GO_BP","neuron projection guidance","5.977e-03",20
+"GO_BP","axon guidance","5.977e-03",20
+"GO_BP","myeloid leukocyte migration","8.977e-03",18
+"GO_BP","sodium ion transport","7.821e-03",18
+"GO_BP","regulation of leukocyte migration","1.833e-02",17
+"GO_BP","positive regulation of monoatomic ion transport","1.833e-02",16
+"GO_BP","granulocyte migration","1.854e-02",13
+"GO_BP","positive regulation of cation transmembrane transport","1.134e-02",13
+"GO_BP","cell recognition","7.809e-03",13
+"GO_BP","renal absorption","4.523e-05",12
+"GO_BP","insulin-like growth factor receptor signaling pathway","1.833e-02",9
+"GO_BP","excretion","5.977e-03",7
+"GO_BP","renal tubular secretion","9.215e-03",6
+"GO_BP","retinal ganglion cell axon guidance","9.215e-03",6
+"GO_BP","monocyte extravasation","1.299e-02",4
+"GO_CC","extracellular space","1.136e-06",54
+"GO_CC","cell surface","6.341e-07",49
+"GO_CC","anchoring junction","3.717e-03",44
+"GO_CC","apical part of cell","7.749e-05",41
+"GO_CC","apical plasma membrane","2.114e-05",36
+"GO_CC","cell-cell junction","9.397e-03",33
+"GO_CC","side of membrane","1.446e-02",30
+"GO_CC","plasma membrane protein complex","4.806e-03",27
+"GO_CC","basal part of cell","5.560e-03",24
+"GO_CC","basal plasma membrane","6.262e-03",23
+"GO_CC","membrane microdomain","1.446e-02",22
+"GO_CC","basolateral plasma membrane","4.806e-03",22
+"GO_CC","membrane raft","2.717e-02",21
+"GO_CC","external encapsulating structure","1.359e-02",21
+"GO_CC","extracellular matrix","1.345e-02",20
+"GO_CC","receptor complex","2.369e-02",19
+"GO_CC","external side of plasma membrane","6.262e-03",18
+"GO_CC","presynaptic membrane","1.672e-02",15
+"GO_CC","sarcolemma","5.518e-03",15
+"GO_CC","monoatomic ion channel complex","1.446e-02",13
+"GO_MF","molecular transducer activity","3.639e-05",37
+"GO_MF","signaling receptor activity","3.639e-05",37
+"GO_MF","signaling receptor regulator activity","1.922e-03",24
+"GO_MF","cell adhesion molecule binding","7.346e-04",24
+"GO_MF","transmembrane signaling receptor activity","1.104e-02",22
+"GO_MF","signaling receptor activator activity","3.956e-02",19
+"GO_MF","metal ion transmembrane transporter activity","3.040e-02",19
+"GO_MF","receptor ligand activity","3.040e-02",19
+"GO_MF","monoatomic ion channel activity","3.370e-02",15
+"GO_MF","gated channel activity","3.125e-03",13
+"GO_MF","monoatomic cation channel activity","3.374e-02",12
+"GO_MF","symporter activity","4.035e-02",10
+"GO_MF","voltage-gated channel activity","1.922e-03",10
+"GO_MF","voltage-gated monoatomic ion channel activity","1.922e-03",10
+"GO_MF","voltage-gated monoatomic cation channel activity","3.023e-04",9
+"GO_MF","cell adhesion mediator activity","3.040e-02",8
+"GO_MF","solute:sodium symporter activity","4.035e-02",7
+"GO_MF","cell-cell adhesion mediator activity","3.956e-02",6
+"GO_MF","potassium channel activity","3.374e-02",6
+"GO_MF","voltage-gated potassium channel activity","2.978e-03",6
+"Hallmark","Hallmark IL2 Stat5 Signaling","1.68e-01",13
+"Hallmark","Hallmark Interferon Gamma Response","1.68e-01",13
+"Hallmark","Hallmark Estrogen Response Late","1.68e-01",13
+"Hallmark","Hallmark Apoptosis","1.68e-01",13
+"Hallmark","Hallmark Kras Signaling UP","1.68e-01",13
+"Hallmark","Hallmark Complement","1.68e-01",12
+"Hallmark","Hallmark Coagulation","1.68e-01",8
+"KEGG","MAPK signaling pathway - Mus musculus (house mouse)","6.436e-02",20
+"KEGG","Regulation of actin cytoskeleton - Mus musculus (house mouse)","9.642e-03",20
+"KEGG","Axon guidance - Mus musculus (house mouse)","9.642e-03",18
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","3.731e-04",14
+"KEGG","Calcium signaling pathway - Mus musculus (house mouse)","6.436e-02",12
+"KEGG","Adrenergic signaling in cardiomyocytes - Mus musculus (house mouse)","6.067e-02",12
+"KEGG","Cornified envelope formation - Mus musculus (house mouse)","6.436e-02",11
+"KEGG","Hormone signaling - Mus musculus (house mouse)","6.436e-02",10
+"KEGG","Inflammatory mediator regulation of TRP channels - Mus musculus (house mouse)","3.343e-02",10
+"KEGG","Long-term potentiation - Mus musculus (house mouse)","3.220e-02",9
+"KEGG","Gap junction - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","B cell receptor signaling pathway - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","Dilated cardiomyopathy - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","Natural killer cell mediated cytotoxicity - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","Serotonergic synapse - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","VEGF signaling pathway - Mus musculus (house mouse)","6.436e-02",8
+"KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)","6.410e-02",8
+"KEGG","Fc epsilon RI signaling pathway - Mus musculus (house mouse)","6.436e-02",7
+"KEGG","Gastric acid secretion - Mus musculus (house mouse)","6.436e-02",7
+"KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)","6.436e-02",7
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","1.011e-06",56
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","7.118e-14",56
+"MSigDB_C2_Curated","Benporath Suz12 Targets","2.192e-13",55
+"MSigDB_C2_Curated","Wong Adult Tissue Stem Module","1.624e-04",49
+"MSigDB_C2_Curated","Flechner Biopsy Kidney Transplant Rejected VS OK DN","5.480e-05",49
+"MSigDB_C2_Curated","Benporath EED Targets","9.339e-09",49
+"MSigDB_C2_Curated","Gozgit Esr1 Targets DN","4.976e-05",48
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","6.406e-05",39
+"MSigDB_C2_Curated","LIU Prostate Cancer DN","1.952e-05",37
+"MSigDB_C2_Curated","Schaeffer Prostate Development 48hr UP","1.624e-04",35
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","4.219e-07",35
+"MSigDB_C2_Curated","Naba Matrisome","4.976e-05",34
+"MSigDB_C2_Curated","Jinesh Blebbishield to Immune Cell Fusion Pbshms DN","3.617e-05",31
+"MSigDB_C2_Curated","Benporath Prc2 Targets","3.242e-08",31
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Early DN","9.339e-09",31
+"MSigDB_C2_Curated","Naba Matrisome Associated","4.976e-05",28
+"MSigDB_C2_Curated","Oishi Cholangioma Stem Cell Like DN","3.661e-06",27
+"MSigDB_C2_Curated","Mcbryan Pubertal Breast 3 4WK UP","1.011e-06",26
+"MSigDB_C2_Curated","Wang MLL Targets","7.024e-05",23
+"MSigDB_C2_Curated","Servitja Islet Hnf1a Targets UP","7.024e-05",17
+"Reactome","Reactome Hemostasis","5.560e-02",28
+"Reactome","Reactome Signaling by Gpcr","3.725e-03",25
+"Reactome","Reactome Platelet Activation Signaling and Aggregation","5.560e-02",18
+"Reactome","Reactome Neuronal System","1.634e-01",13
+"Reactome","Reactome Gpcr Ligand Binding","3.725e-03",12
+"Reactome","Reactome G Alpha Q Signalling Events","5.560e-02",11
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","1.639e-01",10
+"Reactome","Reactome Signaling by Insulin Receptor","1.661e-01",8
+"Reactome","Reactome Integration of Energy Metabolism","1.008e-01",8
+"Reactome","Reactome Cardiac Conduction","1.661e-01",7
+"Reactome","Reactome Regulation of Insulin Secretion","1.008e-01",7
+"Reactome","Reactome Potassium Channels","4.896e-02",6
+"Reactome","Reactome Keratinization","1.400e-01",5
+"Reactome","Reactome Formation of THE Cornified Envelope","1.400e-01",5
+"Reactome","Reactome Dap12 Interactions","1.023e-01",5
+"Reactome","Reactome Class B 2 Secretin Family Receptors","1.023e-01",5
+"Reactome","Reactome Pi3k Events in Erbb4 Signaling","1.550e-01",3
+"Reactome","Reactome Xenobiotics","1.023e-01",3
+"WikiPathways","WP Spinal Cord Injury","5.576e-02",10
+"WikiPathways","WP Microglia Pathogen Phagocytosis Pathway","1.277e-01",5

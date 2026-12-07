@@ -1,0 +1,62 @@
+"method","pathway","fdr","count"
+"GO_BP","response to interferon-beta","3.941e-02",8
+"GO_CC","cell surface","1.251e-02",26
+"GO_CC","apical part of cell","1.091e-02",24
+"GO_CC","external encapsulating structure","2.526e-05",24
+"GO_CC","side of membrane","1.566e-02",22
+"GO_CC","extracellular matrix","8.556e-05",22
+"GO_CC","apical plasma membrane","1.251e-02",20
+"GO_CC","basal part of cell","1.992e-02",16
+"GO_CC","basal plasma membrane","3.263e-02",15
+"GO_CC","basolateral plasma membrane","3.392e-02",14
+"GO_CC","external side of plasma membrane","1.368e-01",11
+"GO_CC","late endosome membrane","1.368e-01",10
+"GO_CC","brush border","1.378e-01",8
+"GO_CC","basement membrane","1.920e-01",7
+"GO_CC","clathrin-coated pit","1.026e-01",7
+"GO_CC","endocytic vesicle membrane","5.654e-02",7
+"GO_CC","brush border membrane","1.082e-01",6
+"GO_CC","laminin network","1.920e-01",3
+"GO_CC","non-collagenous component of basement membrane","1.920e-01",3
+"GO_CC","laminin trimer","1.920e-01",3
+"GO_MF","calcium ion binding","9.783e-02",19
+"GO_MF","metal ion transmembrane transporter activity","1.154e-01",14
+"GO_MF","calcium-dependent protein binding","1.694e-02",8
+"GO_MF","monooxygenase activity","1.206e-02",8
+"GO_MF","oxidoreductase activity, acting on peroxide as acceptor","1.827e-01",5
+"GO_MF","peroxidase activity","1.520e-01",5
+"GO_MF","xenobiotic transmembrane transporter activity","5.567e-02",5
+"GO_MF","glutathione peroxidase activity","9.783e-02",4
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","1.030e-02",15
+"Hallmark","Hallmark Interferon Gamma Response","4.467e-02",12
+"Hallmark","Hallmark Interferon Alpha Response","1.030e-02",10
+"Hallmark","Hallmark Inflammatory Response","8.110e-02",9
+"Hallmark","Hallmark Coagulation","4.467e-02",8
+"KEGG","Cytokine-cytokine receptor interaction - Mus musculus (house mouse)","4.733e-02",9
+"KEGG","Cornified envelope formation - Mus musculus (house mouse)","1.836e-01",8
+"KEGG","Bile secretion - Mus musculus (house mouse)","4.687e-02",7
+"KEGG","Drug metabolism - cytochrome P450 - Mus musculus (house mouse)","1.926e-01",4
+"KEGG","Taurine and hypotaurine metabolism - Mus musculus (house mouse)","1.926e-01",3
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","3.882e-05",31
+"MSigDB_C2_Curated","Naba Matrisome","9.052e-06",30
+"MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN","1.191e-04",28
+"MSigDB_C2_Curated","Fulcher Inflammatory Response Lectin VS LPS DN","3.706e-04",24
+"MSigDB_C2_Curated","Colina Targets of 4ebp1 and 4ebp2","3.598e-04",22
+"MSigDB_C2_Curated","Naba Matrisome Associated","7.175e-05",22
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","1.236e-05",21
+"MSigDB_C2_Curated","Verhaak Glioblastoma Mesenchymal","3.214e-06",19
+"MSigDB_C2_Curated","Wallace Prostate Cancer Race UP","1.666e-06",19
+"MSigDB_C2_Curated","Blanco Melo Respiratory Syncytial Virus Infection A594 Cells UP","5.365e-05",17
+"MSigDB_C2_Curated","Heller Silenced by Methylation UP","2.801e-04",16
+"MSigDB_C2_Curated","Petrova Endothelium Lymphatic VS Blood DN","5.504e-05",16
+"MSigDB_C2_Curated","Gaussmann MLL AF4 Fusion Targets F UP","7.599e-04",15
+"MSigDB_C2_Curated","XIE ST HSC S1pr3 OE UP","3.882e-05",15
+"MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP","2.801e-04",14
+"MSigDB_C2_Curated","Hsiao Liver Specific Genes","3.654e-04",13
+"MSigDB_C2_Curated","Naba Secreted Factors","5.244e-04",12
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","4.885e-04",12
+"MSigDB_C2_Curated","Hecker Ifnb1 Targets","4.476e-05",10
+"MSigDB_C2_Curated","Naba Matrisome Hgsoc Omental Metastasis","7.771e-04",8
+"WikiPathways","WP Metapathway Biotransformation","1.066e-01",7
+"WikiPathways","WP Oxidative Stress and Redox Pathway","1.066e-01",7
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.066e-01",4

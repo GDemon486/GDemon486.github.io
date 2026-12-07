@@ -1,0 +1,61 @@
+"method","pathway","fdr","count"
+"GO_BP","tissue morphogenesis","5.395e-03",23
+"GO_BP","negative regulation of cell differentiation","6.633e-03",22
+"GO_BP","embryonic organ development","9.335e-03",18
+"GO_BP","renal system development","9.335e-03",16
+"GO_BP","kidney development","7.775e-03",16
+"GO_BP","kidney epithelium development","6.101e-03",11
+"GO_BP","mesonephros development","4.021e-03",10
+"GO_BP","nephron epithelium development","9.530e-03",9
+"GO_BP","mesonephric tubule development","5.395e-03",9
+"GO_BP","mesonephric epithelium development","5.395e-03",9
+"GO_BP","ureteric bud development","5.395e-03",9
+"GO_BP","kidney morphogenesis","9.953e-03",8
+"GO_BP","muscle organ morphogenesis","1.099e-02",7
+"GO_BP","cardiac ventricle morphogenesis","9.530e-03",7
+"GO_BP","muscle tissue morphogenesis","9.530e-03",7
+"GO_BP","mesonephric tubule morphogenesis","7.740e-03",7
+"GO_BP","ureteric bud morphogenesis","7.740e-03",7
+"GO_BP","cardiac muscle tissue morphogenesis","7.159e-03",7
+"GO_BP","ventricular cardiac muscle tissue morphogenesis","9.953e-03",6
+"GO_BP","activin receptor signaling pathway","6.633e-03",6
+"GO_MF","monoatomic ion transmembrane transporter activity","1.026e-01",15
+"GO_MF","transmembrane signaling receptor activity","9.612e-02",13
+"GO_MF","metal ion transmembrane transporter activity","7.452e-02",12
+"GO_MF","passive transmembrane transporter activity","7.452e-02",11
+"GO_MF","channel activity","7.452e-02",11
+"GO_MF","monoatomic ion channel activity","9.612e-02",10
+"GO_MF","ligand-gated channel activity","9.941e-02",6
+"GO_MF","ligand-gated monoatomic ion channel activity","9.612e-02",6
+"GO_MF","chemoattractant activity","7.452e-02",4
+"Hallmark","Hallmark Kras Signaling UP","1.548e-02",9
+"Hallmark","Hallmark Kras Signaling DN","2.341e-02",7
+"Hallmark","Hallmark TGF Beta Signaling","1.471e-01",4
+"Hallmark","Hallmark Hedgehog Signaling","1.471e-01",3
+"MSigDB_C2_Curated","Benporath Suz12 Targets","7.753e-03",21
+"MSigDB_C2_Curated","Benporath EED Targets","3.194e-02",20
+"MSigDB_C2_Curated","Naba Matrisome Associated","1.937e-01",12
+"MSigDB_C2_Curated","Perez TP63 Targets","1.444e-01",12
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","2.017e-03",12
+"MSigDB_C2_Curated","Mikkelsen MEF HCP with H3k27me3","3.194e-02",11
+"MSigDB_C2_Curated","Mikkelsen NPC HCP with H3k27me3","2.412e-02",10
+"MSigDB_C2_Curated","Perez TP53 and TP63 Targets","1.721e-01",9
+"MSigDB_C2_Curated","Plasari Tgfb1 Targets 10hr UP","1.279e-01",9
+"MSigDB_C2_Curated","Mikkelsen Mcv6 HCP with H3k27me3","1.229e-01",9
+"MSigDB_C2_Curated","Naba Secreted Factors","1.279e-01",8
+"MSigDB_C2_Curated","Vart Kshv Infection Angiogenic Markers UP","1.229e-01",8
+"MSigDB_C2_Curated","Mohankumar Hoxa1 Targets DN","8.482e-02",8
+"MSigDB_C2_Curated","Kondo Prostate Cancer with H3k27me3","1.937e-01",5
+"MSigDB_C2_Curated","Wiederschain Targets of Bmi1 and Pcgf2","1.554e-01",5
+"MSigDB_C2_Curated","WP Pluripotent Stem Cell Differentiation Pathway","1.759e-01",4
+"MSigDB_C2_Curated","WP Hair Follicle Development Organogenesis Stage 2 of 3","1.759e-01",4
+"MSigDB_C2_Curated","Pacher Targets of Igf1 and Igf2 UP","1.759e-01",4
+"MSigDB_C2_Curated","Braune Geist 20 Gene Notch SIG Breast Cancer","1.937e-01",3
+"WikiPathways","WP ESC Pluripotency Pathways","8.994e-02",6
+"WikiPathways","WP Cholesterol Metabolism with Bloch and Kandutschrussell Pathways","1.723e-01",4
+"WikiPathways","WP Tgfbeta Signaling Pathway","1.723e-01",4
+"WikiPathways","WP Heart Development","1.972e-01",3
+"WikiPathways","WP Omega3 Omega6 Fatty Acid Synthesis","8.472e-02",3
+"WikiPathways","WP Omega9 Fatty Acid Synthesis","8.472e-02",3
+"WikiPathways","WP Hypoxiadependent Proliferation of Myoblasts","8.472e-02",3
+"WikiPathways","WP Hypoxiadependent Selfrenewal of Myoblasts","1.867e-01",2

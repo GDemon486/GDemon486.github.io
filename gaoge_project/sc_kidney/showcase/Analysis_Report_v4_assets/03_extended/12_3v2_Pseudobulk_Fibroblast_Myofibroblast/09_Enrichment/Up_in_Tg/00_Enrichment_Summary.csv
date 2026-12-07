@@ -1,0 +1,60 @@
+"method","pathway","fdr","count"
+"GO_BP","defense response","1.585e-01",12
+"GO_BP","muscle structure development","1.585e-01",11
+"GO_BP","supramolecular fiber organization","1.585e-01",10
+"GO_BP","muscle cell differentiation","1.585e-01",9
+"GO_BP","myotube differentiation","1.585e-01",6
+"GO_BP","cell-cell fusion","1.585e-01",5
+"GO_BP","syncytium formation","1.585e-01",5
+"GO_BP","syncytium formation by plasma membrane fusion","1.585e-01",5
+"GO_BP","myoblast fusion","1.585e-01",5
+"GO_CC","extracellular region","1.062e-01",10
+"GO_CC","extracellular space","1.055e-01",9
+"GO_CC","cell surface","3.549e-02",9
+"GO_CC","supramolecular polymer","1.750e-01",8
+"GO_CC","cell body","1.611e-01",8
+"GO_CC","side of membrane","9.444e-02",7
+"GO_CC","ribosome","1.062e-01",6
+"GO_CC","secretory granule","8.336e-02",6
+"GO_CC","endocytic vesicle","3.351e-02",6
+"GO_CC","ribosomal subunit","1.158e-01",5
+"GO_CC","contractile muscle fiber","1.062e-01",5
+"GO_CC","cytosolic ribosome","1.062e-01",5
+"GO_CC","external side of plasma membrane","8.336e-02",5
+"GO_CC","phagocytic vesicle","2.933e-02",5
+"GO_CC","sarcolemma","1.062e-01",4
+"GO_CC","cytosolic small ribosomal subunit","1.611e-01",3
+"GO_CC","preribosome","1.062e-01",3
+"GO_CC","small-subunit processome","1.062e-01",3
+"GO_CC","autolysosome","1.062e-01",2
+"GO_CC","secondary lysosome","1.062e-01",2
+"GO_MF","protein domain specific binding","1.523e-01",10
+"GO_MF","structural molecule activity","3.593e-02",10
+"GO_MF","actin binding","4.152e-02",8
+"Hallmark","Hallmark Interferon Gamma Response","1.842e-01",4
+"KEGG","Dilated cardiomyopathy - Mus musculus (house mouse)","8.188e-02",4
+"KEGG","Hypertrophic cardiomyopathy - Mus musculus (house mouse)","8.188e-02",4
+"MSigDB_C2_Curated","Hsiao Housekeeping Genes","1.053e-04",15
+"MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4","1.203e-02",11
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","2.384e-04",11
+"MSigDB_C2_Curated","Jiang Melanoma Trm9 CD8","3.559e-02",10
+"MSigDB_C2_Curated","Dang Regulated by MYC DN","2.384e-04",10
+"MSigDB_C2_Curated","Carrilloreixach Mrs3 VS Lower Risk Hepatoblastoma DN","2.384e-04",9
+"MSigDB_C2_Curated","Kinsey Targets of Ewsr1 Flii Fusion DN","1.692e-02",8
+"MSigDB_C2_Curated","Tarte Plasma Cell VS Plasmablast UP","3.294e-02",7
+"MSigDB_C2_Curated","Senese Hdac1 and Hdac2 Targets DN","3.294e-02",6
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","9.917e-03",6
+"MSigDB_C2_Curated","MA RAT Aging UP","7.435e-03",6
+"MSigDB_C2_Curated","KIM Glis2 Targets UP","1.692e-02",5
+"MSigDB_C2_Curated","Jechlinger Epithelial to Mesenchymal Transition UP","3.294e-02",4
+"MSigDB_C2_Curated","Reactome Amyloid Fiber Formation","2.443e-02",4
+"MSigDB_C2_Curated","Lindvall Immortalized by Tert UP","1.827e-02",4
+"MSigDB_C2_Curated","Gnatenko Platelet Signature","1.827e-02",4
+"MSigDB_C2_Curated","Weinmann Adaptation to Hypoxia DN","7.435e-03",4
+"MSigDB_C2_Curated","Weinmann Adaptation to Hypoxia UP","5.319e-03",4
+"MSigDB_C2_Curated","WP Striated Muscle Contraction Pathway","3.559e-02",3
+"MSigDB_C2_Curated","Reactome Striated Muscle Contraction","1.526e-02",3
+"Reactome","Reactome Muscle Contraction","7.887e-02",5
+"Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell","5.578e-02",3
+"Reactome","Reactome Striated Muscle Contraction","4.726e-02",3
+"WikiPathways","WP Striated Muscle Contraction","7.318e-02",3

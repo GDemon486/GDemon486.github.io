@@ -1,0 +1,25 @@
+"method","pathway","fdr","count"
+"GO_BP","organic anion transport","2.641e-02",17
+"GO_BP","regulation of small molecule metabolic process","1.034e-01",15
+"GO_BP","organic acid transport","1.567e-01",12
+"GO_BP","carboxylic acid transport","1.567e-01",12
+"GO_BP","monocarboxylic acid transport","7.301e-03",11
+"GO_BP","axon ensheathment","1.567e-01",9
+"GO_BP","ensheathment of neurons","1.567e-01",9
+"GO_BP","myelination","1.567e-01",9
+"GO_BP","regulation of ketone metabolic process","1.034e-01",9
+"GO_BP","adenylate cyclase-activating G protein-coupled receptor signaling pathway","7.623e-02",8
+"GO_BP","oligodendrocyte development","1.567e-01",5
+"GO_BP","inclusion body assembly","1.034e-01",5
+"GO_BP","acid secretion","7.623e-02",5
+"GO_BP","axon ensheathment in central nervous system","1.567e-01",4
+"GO_BP","central nervous system myelination","1.567e-01",4
+"GO_BP","chaperone-mediated autophagy","7.623e-02",4
+"GO_BP","regulation of gastrulation","7.623e-02",3
+"GO_BP","heat acclimation","7.623e-02",3
+"GO_BP","gastric acid secretion","7.623e-02",3
+"GO_BP","cellular heat acclimation","7.623e-02",3
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN","1.388e-01",6
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets UP","1.388e-01",6
+"MSigDB_C2_Curated","Bosco Epithelial Differentiation Module","1.388e-01",5
+"MSigDB_C2_Curated","Mebarki HCC Progenitor WNT DN Ctnnb1 Independent","1.522e-01",3

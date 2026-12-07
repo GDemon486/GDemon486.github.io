@@ -1,0 +1,6 @@
+"sample_id","group","celltype","n_cells_requested","n_cells_matched","n_cells_missing","n_cells","keep_for_deg"
+"TgB1B12","Tg","Pericyte/VSMC",367,367,0,367,TRUE
+"TgS854","Tg","Pericyte/VSMC",493,493,0,493,TRUE
+"TgS855","Tg","Pericyte/VSMC",275,275,0,275,TRUE
+"WT6856","WT","Pericyte/VSMC",277,277,0,277,TRUE
+"WTB3","WT","Pericyte/VSMC",367,367,0,367,TRUE

@@ -1,0 +1,28 @@
+"method","pathway","fdr","count"
+"GO_BP","kidney development","7.766e-02",16
+"GO_BP","nephron development","5.321e-02",11
+"GO_BP","nephron epithelium development","7.478e-02",9
+"GO_BP","renal tubule development","3.126e-02",9
+"GO_BP","nephron tubule development","2.587e-02",9
+"GO_BP","metanephros development","7.478e-02",8
+"GO_BP","kidney morphogenesis","3.126e-02",8
+"GO_BP","response to osmotic stress","1.949e-02",8
+"GO_BP","renal tubule morphogenesis","1.704e-02",8
+"GO_BP","nephron morphogenesis","1.704e-02",8
+"GO_BP","nephron epithelium morphogenesis","1.704e-02",8
+"GO_BP","nephron tubule morphogenesis","1.704e-02",8
+"GO_BP","renal absorption","3.126e-02",6
+"GO_BP","renal sodium ion transport","3.717e-02",5
+"GO_BP","renal sodium ion absorption","3.126e-02",5
+"GO_BP","monoatomic anion homeostasis","1.704e-02",5
+"GO_BP","chloride ion homeostasis","1.704e-02",5
+"GO_BP","intracellular chloride ion homeostasis","1.535e-02",5
+"GO_BP","intracellular monoatomic anion homeostasis","1.535e-02",5
+"GO_BP","loop of Henle development","3.153e-02",4
+"Hallmark","Hallmark Oxidative Phosphorylation","8.258e-02",14
+"MSigDB_C2_Curated","Mootha PGC","5.802e-04",24
+"MSigDB_C2_Curated","Stein Esrra Targets","3.207e-04",24
+"MSigDB_C2_Curated","Stein Esrra Targets UP","9.200e-05",22
+"MSigDB_C2_Curated","Yamazaki Tceb3 Targets DN","9.313e-02",11
+"MSigDB_C2_Curated","Hollern EMT Breast Tumor DN","4.260e-02",7
+"MSigDB_C2_Curated","Sung Metastasis Stroma DN","1.181e-01",5

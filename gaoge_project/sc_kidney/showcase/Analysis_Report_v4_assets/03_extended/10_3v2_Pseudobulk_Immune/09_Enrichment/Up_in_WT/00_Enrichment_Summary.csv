@@ -1,0 +1,93 @@
+"method","pathway","fdr","count"
+"GO_BP","monoatomic cation transport","3.569e-03",50
+"GO_BP","monoatomic ion transmembrane transport","1.250e-03",48
+"GO_BP","monoatomic cation transmembrane transport","2.276e-03",43
+"GO_BP","metal ion transport","6.512e-03",42
+"GO_BP","generation of precursor metabolites and energy","2.276e-03",39
+"GO_BP","monoatomic ion homeostasis","1.585e-03",37
+"GO_BP","energy derivation by oxidation of organic compounds","3.569e-03",36
+"GO_BP","monoatomic cation homeostasis","3.569e-03",35
+"GO_BP","inorganic ion homeostasis","2.046e-03",32
+"GO_BP","sodium ion transport","1.250e-03",19
+"GO_BP","potassium ion transport","1.446e-03",17
+"GO_BP","potassium ion transmembrane transport","3.693e-04",17
+"GO_BP","sodium ion transmembrane transport","3.693e-04",16
+"GO_BP","inorganic ion import across plasma membrane","3.693e-04",15
+"GO_BP","inorganic cation import across plasma membrane","3.693e-04",15
+"GO_BP","renal absorption","7.685e-03",9
+"GO_BP","potassium ion import across plasma membrane","1.671e-03",8
+"GO_BP","renal sodium ion transport","4.248e-03",7
+"GO_BP","renal sodium ion absorption","2.276e-03",7
+"GO_BP","positive regulation of potassium ion import across plasma membrane","3.919e-03",5
+"GO_CC","apical part of cell","2.344e-02",34
+"GO_CC","apical plasma membrane","6.407e-03",30
+"GO_CC","basal part of cell","1.632e-03",26
+"GO_CC","basal plasma membrane","1.028e-03",26
+"GO_CC","transporter complex","2.344e-02",25
+"GO_CC","transmembrane transporter complex","9.963e-03",25
+"GO_CC","basolateral plasma membrane","7.302e-04",25
+"GO_CC","apical junction complex","5.745e-02",14
+"GO_CC","sarcolemma","9.532e-02",12
+"GO_CC","GABA-ergic synapse","7.347e-02",12
+"GO_CC","monoatomic ion channel complex","5.511e-02",12
+"GO_CC","nucleosome","4.523e-02",11
+"GO_CC","postsynaptic specialization membrane","1.031e-01",9
+"GO_CC","postsynaptic density membrane","8.575e-02",9
+"GO_CC","hippocampal mossy fiber to CA3 synapse","7.368e-02",7
+"GO_CC","immunoglobulin complex","9.148e-02",4
+"GO_CC","astrocyte projection","7.347e-02",4
+"GO_CC","sodium:potassium-exchanging ATPase complex","1.276e-01",3
+"GO_CC","gamma-tubulin ring complex","1.276e-01",3
+"GO_CC","FHF complex","9.148e-02",3
+"GO_MF","transporter activity","1.103e-01",41
+"GO_MF","transmembrane transporter activity","2.755e-02",39
+"GO_MF","monoatomic ion transmembrane transporter activity","4.965e-02",27
+"GO_MF","calcium ion binding","1.797e-01",26
+"GO_MF","monoatomic cation transmembrane transporter activity","2.755e-02",26
+"GO_MF","transmembrane signaling receptor activity","1.423e-01",24
+"GO_MF","active transmembrane transporter activity","6.047e-02",23
+"GO_MF","metal ion transmembrane transporter activity","5.166e-02",18
+"GO_MF","secondary active transmembrane transporter activity","1.103e-01",15
+"GO_MF","transporter regulator activity","1.899e-01",12
+"GO_MF","ion channel regulator activity","1.899e-01",11
+"GO_MF","beta-catenin binding","1.391e-01",11
+"GO_MF","sodium ion transmembrane transporter activity","2.755e-02",10
+"GO_MF","structural constituent of chromatin","1.978e-02",10
+"GO_MF","potassium ion transmembrane transporter activity","2.755e-02",9
+"GO_MF","nuclear estrogen receptor binding","1.391e-01",8
+"GO_MF","ligand-gated monoatomic ion channel activity","1.797e-01",6
+"GO_MF","ligand-gated monoatomic cation channel activity","1.391e-01",6
+"GO_MF","sodium channel regulator activity","1.391e-01",5
+"GO_MF","potassium channel inhibitor activity","1.797e-01",4
+"Hallmark","Hallmark Oxidative Phosphorylation","6.380e-02",20
+"Hallmark","Hallmark Kras Signaling DN","5.309e-02",10
+"Hallmark","Hallmark Apical Surface","9.519e-02",6
+"KEGG","Cardiac muscle contraction - Mus musculus (house mouse)","6.145e-02",10
+"KEGG","Mineral absorption - Mus musculus (house mouse)","8.970e-03",9
+"KEGG","Bile secretion - Mus musculus (house mouse)","7.978e-02",7
+"KEGG","Aldosterone-regulated sodium reabsorption - Mus musculus (house mouse)","7.886e-02",7
+"KEGG","Proximal tubule bicarbonate reclamation - Mus musculus (house mouse)","7.886e-02",5
+"MSigDB_C2_Curated","LEE Bmp2 Targets UP","7.135e-03",48
+"MSigDB_C2_Curated","Flechner Biopsy Kidney Transplant Rejected VS OK DN","3.605e-03",46
+"MSigDB_C2_Curated","Smid Breast Cancer Basal UP","1.520e-02",37
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","3.605e-03",36
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","1.469e-03",32
+"MSigDB_C2_Curated","Dutertre Estradiol Response 24hr UP","1.126e-02",30
+"MSigDB_C2_Curated","Kaab Heart Atrium VS Ventricle DN","2.469e-03",27
+"MSigDB_C2_Curated","Rodwell Aging Kidney DN","2.604e-07",25
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Early DN","3.202e-03",24
+"MSigDB_C2_Curated","Mcbryan Pubertal Breast 4 5WK UP","2.339e-03",24
+"MSigDB_C2_Curated","Yamazaki Tceb3 Targets DN","1.126e-02",22
+"MSigDB_C2_Curated","Rodwell Aging Kidney NO Blood DN","7.223e-05",22
+"MSigDB_C2_Curated","Fong Mcmaster Opa1 Cardioprotection UP","3.605e-03",19
+"MSigDB_C2_Curated","Coldren Gefitinib Resistance DN","2.932e-03",19
+"MSigDB_C2_Curated","Hollern EMT Breast Tumor DN","1.044e-05",16
+"MSigDB_C2_Curated","Foroutan Tgfb EMT DN","3.605e-03",14
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","3.605e-03",13
+"MSigDB_C2_Curated","Foroutan Integrated Tgfb EMT DN","1.063e-03",13
+"MSigDB_C2_Curated","Aigner Zeb1 Targets","1.126e-02",7
+"MSigDB_C2_Curated","WP Foxa2 Pathway","1.102e-02",5
+"Reactome","Reactome DNA Damage Telomere Stress Induced Senescence","5.026e-02",12
+"WikiPathways","WP TCA Cycle","6.147e-02",7
+"WikiPathways","WP Fatty Acid Betaoxidation","1.538e-01",6
+"WikiPathways","WP Distal Convoluted Tubule 1 Dct1 Cell","2.226e-03",5

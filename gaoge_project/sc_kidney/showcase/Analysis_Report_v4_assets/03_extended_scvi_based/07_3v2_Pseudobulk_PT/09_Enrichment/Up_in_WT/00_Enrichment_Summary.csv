@@ -1,0 +1,120 @@
+"method","pathway","fdr","count"
+"GO_BP","tissue morphogenesis","1.280e-03",40
+"GO_BP","blood vessel morphogenesis","7.977e-04",40
+"GO_BP","cellular response to growth factor stimulus","6.394e-03",39
+"GO_BP","response to bacterium","3.759e-03",35
+"GO_BP","angiogenesis","1.120e-02",32
+"GO_BP","response to wounding","6.224e-03",32
+"GO_BP","G protein-coupled receptor signaling pathway","9.561e-03",28
+"GO_BP","cell-substrate adhesion","6.394e-03",26
+"GO_BP","extracellular structure organization","2.775e-05",26
+"GO_BP","external encapsulating structure organization","2.775e-05",26
+"GO_BP","extracellular matrix organization","2.775e-05",26
+"GO_BP","defense response to bacterium","6.394e-03",17
+"GO_BP","humoral immune response","1.430e-04",15
+"GO_BP","adenylate cyclase-modulating G protein-coupled receptor signaling pathway","6.092e-03",14
+"GO_BP","antimicrobial humoral response","4.019e-04",11
+"GO_BP","antibacterial humoral response","1.430e-04",9
+"GO_BP","defense response to Gram-positive bacterium","1.875e-02",8
+"GO_BP","adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway","6.394e-03",8
+"GO_BP","regulation of extracellular matrix disassembly","6.394e-03",6
+"GO_BP","fibrinolysis","1.875e-02",5
+"GO_CC","cell surface","1.890e-06",45
+"GO_CC","external encapsulating structure","1.401e-07",32
+"GO_CC","extracellular matrix","4.736e-08",32
+"GO_CC","side of membrane","1.575e-02",30
+"GO_CC","cell-cell junction","5.884e-02",29
+"GO_CC","synaptic membrane","6.617e-02",22
+"GO_CC","plasma membrane protein complex","6.156e-02",22
+"GO_CC","basal part of cell","6.156e-02",21
+"GO_CC","postsynaptic membrane","1.434e-02",19
+"GO_CC","external side of plasma membrane","6.617e-02",15
+"GO_CC","basement membrane","3.372e-05",15
+"GO_CC","cytosolic ribosome","6.156e-02",12
+"GO_CC","GABA-ergic synapse","6.617e-02",10
+"GO_CC","solid phase of basement membrane","6.156e-02",5
+"GO_CC","chicken-wire-like collagen network","6.156e-02",3
+"GO_CC","collagenous component of basement membrane","6.156e-02",3
+"GO_CC","complex of network-forming collagens","6.156e-02",3
+"GO_CC","network-forming collagen trimer","6.156e-02",3
+"GO_CC","collagen type IV trimer","6.156e-02",3
+"GO_CC","radial spoke","6.156e-02",3
+"GO_MF","molecular transducer activity","3.156e-06",38
+"GO_MF","signaling receptor activity","3.156e-06",38
+"GO_MF","structural molecule activity","2.225e-04",37
+"GO_MF","signaling receptor regulator activity","1.562e-06",29
+"GO_MF","calcium ion binding","9.193e-03",27
+"GO_MF","transmembrane signaling receptor activity","8.296e-05",26
+"GO_MF","signaling receptor activator activity","4.180e-05",24
+"GO_MF","receptor ligand activity","2.283e-05",24
+"GO_MF","cell adhesion molecule binding","2.225e-04",23
+"GO_MF","extracellular matrix structural constituent","4.180e-05",14
+"GO_MF","integrin binding","5.186e-03",13
+"GO_MF","G protein-coupled receptor activity","1.176e-03",13
+"GO_MF","peptidase inhibitor activity","1.080e-02",10
+"GO_MF","cytokine binding","9.193e-03",10
+"GO_MF","growth factor activity","5.338e-03",10
+"GO_MF","extracellular matrix binding","2.807e-04",10
+"GO_MF","cytokine activity","2.500e-02",9
+"GO_MF","laminin binding","1.795e-04",8
+"GO_MF","voltage-gated monoatomic cation channel activity","2.517e-02",7
+"GO_MF","chemokine receptor binding","1.233e-02",6
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","9.050e-03",16
+"Hallmark","Hallmark Tnfa Signaling via Nfkb","1.852e-01",13
+"Hallmark","Hallmark Inflammatory Response","5.790e-02",11
+"Hallmark","Hallmark Coagulation","5.790e-02",10
+"Hallmark","Hallmark Hedgehog Signaling","1.852e-01",4
+"KEGG","Coronavirus disease - Mus musculus (house mouse)","1.809e-02",17
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","1.503e-01",12
+"KEGG","Cornified envelope formation - Mus musculus (house mouse)","8.077e-02",10
+"KEGG","AGE-RAGE signaling pathway in diabetic complications - Mus musculus (house mouse)","1.503e-01",9
+"KEGG","Cytokine-cytokine receptor interaction - Mus musculus (house mouse)","1.316e-01",9
+"KEGG","Neuroactive ligand-receptor interaction - Mus musculus (house mouse)","8.077e-02",8
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","8.077e-02",8
+"KEGG","Complement and coagulation cascades - Mus musculus (house mouse)","1.636e-02",8
+"KEGG","Legionellosis - Mus musculus (house mouse)","1.503e-01",6
+"KEGG","Viral protein interaction with cytokine and cytokine receptor - Mus musculus (house mouse)","1.989e-01",4
+"MSigDB_C2_Curated","Gozgit Esr1 Targets DN","3.006e-05",46
+"MSigDB_C2_Curated","Carrilloreixach Hepatoblastoma VS Normal UP","1.678e-04",44
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","9.480e-10",44
+"MSigDB_C2_Curated","Naba Matrisome","1.312e-08",42
+"MSigDB_C2_Curated","Smid Breast Cancer Basal UP","2.960e-06",41
+"MSigDB_C2_Curated","Reactome Nervous System Development","4.597e-04",37
+"MSigDB_C2_Curated","LIU Prostate Cancer DN","7.950e-06",37
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","1.390e-08",37
+"MSigDB_C2_Curated","Delys Thyroid Cancer UP","7.672e-07",35
+"MSigDB_C2_Curated","Sweet Lung Cancer Kras DN","2.534e-05",33
+"MSigDB_C2_Curated","Rodwell Aging Kidney UP","6.218e-05",32
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","5.703e-05",32
+"MSigDB_C2_Curated","Reactome Extracellular Matrix Organization","2.573e-05",24
+"MSigDB_C2_Curated","Boquest Stem Cell UP","3.923e-05",22
+"MSigDB_C2_Curated","Rodwell Aging Kidney NO Blood UP","3.332e-05",22
+"MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP","3.174e-04",20
+"MSigDB_C2_Curated","Naba Core Matrisome","7.950e-06",19
+"MSigDB_C2_Curated","Naba ECM Glycoproteins","4.525e-04",14
+"MSigDB_C2_Curated","Winzen Degraded via Khsrp","9.250e-05",14
+"MSigDB_C2_Curated","Biocarta Plateletapp Pathway","2.647e-04",6
+"Reactome","Reactome Developmental Biology","4.213e-02",21
+"Reactome","Reactome Extracellular Matrix Organization","2.069e-05",20
+"Reactome","Reactome Nonsense Mediated Decay NMD","4.213e-02",12
+"Reactome","Reactome Eukaryotic Translation Initiation","1.478e-01",11
+"Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC","3.252e-02",11
+"Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna","9.813e-02",10
+"Reactome","Reactome G Alpha I Signalling Events","4.778e-02",10
+"Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps","3.081e-02",10
+"Reactome","Reactome Gpcr Ligand Binding","2.926e-02",10
+"Reactome","Reactome Integrin Cell Surface Interactions","2.383e-02",8
+"Reactome","Reactome Class A 1 Rhodopsin Like Receptors","7.693e-02",7
+"Reactome","Reactome NON Integrin Membrane ECM Interactions","2.926e-02",7
+"Reactome","Reactome Collagen Formation","2.926e-02",7
+"Reactome","Reactome Rnd1 Gtpase Cycle","1.152e-01",6
+"Reactome","Reactome Potassium Channels","4.213e-02",6
+"Reactome","Reactome Assembly of Collagen Fibrils and Other Multimeric Structures","1.147e-02",6
+"Reactome","Reactome Collagen Biosynthesis and Modifying Enzymes","1.554e-01",5
+"Reactome","Reactome Peptide Ligand Binding Receptors","1.053e-01",5
+"Reactome","Reactome Collagen Degradation","2.926e-02",5
+"Reactome","Reactome Crosslinking of Collagen Fibrils","8.097e-03",5
+"WikiPathways","WP Comprehensive Il17a Signaling","1.457e-01",11
+"WikiPathways","WP Cytoplasmic Ribosomal Proteins","1.172e-01",11
+"WikiPathways","WP Complement and Coagulation Cascades","7.788e-03",8
+"WikiPathways","WP Lung Fibrosis","1.679e-01",6

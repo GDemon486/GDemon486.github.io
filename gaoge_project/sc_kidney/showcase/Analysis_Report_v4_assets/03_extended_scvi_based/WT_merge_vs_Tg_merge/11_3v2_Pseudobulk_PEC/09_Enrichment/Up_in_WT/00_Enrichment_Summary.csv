@@ -1,0 +1,77 @@
+"method","pathway","fdr","count"
+"GO_BP","transmembrane transport","4.947e-03",43
+"GO_BP","monoatomic ion transport","2.148e-02",33
+"GO_BP","monoatomic ion transmembrane transport","7.808e-03",30
+"GO_BP","monoatomic cation transport","1.073e-01",29
+"GO_BP","monoatomic cation transmembrane transport","4.107e-02",26
+"GO_CC","extracellular region","1.273e-05",45
+"GO_CC","membrane protein complex","1.549e-01",35
+"GO_CC","extracellular space","1.360e-04",34
+"GO_CC","plasma membrane region","1.549e-01",33
+"GO_CC","cell surface","1.210e-02",25
+"GO_CC","external encapsulating structure","1.175e-03",21
+"GO_CC","extracellular matrix","5.595e-04",21
+"GO_CC","transporter complex","5.165e-03",19
+"GO_CC","transmembrane transporter complex","2.103e-03",19
+"GO_CC","side of membrane","1.549e-01",18
+"GO_CC","external side of plasma membrane","1.175e-03",14
+"GO_CC","postsynaptic membrane","3.695e-02",13
+"GO_CC","basal part of cell","1.549e-01",12
+"GO_CC","basement membrane","4.059e-02",9
+"GO_CC","caveola","1.549e-01",7
+"GO_CC","solid phase of basement membrane","3.090e-02",5
+"GO_CC","synaptic cleft","3.245e-02",4
+"GO_CC","sodium:potassium-exchanging ATPase complex","5.070e-02",3
+"GO_MF","transporter activity","3.072e-03",28
+"GO_MF","transmembrane transporter activity","4.592e-03",24
+"GO_MF","monoatomic ion transmembrane transporter activity","2.884e-03",20
+"GO_MF","monoatomic cation transmembrane transporter activity","3.072e-03",18
+"GO_MF","active transmembrane transporter activity","4.397e-02",14
+"GO_MF","signaling receptor regulator activity","1.231e-01",12
+"GO_MF","primary active transmembrane transporter activity","3.505e-02",10
+"GO_MF","extracellular matrix structural constituent","7.598e-03",10
+"GO_MF","metal ion transmembrane transporter activity","1.231e-01",9
+"GO_MF","proton transmembrane transporter activity","4.397e-02",9
+"GO_MF","active monoatomic ion transmembrane transporter activity","3.472e-02",9
+"GO_MF","modified amino acid binding","1.067e-01",7
+"GO_MF","electron transfer activity","8.292e-02",7
+"GO_MF","carboxylic acid transmembrane transporter activity","3.472e-02",7
+"GO_MF","oxidoreduction-driven active transmembrane transporter activity","1.322e-02",7
+"GO_MF","G protein-coupled receptor activity","8.292e-02",6
+"GO_MF","ligand-gated channel activity","1.231e-01",4
+"GO_MF","ligand-gated monoatomic ion channel activity","1.231e-01",4
+"GO_MF","amino acid transmembrane transporter activity","1.231e-01",4
+"GO_MF","oligopeptide binding","1.110e-01",3
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","9.365e-02",11
+"KEGG","PI3K-Akt signaling pathway - Mus musculus (house mouse)","3.818e-02",16
+"KEGG","Focal adhesion - Mus musculus (house mouse)","6.815e-02",13
+"KEGG","Integrin signaling - Mus musculus (house mouse)","9.669e-03",12
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","6.815e-02",11
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","4.116e-03",9
+"KEGG","Protein digestion and absorption - Mus musculus (house mouse)","1.787e-01",5
+"MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN","3.261e-04",40
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","1.374e-03",29
+"MSigDB_C2_Curated","Naba Matrisome","1.220e-05",28
+"MSigDB_C2_Curated","Smid Breast Cancer Basal UP","1.781e-03",25
+"MSigDB_C2_Curated","Benporath EED Targets","3.975e-03",24
+"MSigDB_C2_Curated","LIM Mammary Stem Cell UP","8.095e-03",22
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","2.893e-03",22
+"MSigDB_C2_Curated","Smid Breast Cancer Luminal B DN","1.374e-03",21
+"MSigDB_C2_Curated","Schaeffer Prostate Development 48hr UP","4.413e-03",20
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","3.941e-03",18
+"MSigDB_C2_Curated","Naba Core Matrisome","1.220e-05",17
+"MSigDB_C2_Curated","Boquest Stem Cell UP","2.893e-03",16
+"MSigDB_C2_Curated","Benporath Prc2 Targets","4.413e-03",14
+"MSigDB_C2_Curated","Naba ECM Glycoproteins","4.794e-05",14
+"MSigDB_C2_Curated","PID Integrin1 Pathway","4.413e-03",9
+"MSigDB_C2_Curated","LEE Liver Cancer Dena UP","2.893e-03",9
+"MSigDB_C2_Curated","Kegg ECM Receptor Interaction","2.893e-03",9
+"MSigDB_C2_Curated","Reactome Integrin Cell Surface Interactions","7.340e-03",8
+"MSigDB_C2_Curated","Reactome Laminin Interactions","1.781e-03",8
+"MSigDB_C2_Curated","Naba Basement Membranes","8.095e-03",7
+"Reactome","Reactome Integrin Cell Surface Interactions","1.364e-03",8
+"WikiPathways","WP Focal Adhesion Pi3kaktmtor Signaling Pathway","4.387e-02",15
+"WikiPathways","WP Focal Adhesion","4.693e-02",12
+"WikiPathways","WP Electron Transport Chain","4.693e-02",10
+"WikiPathways","WP Metapathway Biotransformation","1.558e-01",5
+"WikiPathways","WP Selenium Micronutrient Network","1.558e-01",3

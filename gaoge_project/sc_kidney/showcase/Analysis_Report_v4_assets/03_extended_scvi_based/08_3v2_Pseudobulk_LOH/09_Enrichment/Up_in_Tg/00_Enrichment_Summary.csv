@@ -1,0 +1,107 @@
+"method","pathway","fdr","count"
+"GO_BP","ribose phosphate metabolic process","7.279e-02",22
+"GO_BP","striated muscle cell differentiation","2.282e-02",22
+"GO_BP","purine ribonucleotide metabolic process","6.352e-02",21
+"GO_BP","cytoplasmic translation","1.854e-02",21
+"GO_BP","response to toxic substance","3.944e-02",16
+"GO_BP","myotube differentiation","3.532e-02",14
+"GO_BP","detoxification","1.998e-02",13
+"GO_BP","syncytium formation","1.854e-02",12
+"GO_BP","cell-cell fusion","1.854e-02",12
+"GO_BP","syncytium formation by plasma membrane fusion","1.854e-02",12
+"GO_BP","myoblast fusion","1.854e-02",12
+"GO_BP","cellular detoxification","6.352e-02",11
+"GO_BP","regulation of syncytium formation by plasma membrane fusion","2.282e-02",10
+"GO_BP","regulation of myoblast fusion","1.854e-02",10
+"GO_BP","negative regulation of syncytium formation by plasma membrane fusion","2.282e-02",9
+"GO_BP","negative regulation of myoblast fusion","1.998e-02",9
+"GO_BP","translation at postsynapse","6.352e-02",8
+"GO_BP","translation at synapse","6.352e-02",8
+"GO_BP","translation at presynapse","6.352e-02",8
+"GO_BP","protein neddylation","6.352e-02",5
+"GO_CC","cell surface","1.811e-02",30
+"GO_CC","apical part of cell","5.715e-03",30
+"GO_CC","ribosome","1.420e-04",23
+"GO_CC","ribosomal subunit","4.378e-06",23
+"GO_CC","apical plasma membrane","1.373e-01",21
+"GO_CC","cytosolic ribosome","4.832e-07",20
+"GO_CC","external encapsulating structure","2.616e-02",18
+"GO_CC","extracellular matrix","1.411e-01",15
+"GO_CC","small ribosomal subunit","6.260e-05",13
+"GO_CC","large ribosomal subunit","2.197e-02",12
+"GO_CC","cytosolic large ribosomal subunit","1.422e-04",11
+"GO_CC","brush border","1.411e-01",10
+"GO_CC","cytosolic small ribosomal subunit","5.807e-05",10
+"GO_CC","proteasome complex","2.197e-02",9
+"GO_CC","small-subunit processome","1.411e-01",8
+"GO_CC","brush border membrane","1.411e-01",7
+"GO_CC","proteasome core complex","1.373e-01",4
+"GO_CC","oligosaccharyltransferase complex A","1.411e-01",3
+"GO_CC","MHC class I protein complex","8.825e-02",3
+"GO_CC","Ragulator complex","5.601e-02",3
+"GO_MF","structural molecule activity","1.028e-02",30
+"GO_MF","oxidoreductase activity","1.714e-01",27
+"GO_MF","molecular function inhibitor activity","1.786e-01",23
+"GO_MF","structural constituent of ribosome","1.090e-05",22
+"GO_MF","peptidase regulator activity","2.132e-02",12
+"GO_MF","rRNA binding","1.028e-02",11
+"GO_MF","endopeptidase regulator activity","1.028e-02",11
+"GO_MF","molecular sequestering activity","9.865e-02",8
+"GO_MF","modified amino acid binding","9.218e-02",8
+"GO_MF","antioxidant activity","3.953e-02",8
+"GO_MF","endopeptidase inhibitor activity","1.393e-01",7
+"GO_MF","calcium-dependent protein binding","9.311e-02",7
+"GO_MF","oxidoreductase activity, acting on peroxide as acceptor","2.133e-02",7
+"GO_MF","peroxidase activity","1.977e-02",7
+"GO_MF","glutathione peroxidase activity","1.380e-01",4
+"GO_MF","5S rRNA binding","9.155e-02",4
+"GO_MF","peroxiredoxin activity","2.437e-02",4
+"GO_MF","thioredoxin-dependent peroxiredoxin activity","1.075e-01",3
+"GO_MF","thioredoxin peroxidase activity","1.075e-01",3
+"GO_MF","selenium binding","9.155e-02",3
+"Hallmark","Hallmark DNA Repair","1.803e-01",13
+"Hallmark","Hallmark Apoptosis","1.803e-01",12
+"Hallmark","Hallmark Reactive Oxygen Species Pathway","1.803e-01",6
+"KEGG","Ribosome - Mus musculus (house mouse)","8.900e-05",23
+"KEGG","Coronavirus disease - Mus musculus (house mouse)","3.183e-04",20
+"MSigDB_C2_Curated","Hsiao Housekeeping Genes","8.604e-14",49
+"MSigDB_C2_Curated","Jiang Melanoma Trm3 CD8","1.474e-12",45
+"MSigDB_C2_Curated","Jiang Melanoma Trm8 CD4","8.853e-13",45
+"MSigDB_C2_Curated","Reactome Nervous System Development","8.361e-06",37
+"MSigDB_C2_Curated","Reactome Metabolism of Amino Acids and Derivatives","1.750e-06",30
+"MSigDB_C2_Curated","Reactome Signaling by Robo Receptors","2.112e-09",29
+"MSigDB_C2_Curated","Reactome Regulation of Expression of Slits and Robos","2.112e-09",26
+"MSigDB_C2_Curated","Reactome Ribosome Associated Quality Control","3.167e-09",25
+"MSigDB_C2_Curated","Reactome Cellular Response to Starvation","2.076e-07",23
+"MSigDB_C2_Curated","Reactome SRP Dependent Cotranslational Protein Targeting to Membrane","3.510e-09",22
+"MSigDB_C2_Curated","Reactome Influenza Viral RNA Transcription and Replication","2.392e-06",20
+"MSigDB_C2_Curated","Reactome Eukaryotic Translation Initiation","1.766e-06",19
+"MSigDB_C2_Curated","Reactome Nonsense Mediated Decay NMD","1.069e-06",19
+"MSigDB_C2_Curated","Reactome Selenoamino Acid Metabolism","8.858e-07",19
+"MSigDB_C2_Curated","Reactome Response of Eif2ak4 Gcn2 to Amino Acid Deficiency","1.042e-07",19
+"MSigDB_C2_Curated","Reactome Eukaryotic Translation Elongation","2.242e-08",19
+"MSigDB_C2_Curated","WP Cytoplasmic Ribosomal Proteins","1.987e-08",19
+"MSigDB_C2_Curated","Kegg Ribosome","1.131e-08",19
+"MSigDB_C2_Curated","Kegg Medicus Reference Translation Initiation","3.881e-09",19
+"MSigDB_C2_Curated","MA RAT Aging UP","1.069e-06",15
+"Reactome","Reactome Translation","1.183e-04",30
+"Reactome","Reactome Ribosome Associated Quality Control","4.125e-09",26
+"Reactome","Reactome Neutrophil Degranulation","4.295e-02",25
+"Reactome","Reactome Major Pathway of Rrna Processing in THE Nucleolus and Cytosol","1.146e-03",20
+"Reactome","Reactome Eukaryotic Translation Initiation","1.767e-06",20
+"Reactome","Reactome Nonsense Mediated Decay NMD","1.142e-06",20
+"Reactome","Reactome Znf598 and THE Ribosome Associated Quality Trigger RQT Complex Dissociate A Ribosome Stalled on A NO GO Mrna","3.986e-08",20
+"Reactome","Reactome Nonsense Mediated Decay NMD Independent of THE Exon Junction Complex EJC","3.986e-08",20
+"Reactome","Reactome Ribosome Quality Control RQC Complex Extracts and Degrades Nascent Peptide","2.935e-04",15
+"Reactome","Reactome Cellular Response to Chemical Stress","1.065e-01",13
+"Reactome","Reactome Activation of THE Mrna Upon Binding of THE CAP Binding Complex and Eifs and Subsequent Binding to 43S","1.511e-03",11
+"Reactome","Reactome Antigen Processing Cross Presentation","4.762e-03",9
+"Reactome","Reactome Regulation of RAS by Gaps","1.456e-01",7
+"Reactome","Reactome Proteasome Assembly","1.065e-01",7
+"Reactome","Reactome Nuclear Events Mediated by Nfe2l2","1.053e-01",7
+"Reactome","Reactome Drug Adme","8.490e-02",7
+"Reactome","Reactome ER Phagosome Pathway","1.146e-03",7
+"Reactome","Reactome Cross Presentation of Soluble Exogenous Antigens Endosomes","1.230e-01",6
+"Reactome","Reactome Antigen Processing UB ATP Independent Proteasomal Degradation","4.295e-02",5
+"Reactome","Reactome Regulation of TLR by Endogenous Ligand","1.145e-01",3
+"WikiPathways","WP Cytoplasmic Ribosomal Proteins","8.475e-07",17

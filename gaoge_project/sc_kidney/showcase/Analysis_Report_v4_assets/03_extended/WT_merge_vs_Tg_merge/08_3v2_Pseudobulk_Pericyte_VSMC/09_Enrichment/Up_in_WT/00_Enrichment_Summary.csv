@@ -1,0 +1,77 @@
+"method","pathway","fdr","count"
+"GO_BP","metal ion transport","1.143e-02",27
+"GO_BP","monoatomic ion homeostasis","2.827e-03",24
+"GO_BP","monoatomic cation homeostasis","2.192e-03",24
+"GO_BP","inorganic ion homeostasis","2.951e-04",24
+"GO_BP","sodium ion transport","8.003e-04",15
+"GO_BP","potassium ion transport","1.698e-04",15
+"GO_BP","potassium ion transmembrane transport","2.986e-05",15
+"GO_BP","sodium ion transmembrane transport","9.850e-04",12
+"GO_BP","renal system process","4.575e-03",11
+"GO_BP","inorganic anion transport","6.481e-03",10
+"GO_BP","inorganic ion import across plasma membrane","3.120e-03",10
+"GO_BP","inorganic cation import across plasma membrane","3.120e-03",10
+"GO_BP","renal absorption","1.698e-04",9
+"GO_BP","potassium ion homeostasis","2.317e-05",9
+"GO_BP","positive regulation of heart growth","1.044e-02",7
+"GO_BP","potassium ion import across plasma membrane","2.192e-03",7
+"GO_BP","renal sodium ion transport","1.945e-04",7
+"GO_BP","renal sodium ion absorption","1.564e-04",7
+"GO_BP","positive regulation of potassium ion transport","1.044e-02",6
+"GO_BP","positive regulation of potassium ion transmembrane transport","2.862e-03",6
+"GO_CC","apical part of cell","7.249e-03",24
+"GO_CC","neuronal cell body","1.160e-01",23
+"GO_CC","apical plasma membrane","8.519e-03",20
+"GO_CC","basal part of cell","1.395e-02",16
+"GO_CC","basal plasma membrane","1.064e-02",16
+"GO_CC","basolateral plasma membrane","7.249e-03",16
+"GO_CC","monoatomic ion channel complex","7.610e-02",10
+"GO_CC","extracellular membrane-bounded organelle","1.395e-02",9
+"GO_CC","extracellular organelle","1.395e-02",9
+"GO_CC","extracellular vesicle","1.395e-02",9
+"GO_CC","extracellular exosome","1.109e-01",7
+"GO_MF","monoatomic ion transmembrane transporter activity","2.531e-02",21
+"GO_MF","monoatomic cation transmembrane transporter activity","5.342e-02",18
+"GO_MF","metal ion transmembrane transporter activity","1.747e-02",16
+"GO_MF","passive transmembrane transporter activity","7.849e-02",12
+"GO_MF","channel activity","7.849e-02",12
+"GO_MF","monoatomic ion channel activity","5.454e-02",12
+"GO_MF","potassium ion transmembrane transporter activity","3.517e-03",10
+"GO_MF","monoatomic cation channel activity","1.548e-01",9
+"GO_MF","gated channel activity","7.849e-02",9
+"GO_MF","sodium ion transmembrane transporter activity","2.458e-02",9
+"GO_MF","voltage-gated channel activity","3.212e-02",8
+"GO_MF","voltage-gated monoatomic ion channel activity","3.212e-02",8
+"GO_MF","voltage-gated monoatomic cation channel activity","7.927e-02",6
+"GO_MF","potassium channel regulator activity","1.874e-01",5
+"GO_MF","voltage-gated potassium channel activity","7.849e-02",5
+"GO_MF","sugar transmembrane transporter activity","1.336e-01",3
+"GO_MF","monosaccharide transmembrane transporter activity","1.012e-01",3
+"GO_MF","D-glucose transmembrane transporter activity","7.849e-02",3
+"GO_MF","hexose transmembrane transporter activity","7.849e-02",3
+"KEGG","Mineral absorption - Mus musculus (house mouse)","4.715e-03",7
+"KEGG","Proximal tubule bicarbonate reclamation - Mus musculus (house mouse)","1.098e-02",5
+"KEGG","Pantothenate and CoA biosynthesis - Mus musculus (house mouse)","3.474e-02",4
+"MSigDB_C2_Curated","Reactome Transport of Small Molecules","3.848e-02",24
+"MSigDB_C2_Curated","Smid Breast Cancer Basal UP","1.733e-03",24
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","1.396e-03",20
+"MSigDB_C2_Curated","Meissner NPC HCP with H3 Unmethylated","1.396e-03",19
+"MSigDB_C2_Curated","Jinesh Blebbishield to Immune Cell Fusion Pbshms DN","5.405e-03",18
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Early DN","2.092e-03",17
+"MSigDB_C2_Curated","Delys Thyroid Cancer DN","1.396e-03",16
+"MSigDB_C2_Curated","Sabates Colorectal Adenoma DN","1.733e-03",14
+"MSigDB_C2_Curated","Mikkelsen MEF HCP with H3k27me3","7.008e-04",14
+"MSigDB_C2_Curated","Coldren Gefitinib Resistance DN","1.011e-02",13
+"MSigDB_C2_Curated","Jaeger Metastasis DN","1.692e-03",13
+"MSigDB_C2_Curated","Rodwell Aging Kidney DN","1.011e-02",12
+"MSigDB_C2_Curated","Turashvili Breast Ductal Carcinoma VS Ductal Normal DN","4.009e-02",11
+"MSigDB_C2_Curated","Meissner NPC HCP with H3k4me2 and H3k27me3","4.009e-02",10
+"MSigDB_C2_Curated","Foroutan Tgfb EMT DN","4.972e-03",10
+"MSigDB_C2_Curated","Nakayama Soft Tissue Tumors Pca1 DN","1.683e-04",10
+"MSigDB_C2_Curated","Foroutan Integrated Tgfb EMT DN","7.153e-03",8
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets UP","4.964e-03",7
+"MSigDB_C2_Curated","Kegg Proximal Tubule Bicarbonate Reclamation","1.423e-02",5
+"MSigDB_C2_Curated","WP Lactate Shuttle in Glial Cells","2.222e-02",4
+"Reactome","Reactome Transport of Small Molecules","1.376e-01",22
+"Reactome","Reactome Antimicrobial Peptides","1.376e-01",3
+"WikiPathways","WP Distal Convoluted Tubule 1 Dct1 Cell","2.157e-03",4

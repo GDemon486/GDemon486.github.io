@@ -1,0 +1,92 @@
+"method","pathway","fdr","count"
+"GO_BP","circulatory system process","6.512e-03",28
+"GO_BP","monoatomic ion homeostasis","4.354e-03",28
+"GO_BP","blood circulation","3.071e-03",28
+"GO_BP","inorganic ion homeostasis","4.999e-04",28
+"GO_BP","monoatomic cation homeostasis","6.512e-03",27
+"GO_BP","import across plasma membrane","5.656e-04",21
+"GO_BP","ear development","3.071e-03",18
+"GO_BP","inner ear development","3.071e-03",17
+"GO_BP","sodium ion transport","3.286e-02",14
+"GO_BP","potassium ion transport","7.737e-03",14
+"GO_BP","potassium ion transmembrane transport","4.883e-03",13
+"GO_BP","inorganic ion import across plasma membrane","4.999e-04",13
+"GO_BP","inorganic cation import across plasma membrane","4.999e-04",13
+"GO_BP","inner ear morphogenesis","2.362e-02",10
+"GO_BP","inner ear auditory receptor cell differentiation","3.528e-02",7
+"GO_BP","potassium ion import across plasma membrane","2.362e-02",6
+"GO_BP","renal sodium ion transport","3.528e-02",5
+"GO_BP","renal sodium ion absorption","2.362e-02",5
+"GO_BP","potassium ion export across plasma membrane","1.224e-02",5
+"GO_BP","positive regulation of striated muscle contraction","3.286e-02",4
+"GO_CC","apical part of cell","2.984e-03",30
+"GO_CC","cell leading edge","3.784e-03",27
+"GO_CC","apical plasma membrane","2.984e-03",26
+"GO_CC","neuron to neuron synapse","2.686e-02",25
+"GO_CC","cell-cell junction","1.104e-01",23
+"GO_CC","postsynaptic specialization","5.044e-02",23
+"GO_CC","asymmetric synapse","4.235e-02",23
+"GO_CC","postsynaptic density","2.686e-02",23
+"GO_CC","cell projection membrane","3.364e-03",22
+"GO_CC","basal part of cell","2.984e-03",21
+"GO_CC","basal plasma membrane","2.984e-03",20
+"GO_CC","basolateral plasma membrane","2.984e-03",19
+"GO_CC","distal axon","1.104e-01",18
+"GO_CC","leading edge membrane","3.426e-03",15
+"GO_CC","ruffle membrane","8.070e-02",9
+"GO_CC","extracellular membrane-bounded organelle","7.956e-02",9
+"GO_CC","extracellular organelle","7.956e-02",9
+"GO_CC","extracellular vesicle","7.956e-02",9
+"GO_MF","molecular transducer activity","3.411e-02",26
+"GO_MF","signaling receptor activity","3.411e-02",26
+"GO_MF","monoatomic ion transmembrane transporter activity","3.411e-02",24
+"GO_MF","monoatomic cation transmembrane transporter activity","1.763e-02",23
+"GO_MF","metal ion transmembrane transporter activity","4.028e-04",22
+"GO_MF","transmembrane signaling receptor activity","9.432e-02",18
+"GO_MF","passive transmembrane transporter activity","9.432e-02",14
+"GO_MF","channel activity","9.432e-02",14
+"GO_MF","monoatomic ion channel activity","9.432e-02",13
+"GO_MF","monoatomic cation channel activity","3.411e-02",12
+"GO_MF","gated channel activity","3.206e-02",12
+"GO_MF","potassium ion transmembrane transporter activity","1.563e-03",11
+"GO_MF","heparin binding","7.953e-02",9
+"GO_MF","voltage-gated monoatomic cation channel activity","4.835e-02",7
+"GO_MF","potassium channel activity","3.411e-02",7
+"GO_MF","voltage-gated potassium channel activity","3.411e-02",6
+"GO_MF","long-chain fatty acid binding","5.307e-02",4
+"GO_MF","ligase activity, forming carbon-carbon bonds","7.953e-02",3
+"GO_MF","icosatetraenoic acid binding","5.307e-02",3
+"GO_MF","CoA carboxylase activity","5.307e-02",3
+"Hallmark","Hallmark Kras Signaling DN","1.555e-01",7
+"Hallmark","Hallmark Hedgehog Signaling","3.746e-02",5
+"KEGG","Calcium signaling pathway - Mus musculus (house mouse)","1.301e-01",10
+"KEGG","Adrenergic signaling in cardiomyocytes - Mus musculus (house mouse)","6.364e-02",10
+"KEGG","cGMP-PKG signaling pathway - Mus musculus (house mouse)","1.210e-01",9
+"KEGG","Protein digestion and absorption - Mus musculus (house mouse)","1.174e-02",8
+"KEGG","Pancreatic secretion - Mus musculus (house mouse)","1.210e-01",6
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","1.210e-01",6
+"KEGG","Endocrine and other factor-regulated calcium reabsorption - Mus musculus (house mouse)","7.099e-02",6
+"KEGG","Mineral absorption - Mus musculus (house mouse)","1.210e-01",5
+"KEGG","Propanoate metabolism - Mus musculus (house mouse)","8.038e-02",5
+"MSigDB_C2_Curated","Benporath ES with H3k27me3","4.842e-02",28
+"MSigDB_C2_Curated","Benporath Suz12 Targets","6.151e-02",27
+"MSigDB_C2_Curated","Schaeffer Prostate Development 48hr UP","1.192e-02",25
+"MSigDB_C2_Curated","Onder Cdh1 Targets 2 DN","2.999e-02",23
+"MSigDB_C2_Curated","Meissner NPC HCP with H3 Unmethylated","6.644e-03",23
+"MSigDB_C2_Curated","Delys Thyroid Cancer UP","3.456e-02",22
+"MSigDB_C2_Curated","Coldren Gefitinib Resistance DN","1.502e-02",16
+"MSigDB_C2_Curated","Mikkelsen MEF HCP with H3k27me3","6.644e-03",16
+"MSigDB_C2_Curated","Sengupta Nasopharyngeal Carcinoma DN","6.248e-02",15
+"MSigDB_C2_Curated","Fong Mcmaster Opa1 Cardioprotection UP","1.192e-02",15
+"MSigDB_C2_Curated","Sabates Colorectal Adenoma DN","4.842e-02",13
+"MSigDB_C2_Curated","Rodwell Aging Kidney DN","6.248e-02",12
+"MSigDB_C2_Curated","Hollern EMT Breast Tumor DN","6.248e-02",10
+"MSigDB_C2_Curated","Andersen Cholangiocarcinoma Class2","5.855e-02",10
+"MSigDB_C2_Curated","Vecchi Gastric Cancer Advanced VS Early DN","4.842e-02",10
+"MSigDB_C2_Curated","Mikkelsen ES ICP with H3k4me3 and H3k27me3","4.842e-02",8
+"MSigDB_C2_Curated","Zwang EGF Persistently DN","4.842e-02",8
+"MSigDB_C2_Curated","Nakayama Soft Tissue Tumors Pca2 DN","2.886e-02",8
+"MSigDB_C2_Curated","LIM Mammary Luminal Progenitor UP","3.022e-02",7
+"MSigDB_C2_Curated","Wang Classic Adipogenic Targets of Pparg","4.842e-02",5
+"WikiPathways","WP Dravet Syndrome Scn1aa1783v Point Mutation Model","1.283e-01",6
+"WikiPathways","WP Distal Convoluted Tubule 1 Dct1 Cell","1.283e-01",3

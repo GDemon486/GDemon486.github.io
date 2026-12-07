@@ -1,0 +1,140 @@
+"method","pathway","fdr","count"
+"GO_BP","response to bacterium","2.021e-07",46
+"GO_BP","monocarboxylic acid metabolic process","1.243e-04",43
+"GO_BP","angiogenesis","8.638e-04",37
+"GO_BP","lipid localization","2.671e-03",28
+"GO_BP","taxis","6.087e-04",28
+"GO_BP","chemotaxis","6.087e-04",28
+"GO_BP","lipid transport","2.671e-03",27
+"GO_BP","alcohol metabolic process","6.087e-04",26
+"GO_BP","extracellular structure organization","4.062e-04",26
+"GO_BP","external encapsulating structure organization","4.062e-04",26
+"GO_BP","extracellular matrix organization","4.062e-04",26
+"GO_BP","tissue remodeling","2.904e-04",21
+"GO_BP","defense response to bacterium","1.985e-04",20
+"GO_BP","olefinic compound metabolic process","4.062e-04",15
+"GO_BP","response to interferon-beta","3.936e-05",13
+"GO_BP","aldehyde metabolic process","2.380e-03",12
+"GO_BP","primary alcohol metabolic process","2.780e-03",11
+"GO_BP","cellular response to interferon-beta","1.985e-04",11
+"GO_BP","antigen processing and presentation of endogenous peptide antigen via MHC class I","3.312e-03",6
+"GO_BP","antigen processing and presentation of endogenous peptide antigen","3.312e-03",6
+"GO_CC","external encapsulating structure","2.176e-13",45
+"GO_CC","extracellular matrix","2.176e-13",44
+"GO_CC","side of membrane","4.793e-06",40
+"GO_CC","apical part of cell","1.242e-02",32
+"GO_CC","plasma membrane protein complex","5.425e-03",27
+"GO_CC","apical plasma membrane","2.385e-02",26
+"GO_CC","external side of plasma membrane","3.237e-06",26
+"GO_CC","receptor complex","7.741e-03",21
+"GO_CC","basement membrane","2.368e-03",13
+"GO_CC","interstitial matrix","2.368e-03",11
+"GO_CC","endocytic vesicle membrane","7.797e-03",10
+"GO_CC","solid phase of interstitial matrix","3.460e-03",9
+"GO_CC","phagocytic vesicle membrane","1.468e-02",8
+"GO_CC","MHC class I peptide loading complex","1.294e-05",7
+"GO_CC","Golgi medial cisterna","2.681e-02",5
+"GO_CC","MHC protein complex","9.790e-03",5
+"GO_CC","MHC class I protein complex","2.192e-03",5
+"GO_CC","MHC class Ib protein complex","6.048e-04",5
+"GO_CC","symbiont-containing vacuole membrane","2.477e-03",4
+"GO_CC","symbiont-containing vacuole","2.477e-03",4
+"GO_MF","molecular transducer activity","1.084e-04",39
+"GO_MF","signaling receptor activity","1.084e-04",39
+"GO_MF","calcium ion binding","3.746e-05",36
+"GO_MF","transmembrane signaling receptor activity","3.104e-03",26
+"GO_MF","signaling receptor regulator activity","2.758e-04",26
+"GO_MF","signaling receptor activator activity","2.326e-03",22
+"GO_MF","receptor ligand activity","3.104e-03",21
+"GO_MF","iron ion binding","3.177e-04",15
+"GO_MF","extracellular matrix structural constituent","1.080e-03",14
+"GO_MF","monooxygenase activity","3.746e-05",13
+"GO_MF","calcium-dependent protein binding","1.737e-03",10
+"GO_MF","MHC protein binding","2.912e-03",6
+"GO_MF","pattern recognition receptor activity","2.326e-03",6
+"GO_MF","MHC class I protein binding","1.080e-03",6
+"GO_MF","TAP2 binding","1.737e-03",5
+"GO_MF","TAP1 binding","1.737e-03",5
+"GO_MF","TAP binding","1.737e-03",5
+"GO_MF","natural killer cell lectin-like receptor binding","1.737e-03",5
+"GO_MF","TAP complex binding","3.177e-04",5
+"GO_MF","lipase inhibitor activity","2.548e-03",4
+"Hallmark","Hallmark Epithelial Mesenchymal Transition","5.322e-07",28
+"Hallmark","Hallmark Interferon Gamma Response","5.322e-07",26
+"Hallmark","Hallmark Interferon Alpha Response","2.830e-07",20
+"Hallmark","Hallmark Kras Signaling UP","5.771e-03",18
+"Hallmark","Hallmark Complement","6.268e-03",17
+"Hallmark","Hallmark Hypoxia","9.659e-02",16
+"Hallmark","Hallmark Xenobiotic Metabolism","1.893e-02",16
+"Hallmark","Hallmark Coagulation","6.953e-04",14
+"Hallmark","Hallmark Allograft Rejection","1.445e-02",12
+"Hallmark","Hallmark Bile Acid Metabolism","1.595e-01",9
+"KEGG","Human immunodeficiency virus 1 infection - Mus musculus (house mouse)","1.295e-01",15
+"KEGG","Herpes simplex virus 1 infection - Mus musculus (house mouse)","1.125e-01",14
+"KEGG","Cytokine-cytokine receptor interaction - Mus musculus (house mouse)","1.311e-01",10
+"KEGG","Cell adhesion molecule (CAM) interaction - Mus musculus (house mouse)","1.125e-01",10
+"KEGG","Cornified envelope formation - Mus musculus (house mouse)","1.125e-01",10
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","1.295e-01",8
+"KEGG","Antigen processing and presentation - Mus musculus (house mouse)","1.125e-01",8
+"KEGG","PPAR signaling pathway - Mus musculus (house mouse)","1.311e-01",7
+"KEGG","Viral myocarditis - Mus musculus (house mouse)","1.125e-01",7
+"KEGG","Bile secretion - Mus musculus (house mouse)","1.125e-01",7
+"KEGG","Cholesterol metabolism - Mus musculus (house mouse)","1.125e-01",6
+"KEGG","Complement and coagulation cascades - Mus musculus (house mouse)","1.125e-01",6
+"KEGG","Ovarian steroidogenesis - Mus musculus (house mouse)","1.311e-01",5
+"KEGG","Malaria - Mus musculus (house mouse)","1.295e-01",5
+"KEGG","Steroid hormone biosynthesis - Mus musculus (house mouse)","1.125e-01",5
+"KEGG","Type I diabetes mellitus - Mus musculus (house mouse)","1.295e-01",4
+"KEGG","Retinol metabolism - Mus musculus (house mouse)","1.295e-01",4
+"KEGG","Graft-versus-host disease - Mus musculus (house mouse)","1.125e-01",4
+"KEGG","Autoimmune thyroid disease - Mus musculus (house mouse)","1.125e-01",4
+"KEGG","Allograft rejection - Mus musculus (house mouse)","1.125e-01",4
+"MSigDB_C2_Curated","Naba Matrisome","6.540e-20",65
+"MSigDB_C2_Curated","Chicas RB1 Targets Confluent","2.543e-10",51
+"MSigDB_C2_Curated","REN Alveolar Rhabdomyosarcoma DN","6.512e-09",44
+"MSigDB_C2_Curated","Boquest Stem Cell Cultured VS Fresh UP","1.124e-10",44
+"MSigDB_C2_Curated","Naba Matrisome Associated","2.756e-13",44
+"MSigDB_C2_Curated","Berenjeno Transformed by Rhoa DN","7.383e-09",43
+"MSigDB_C2_Curated","Sweet Lung Cancer Kras DN","1.797e-09",41
+"MSigDB_C2_Curated","Colina Targets of 4ebp1 and 4ebp2","3.576e-10",40
+"MSigDB_C2_Curated","Schuetz Breast Cancer Ductal Invasive UP","1.053e-10",39
+"MSigDB_C2_Curated","Boquest Stem Cell UP","1.208e-14",39
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","4.781e-12",36
+"MSigDB_C2_Curated","Markey RB1 Acute LOF DN","1.135e-11",32
+"MSigDB_C2_Curated","Piccaluga Angioimmunoblastic Lymphoma UP","2.543e-10",30
+"MSigDB_C2_Curated","Wallace Prostate Cancer Race UP","1.135e-11",30
+"MSigDB_C2_Curated","Blanco Melo Human Parainfluenza Virus 3 Infection A594 Cells UP","5.425e-09",25
+"MSigDB_C2_Curated","Hsiao Liver Specific Genes","2.347e-10",25
+"MSigDB_C2_Curated","Zhang FH Deficient RCC C1 VS Others UP","5.753e-11",25
+"MSigDB_C2_Curated","Wieland UP by HBV Infection","2.398e-09",18
+"MSigDB_C2_Curated","Hecker Ifnb1 Targets","9.691e-09",15
+"MSigDB_C2_Curated","Wunder Inflammatory Response and Cholesterol UP","2.012e-08",14
+"Reactome","Reactome Extracellular Matrix Organization","7.550e-03",19
+"Reactome","Reactome Platelet Activation Signaling and Aggregation","9.447e-02",16
+"Reactome","Reactome Biological Oxidations","2.273e-03",16
+"Reactome","Reactome Response to Elevated Platelet Cytosolic CA2","5.943e-02",11
+"Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps","2.762e-02",10
+"Reactome","Reactome Drug Adme","9.313e-03",10
+"Reactome","Reactome Phase II Conjugation of Compounds","9.447e-02",8
+"Reactome","Reactome Collagen Formation","6.684e-02",8
+"Reactome","Reactome Phase I Functionalization of Compounds","6.333e-02",8
+"Reactome","Reactome Immunoregulatory Interactions Between A Lymphoid and A NON Lymphoid Cell","1.490e-03",8
+"Reactome","Reactome Collagen Biosynthesis and Modifying Enzymes","9.447e-02",7
+"Reactome","Reactome Arachidonate Metabolism","6.950e-02",6
+"Reactome","Reactome Metabolism of FAT Soluble Vitamins","5.986e-02",6
+"Reactome","Reactome Formation of Fibrin Clot Clotting Cascade","1.350e-02",5
+"Reactome","Reactome Aspirin Adme","1.350e-02",5
+"Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 7alpha Hydroxycholesterol","1.219e-01",4
+"Reactome","Reactome Synthesis of Bile Acids and Bile Salts via 24 Hydroxycholesterol","1.935e-02",4
+"Reactome","Reactome Common Pathway of Fibrin Clot Formation","1.350e-02",4
+"Reactome","Reactome Vegf Ligand Receptor Interactions","1.079e-01",3
+"Reactome","Reactome Intrinsic Pathway of Fibrin Clot Formation","1.079e-01",3
+"WikiPathways","WP Focal Adhesion Pi3kaktmtor Signaling Pathway","6.343e-02",19
+"WikiPathways","WP Metapathway Biotransformation","8.911e-03",12
+"WikiPathways","WP Ppar Signaling Pathway","7.298e-02",7
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.773e-02",6
+"WikiPathways","WP Complement and Coagulation Cascades","6.343e-02",5
+"WikiPathways","WP Type II Interferon Signaling Ifng","6.343e-02",5
+"WikiPathways","WP Oxidation by Cytochrome P450","2.849e-02",5
+"WikiPathways","WP Retinol Metabolism","1.254e-01",4
+"WikiPathways","WP Alanine and Aspartate Metabolism","1.373e-01",3

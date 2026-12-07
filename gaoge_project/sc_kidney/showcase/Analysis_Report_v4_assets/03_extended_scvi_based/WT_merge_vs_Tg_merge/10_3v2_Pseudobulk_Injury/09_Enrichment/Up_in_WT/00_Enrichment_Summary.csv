@@ -1,0 +1,23 @@
+"method","pathway","fdr","count"
+"GO_BP","circulatory system development","1.925e-01",27
+"GO_BP","cell surface receptor protein tyrosine kinase signaling pathway","1.848e-01",19
+"GO_BP","blood vessel morphogenesis","1.297e-01",19
+"GO_BP","angiogenesis","1.925e-01",16
+"GO_BP","regulation of angiogenesis","1.925e-01",10
+"GO_BP","sprouting angiogenesis","1.858e-01",8
+"GO_BP","negative regulation of blood vessel morphogenesis","7.016e-02",7
+"GO_BP","negative regulation of vasculature development","7.016e-02",7
+"GO_BP","negative regulation of angiogenesis","7.016e-02",7
+"GO_BP","cardiac conduction","1.848e-01",5
+"GO_BP","negative regulation of hemostasis","1.925e-01",4
+"GO_BP","negative regulation of coagulation","1.925e-01",4
+"GO_BP","negative regulation of blood coagulation","1.925e-01",4
+"GO_BP","negative regulation of sprouting angiogenesis","7.016e-02",4
+"GO_MF","protein tyrosine kinase activity","1.666e-01",8
+"MSigDB_C2_Curated","LIU Ovarian Cancer Tumors and Xenografts Xdgs DN","2.857e-02",22
+"MSigDB_C2_Curated","Meissner Brain HCP with H3k4me3 and H3k27me3","4.193e-02",19
+"MSigDB_C2_Curated","Blanco Melo Bronchial Epithelial Cells Influenza A DEL NS1 Infection UP","1.552e-01",14
+"MSigDB_C2_Curated","Odonnell Tfrc Targets UP","1.023e-02",13
+"MSigDB_C2_Curated","Gery Cebp Targets","3.305e-02",9
+"MSigDB_C2_Curated","Ueda Central Clock","6.714e-02",8
+"MSigDB_C2_Curated","Caffarel Response to THC DN","1.982e-03",6

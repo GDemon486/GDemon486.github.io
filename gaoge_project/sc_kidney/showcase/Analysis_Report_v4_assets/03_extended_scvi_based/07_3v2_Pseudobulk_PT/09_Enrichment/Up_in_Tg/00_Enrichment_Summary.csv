@@ -1,0 +1,139 @@
+"method","pathway","fdr","count"
+"GO_BP","monocarboxylic acid metabolic process","4.632e-17",74
+"GO_BP","purine-containing compound metabolic process","3.664e-09",57
+"GO_BP","small molecule biosynthetic process","3.049e-09",56
+"GO_BP","fatty acid metabolic process","7.448e-10",48
+"GO_BP","small molecule catabolic process","4.920e-10",44
+"GO_BP","organic anion transport","3.049e-09",43
+"GO_BP","sulfur compound metabolic process","3.049e-09",38
+"GO_BP","organic acid biosynthetic process","1.374e-06",34
+"GO_BP","carboxylic acid biosynthetic process","9.466e-07",34
+"GO_BP","carboxylic acid catabolic process","4.225e-09",34
+"GO_BP","organic acid catabolic process","4.225e-09",34
+"GO_BP","organic acid transport","8.982e-07",33
+"GO_BP","carboxylic acid transport","8.659e-07",33
+"GO_BP","import across plasma membrane","1.367e-08",33
+"GO_BP","lipid catabolic process","1.038e-05",31
+"GO_BP","amino acid metabolic process","3.639e-06",30
+"GO_BP","alpha-amino acid metabolic process","2.736e-06",26
+"GO_BP","acyl-CoA metabolic process","1.429e-07",22
+"GO_BP","carboxylic acid transmembrane transport","8.151e-06",21
+"GO_BP","proteinogenic amino acid metabolic process","8.151e-06",21
+"GO_CC","apical part of cell","3.308e-06",48
+"GO_CC","apical plasma membrane","8.360e-08",45
+"GO_CC","mitochondrial inner membrane","7.318e-02",37
+"GO_CC","transporter complex","1.019e-06",36
+"GO_CC","lysosome","9.532e-02",34
+"GO_CC","lytic vacuole","9.532e-02",34
+"GO_CC","transmembrane transporter complex","3.308e-06",33
+"GO_CC","cell projection membrane","7.666e-03",26
+"GO_CC","basal part of cell","4.588e-02",23
+"GO_CC","basal plasma membrane","2.618e-02",23
+"GO_CC","basolateral plasma membrane","1.642e-02",22
+"GO_CC","cluster of actin-based cell projections","3.177e-02",18
+"GO_CC","microbody","1.429e-03",18
+"GO_CC","peroxisome","1.429e-03",18
+"GO_CC","brush border","1.070e-03",18
+"GO_CC","brush border membrane","2.634e-05",15
+"GO_CC","respiratory chain complex","1.429e-03",14
+"GO_CC","microbody membrane","9.445e-02",8
+"GO_CC","peroxisomal membrane","9.445e-02",8
+"GO_CC","peroxisomal matrix","1.277e-01",6
+"GO_MF","oxidoreductase activity","1.003e-08",57
+"GO_MF","active transmembrane transporter activity","4.000e-14",51
+"GO_MF","monoatomic ion transmembrane transporter activity","1.071e-10",50
+"GO_MF","monoatomic cation transmembrane transporter activity","2.143e-08",41
+"GO_MF","secondary active transmembrane transporter activity","1.425e-11",37
+"GO_MF","metal ion transmembrane transporter activity","1.156e-04",26
+"GO_MF","carboxylic acid transmembrane transporter activity","2.143e-08",24
+"GO_MF","symporter activity","2.862e-09",23
+"GO_MF","solute:monoatomic cation symporter activity","1.516e-07",18
+"GO_MF","proton transmembrane transporter activity","1.049e-04",17
+"GO_MF","sodium ion transmembrane transporter activity","7.805e-06",17
+"GO_MF","monoatomic anion transmembrane transporter activity","9.072e-05",15
+"GO_MF","amino acid transmembrane transporter activity","1.304e-06",15
+"GO_MF","solute:sodium symporter activity","1.318e-06",14
+"GO_MF","monooxygenase activity","1.432e-04",13
+"GO_MF","L-amino acid transmembrane transporter activity","8.203e-06",12
+"GO_MF","sulfur compound transmembrane transporter activity","5.276e-04",11
+"GO_MF","monocarboxylic acid transmembrane transporter activity","1.414e-03",10
+"GO_MF","neutral L-amino acid transmembrane transporter activity","1.612e-04",9
+"GO_MF","urate transmembrane transporter activity","1.559e-03",5
+"Hallmark","Hallmark Xenobiotic Metabolism","3.495e-04",21
+"Hallmark","Hallmark Fatty Acid Metabolism","4.478e-03",18
+"Hallmark","Hallmark Adipogenesis","1.888e-01",17
+"Hallmark","Hallmark Peroxisome","9.085e-02",11
+"Hallmark","Hallmark Kras Signaling DN","1.888e-01",9
+"KEGG","Chemical carcinogenesis - reactive oxygen species - Mus musculus (house mouse)","3.180e-02",21
+"KEGG","Diabetic cardiomyopathy - Mus musculus (house mouse)","3.180e-02",19
+"KEGG","Oxidative phosphorylation - Mus musculus (house mouse)","9.002e-03",17
+"KEGG","Peroxisome - Mus musculus (house mouse)","9.245e-04",16
+"KEGG","Protein digestion and absorption - Mus musculus (house mouse)","2.233e-05",14
+"KEGG","PPAR signaling pathway - Mus musculus (house mouse)","1.112e-02",11
+"KEGG","Drug metabolism - other enzymes - Mus musculus (house mouse)","3.180e-02",10
+"KEGG","Fatty acid metabolism - Mus musculus (house mouse)","1.525e-01",8
+"KEGG","Mineral absorption - Mus musculus (house mouse)","3.180e-02",8
+"KEGG","Tryptophan metabolism - Mus musculus (house mouse)","1.112e-02",8
+"KEGG","Arginine and proline metabolism - Mus musculus (house mouse)","5.881e-02",7
+"KEGG","beta-Alanine metabolism - Mus musculus (house mouse)","9.002e-03",7
+"KEGG","Glyoxylate and dicarboxylate metabolism - Mus musculus (house mouse)","1.155e-01",6
+"KEGG","Glycine, serine and threonine metabolism - Mus musculus (house mouse)","1.155e-01",6
+"KEGG","Propanoate metabolism - Mus musculus (house mouse)","1.090e-01",6
+"KEGG","Butanoate metabolism - Mus musculus (house mouse)","3.180e-02",6
+"KEGG","Pentose and glucuronate interconversions - Mus musculus (house mouse)","3.180e-02",6
+"KEGG","Other glycan degradation - Mus musculus (house mouse)","2.518e-02",5
+"KEGG","Proximal tubule bicarbonate reclamation - Mus musculus (house mouse)","1.891e-01",4
+"KEGG","Glycosphingolipid biosynthesis - globo and isoglobo series - Mus musculus (house mouse)","4.084e-02",4
+"MSigDB_C2_Curated","Mebarki HCC Progenitor Fzd8crd DN","5.569e-18",51
+"MSigDB_C2_Curated","Reactome Transport of Small Molecules","4.140e-06",49
+"MSigDB_C2_Curated","Sansom APC Targets DN","9.056e-07",31
+"MSigDB_C2_Curated","Reactome SLC Mediated Transmembrane Transport","6.072e-10",31
+"MSigDB_C2_Curated","Sheth Liver Cancer VS Txnip Loss Pam4","6.178e-06",30
+"MSigDB_C2_Curated","Cairo Hepatoblastoma DN","6.097e-08",30
+"MSigDB_C2_Curated","Hoshida Liver Cancer Subclass S3","1.594e-06",29
+"MSigDB_C2_Curated","Hsiao Liver Specific Genes","1.065e-08",28
+"MSigDB_C2_Curated","Reactome Biological Oxidations","8.652e-11",28
+"MSigDB_C2_Curated","Ohguchi Liver Hnf4a Targets DN","6.097e-08",23
+"MSigDB_C2_Curated","LEE Liver Cancer Survival UP","2.529e-06",22
+"MSigDB_C2_Curated","Chiang Liver Cancer Subclass Proliferation DN","1.430e-07",22
+"MSigDB_C2_Curated","Desert Periportal Hepatocellular Carcinoma Subclass UP","7.764e-08",21
+"MSigDB_C2_Curated","WP Proximal Tubule Transport","3.736e-10",19
+"MSigDB_C2_Curated","WOO Liver Cancer Recurrence DN","2.630e-07",17
+"MSigDB_C2_Curated","LEE Liver Cancer Dena DN","1.065e-08",16
+"MSigDB_C2_Curated","Reactome Phase II Conjugation of Compounds","5.734e-06",15
+"MSigDB_C2_Curated","Piontek Pkd1 Targets UP","2.246e-08",15
+"MSigDB_C2_Curated","Reactome SLC Mediated Transport of Amino Acids","4.140e-06",10
+"MSigDB_C2_Curated","Reactome Triglyceride Biosynthesis","1.149e-05",7
+"Reactome","Reactome Metabolism of Lipids","9.012e-08",55
+"Reactome","Reactome Transport of Small Molecules","3.106e-04",45
+"Reactome","Reactome SLC Mediated Transmembrane Transport","2.460e-07",28
+"Reactome","Reactome Biological Oxidations","1.811e-09",28
+"Reactome","Reactome Metabolism of Amino Acids and Derivatives","5.393e-05",26
+"Reactome","Reactome Aerobic Respiration and Respiratory Electron Transport","2.432e-02",23
+"Reactome","Reactome Fatty Acid Metabolism","5.393e-05",22
+"Reactome","Reactome Respiratory Electron Transport","4.995e-02",16
+"Reactome","Reactome Phase II Conjugation of Compounds","5.393e-05",15
+"Reactome","Reactome Drug Adme","4.562e-04",13
+"Reactome","Reactome Phase I Functionalization of Compounds","1.666e-02",10
+"Reactome","Reactome SLC Mediated Transport of Amino Acids","5.393e-05",9
+"Reactome","Reactome SLC Mediated Transport of Inorganic Anions","2.616e-03",8
+"Reactome","Reactome Triglyceride Metabolism","2.541e-04",7
+"Reactome","Reactome Glutathione Conjugation","6.222e-02",6
+"Reactome","Reactome Aspirin Adme","2.025e-02",6
+"Reactome","Reactome Triglyceride Biosynthesis","1.688e-04",6
+"Reactome","Reactome Synthesis of Leukotrienes LT and Eoxins EX","6.222e-02",4
+"Reactome","Reactome Phenylalanine and Tyrosine Metabolism","4.472e-02",4
+"Reactome","Reactome Aflatoxin Activation and Detoxification","2.749e-02",4
+"WikiPathways","WP Electron Transport Chain","2.361e-03",14
+"WikiPathways","WP Metapathway Biotransformation","1.193e-02",12
+"WikiPathways","WP Ppar Signaling Pathway","2.638e-03",11
+"WikiPathways","WP Oxidative Phosphorylation","2.239e-02",8
+"WikiPathways","WP Nuclear Receptors in Lipid Metabolism and Toxicity","2.361e-03",7
+"WikiPathways","WP Tryptophan Metabolism","7.970e-02",6
+"WikiPathways","WP Triacylglyceride Synthesis","1.193e-02",6
+"WikiPathways","WP Eicosanoid Metabolism via Lipoxygenases LOX","6.513e-03",6
+"WikiPathways","WP Oxidation by Cytochrome P450","1.751e-01",4
+"WikiPathways","WP Glutathione Metabolism","1.751e-01",4
+"WikiPathways","WP Omega3 Omega6 Fatty Acid Synthesis","7.970e-02",4
+"WikiPathways","WP Methylation","5.105e-02",3
+"WikiPathways","WP Eicosanoid Metabolism via Cytochrome P450 Monooxygenases","2.986e-02",3

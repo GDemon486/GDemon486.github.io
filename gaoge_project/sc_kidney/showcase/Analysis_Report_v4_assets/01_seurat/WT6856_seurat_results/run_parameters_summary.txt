@@ -1,0 +1,16 @@
+===================================================
+  Seurat Pipeline Run Parameters Summary
+===================================================
+Sample ID                     : WT6856
+Input Matrix                  : /work/home/gaozhy422/20260625_scRNAseq_WT_TG_adult kidney/scRNAseq2026 WT TG kidney/SPL2026021876/results/summary/02_cellranger/WT6856/filtered_feature_bc_matrix
+---------------------------------------------------
+[ Quality Control ]
+Min Features                  : 200
+Max Features                  : 6087
+  - Method                    : Auto (Median + 3*MAD)
+MT Cutoff (Unified)           : 50
+---------------------------------------------------
+[ Clustering ]
+Resolution                    : 0.60
+  - Method                    : Auto (Heuristic based on cell count: 5386 cells)
+===================================================

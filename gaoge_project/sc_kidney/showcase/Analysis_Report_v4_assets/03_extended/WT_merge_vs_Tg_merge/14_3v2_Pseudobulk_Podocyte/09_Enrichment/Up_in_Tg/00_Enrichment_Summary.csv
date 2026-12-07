@@ -1,0 +1,90 @@
+"method","pathway","fdr","count"
+"GO_BP","cell adhesion","7.620e-08",42
+"GO_BP","regulation of multicellular organismal development","4.294e-05",39
+"GO_BP","circulatory system development","5.591e-05",37
+"GO_BP","tube development","4.294e-05",36
+"GO_BP","locomotion","1.733e-04",35
+"GO_BP","epithelium development","2.579e-04",33
+"GO_BP","neuron projection development","2.485e-04",33
+"GO_BP","regulation of locomotion","4.078e-04",32
+"GO_BP","regulation of cell motility","2.485e-04",32
+"GO_BP","tube morphogenesis","4.294e-05",32
+"GO_BP","enzyme-linked receptor protein signaling pathway","7.364e-04",30
+"GO_BP","regulation of cell migration","6.707e-04",30
+"GO_BP","cell junction organization","1.074e-04",30
+"GO_BP","negative regulation of multicellular organismal process","7.364e-04",29
+"GO_BP","vasculature development","1.074e-04",29
+"GO_BP","blood vessel development","1.074e-04",28
+"GO_BP","cell-cell adhesion","6.969e-05",26
+"GO_BP","blood vessel morphogenesis","1.901e-04",25
+"GO_BP","axon development","6.707e-04",20
+"GO_BP","regeneration","6.545e-04",13
+"GO_CC","extracellular region","2.825e-06",32
+"GO_CC","supramolecular fiber","8.629e-04",25
+"GO_CC","supramolecular polymer","8.629e-04",25
+"GO_CC","extracellular space","1.709e-05",25
+"GO_CC","actin cytoskeleton","3.968e-04",21
+"GO_CC","cell surface","7.611e-05",21
+"GO_CC","external encapsulating structure","1.470e-05",18
+"GO_CC","extracellular matrix","5.908e-06",18
+"GO_CC","cell leading edge","8.353e-03",17
+"GO_CC","side of membrane","2.246e-02",14
+"GO_CC","contractile muscle fiber","1.840e-04",14
+"GO_CC","myofibril","4.577e-04",13
+"GO_CC","sarcomere","1.696e-04",13
+"GO_CC","actin filament bundle","2.825e-06",13
+"GO_CC","actomyosin","8.146e-06",12
+"GO_CC","contractile actin filament bundle","2.825e-06",12
+"GO_CC","stress fiber","2.825e-06",12
+"GO_CC","I band","8.629e-04",10
+"GO_CC","Z disc","4.577e-04",10
+"GO_CC","fascia adherens","2.278e-02",3
+"GO_MF","structural molecule activity","3.446e-02",20
+"GO_MF","calcium ion binding","2.416e-03",17
+"GO_MF","actin binding","8.365e-02",14
+"GO_MF","cell adhesion molecule binding","2.416e-03",14
+"GO_MF","signaling receptor regulator activity","8.693e-02",9
+"GO_MF","signaling receptor activator activity","1.622e-01",8
+"GO_MF","sulfur compound binding","1.342e-01",8
+"GO_MF","receptor ligand activity","1.342e-01",8
+"GO_MF","integrin binding","6.528e-02",8
+"GO_MF","glycosaminoglycan binding","5.173e-02",8
+"GO_MF","heparin binding","1.342e-01",6
+"GO_MF","extracellular matrix structural constituent","7.907e-02",6
+"GO_MF","structural constituent of cytoskeleton","5.424e-02",6
+"GO_MF","extracellular matrix binding","8.561e-02",5
+"GO_MF","bHLH transcription factor binding","8.365e-02",4
+"GO_MF","WW domain binding","1.771e-01",3
+"GO_MF","hormone activity","8.561e-02",3
+"Hallmark","Hallmark Apoptosis","1.84e-01",4
+"Hallmark","Hallmark UV Response UP","1.84e-01",4
+"Hallmark","Hallmark Interferon Alpha Response","1.84e-01",3
+"Hallmark","Hallmark Apical Surface","1.84e-01",2
+"KEGG","Cytoskeleton in muscle cells - Mus musculus (house mouse)","8.877e-06",15
+"KEGG","IgSF CAM signaling - Mus musculus (house mouse)","8.514e-02",11
+"KEGG","Focal adhesion - Mus musculus (house mouse)","5.007e-02",11
+"KEGG","Integrin signaling - Mus musculus (house mouse)","5.915e-03",10
+"KEGG","MicroRNAs in cancer - Mus musculus (house mouse)","1.464e-01",8
+"KEGG","Relaxin signaling pathway - Mus musculus (house mouse)","1.116e-01",7
+"KEGG","Amoebiasis - Mus musculus (house mouse)","3.058e-02",7
+"KEGG","Leukocyte transendothelial migration - Mus musculus (house mouse)","1.270e-01",6
+"KEGG","ECM-receptor interaction - Mus musculus (house mouse)","1.464e-01",5
+"KEGG","Hypertrophic cardiomyopathy - Mus musculus (house mouse)","1.116e-01",5
+"MSigDB_C2_Curated","Colina Targets of 4ebp1 and 4ebp2","5.098e-03",10
+"MSigDB_C2_Curated","Gengqiu Luad CAF Marker Genes","5.098e-03",9
+"MSigDB_C2_Curated","Hillion Hmga1 Targets","8.354e-02",5
+"MSigDB_C2_Curated","Becker Tamoxifen Resistance UP","5.098e-03",5
+"MSigDB_C2_Curated","KIM Glis2 Targets UP","5.098e-03",5
+"Reactome","Reactome Regulation of Insulin Like Growth Factor IGF Transport and Uptake by Insulin Like Growth Factor Binding Proteins Igfbps","2.523e-04",10
+"Reactome","Reactome Extracellular Matrix Organization","7.716e-02",9
+"Reactome","Reactome Degradation of THE Extracellular Matrix","2.734e-02",6
+"Reactome","Reactome Smooth Muscle Contraction","1.170e-01",5
+"Reactome","Reactome Integrin Cell Surface Interactions","9.307e-02",5
+"Reactome","Reactome Striated Muscle Contraction","1.510e-01",3
+"WikiPathways","WP Focal Adhesion","3.168e-02",11
+"WikiPathways","WP ID Signaling Pathway","1.467e-02",6
+"WikiPathways","WP Spinal Cord Injury","1.595e-01",5
+"WikiPathways","WP Neural Crest Differentiation","1.595e-01",5
+"WikiPathways","WP Striated Muscle Contraction","8.228e-03",5
+"WikiPathways","WP Prostaglandin Synthesis and Regulation","1.129e-01",3
+"WikiPathways","WP Folic Acid Network","9.113e-02",3
